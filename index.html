@@ -10912,6 +10912,100 @@ Object.assign(window.I18N_ZH, {
 "Front end of line (FEOL): everything that builds the transistors in the silicon itself: isolation, wells, gate, source/drain, anneal and silicide. It needs the highest temperatures (up to about # °C), the tightest dimensions and the most critical masks.": "前段製程（FEOL）：在矽本身之中製作電晶體的所有步驟：隔離、井區、閘極、源極/汲極、退火與矽化物。這一段需要最高的溫度（可達約 # °C）、最小的尺寸，以及最關鍵的光罩。",
 "Back end of line (BEOL): everything above the transistors: the contacts (often called middle of line, MOL), then level after level of copper wires and vias in low-k dielectric, and finally pads and passivation. Temperatures stay below about # °C so the finished transistors and the fragile low-k films are not damaged.": "後段製程（BEOL）：電晶體上方的所有結構：先是接觸（常稱為中段製程，MOL），接著是一層又一層埋在低介電常數（low-k）介電層中的銅導線與介層窗，最後是焊墊與保護層。溫度維持在約 # °C 以下，以免損壞已完成的電晶體和脆弱的 low-k 薄膜。"
 });
+Object.assign(window.I18N_ZH, {
+"Front end vs back end": "前段 vs 後段",
+"Killer defects per cm² added by the front-end steps: isolation, gate stack, source/drain epitaxy, implant, anneal and silicide.": "前段製程步驟每 cm² 增加的致命缺陷：隔離、閘極堆疊、源極/汲極磊晶、佈植、退火與矽化物。",
+"Front-end D#": "前段 D#",
+"Killer defects per cm² added by the back-end steps: contacts, vias, wires, top metal and passivation.": "後段製程步驟每 cm² 增加的致命缺陷：接觸、介層窗、導線、頂層金屬與保護層。",
+"Back-end D#": "後段 D#",
+"Die-to-die spread of the threshold voltage from the front end (gate CD, work-function metal, fin or sheet thickness). A die fails parametric test outside ±# mV.": "前段製程造成的晶粒間臨界電壓分布（閘極 CD、功函數金屬、鰭片或奈米片厚度）。超出 ±# mV 的晶粒在參數測試中判為不良。",
+"Vth spread σ": "Vth 分布 σ",
+"Switch on design and process improvements; the panel on the right shows what each one is worth in good dies per wafer.": "開啟設計與製程改善措施；右側面板顯示每一項能為每片晶圓增加多少良品晶粒。",
+"Improvements": "改善措施",
+"Redundant vias": "冗餘介層窗",
+"Self-aligned contacts + vias": "自對準接觸 + 介層窗",
+"Wire spreading + dummy fill": "導線分散 + 虛擬填充",
+"Front-end defect reduction": "前段缺陷降低",
+"APC / SPC": "APC / SPC",
+"SRAM repair": "SRAM 修補",
+"FE/BE": "前/後段",
+"Front end vs back end yield": "前段與後段良率",
+"Every layer adds its own defects: the die yield is the product of the front-end and back-end yields": "每一層都會帶來自己的缺陷：晶粒良率是前段良率與後段良率的乘積",
+"A die only works if every layer works, so the die yield is the product of the yields of all layers: Y = Y_param · Π Y_FE · Π Y_BE. Each layer's killer defects follow the negative-binomial model with its share of the defect density. The front end builds the transistors: its defects (voids in the isolation, gate-oxide pinholes, merged or faulted source/drain epitaxy, silicide spikes) are buried under the wiring and are mostly found only at the final electrical test, and it adds a parametric loss: dies whose threshold voltage spread pushes them outside the test limit even though nothing is broken. The back end adds a dozen or more wiring levels across the whole die, so at advanced nodes it usually carries the larger share of random shorts and opens; the single biggest back-end detractor is the via, because a die has billions of them and one open is enough. The fixes differ. Back-end losses respond strongly to design: redundant vias (two vias fail together with probability p² instead of p), wire spreading and dummy fill (less critical area, flatter CMP) and self-aligned contacts and vias (misalignment no longer shorts). Front-end losses respond to process control: cleans and particle reduction for defects, APC and SPC on gate CD and work-function metal for the Vth spread. SRAM row and column repair helps both, because a defect inside a memory array can be replaced by a spare. The right panel shows what each improvement is worth in good dies per wafer from the current setting; the waterfall on the left shows which layer loses the most, and the box below suggests where to look. The split of the defect density between modules is illustrative, not data from a particular fab.": "晶粒只有在每一層都正常時才能運作，所以晶粒良率是所有層良率的乘積：Y = Y_param · Π Y_FE · Π Y_BE。每一層的致命缺陷依其分配到的缺陷密度，遵循負二項式模型。前段製程製作電晶體：它的缺陷（隔離中的空洞、閘極氧化層針孔、合併或含錯排的源極/汲極磊晶、矽化物尖刺）被埋在連線之下，大多要到最終電性測試才會被發現；前段還會造成參數性損失：晶粒並沒有損壞，但臨界電壓的分布把它推出測試規格。後段製程在整個晶粒上增加十幾層以上的連線，因此在先進節點中，隨機短路與斷路通常大部分來自後段；後段最大的良率殺手是介層窗，因為一個晶粒有數十億個介層窗，只要一個斷路就足以失效。兩者的改善方法不同。後段損失對設計非常敏感：冗餘介層窗（兩個介層窗同時失效的機率是 p² 而不是 p）、導線分散與虛擬填充（較小的關鍵面積、更平坦的 CMP），以及自對準接觸與介層窗（對準誤差不再造成短路）。前段損失則取決於製程控制：以清洗與微粒控制降低缺陷，以閘極 CD 和功函數金屬的 APC 與 SPC 降低 Vth 分布。SRAM 行列修補對兩者都有幫助，因為記憶體陣列中的缺陷可以用備用行列取代。右側面板顯示在目前設定下，每項改善措施能為每片晶圓增加多少良品晶粒；左側瀑布圖顯示哪一層損失最多，下方方框則建議從哪裡著手。各模組之間的缺陷密度分配為示意值，並非特定晶圓廠的資料。",
+"Front-end loss": "前段損失",
+"Back-end loss": "後段損失",
+"Improvement on": "已開啟的改善",
+"Parametric yield times the yield of the front-end layers.": "參數良率乘以前段各層的良率。",
+"Front-end yield": "前段良率",
+"Product of the yields of the contacts, vias, wires and top metal.": "接觸、介層窗、導線與頂層金屬良率的乘積。",
+"Back-end yield": "後段良率",
+"Gross dies per wafer times the die yield.": "每片晶圓的總晶粒數乘以晶粒良率。",
+"Good dies / wafer": "良品晶粒／晶圓",
+"Negative-binomial yield of one layer with its own defect density.": "單一層以自身缺陷密度計算的負二項式良率。",
+"Layer yield": "單層良率",
+"A = # cm², α = #; local vias: D = # /cm² → # %": "A = # cm²，α = #；局部介層窗：D = # /cm² → # %",
+"A die works only if every layer works.": "晶粒只有在每一層都正常時才能運作。",
+"Die yield model": "晶粒良率模型",
+"Share of dies whose Vth shift stays inside the ±# mV test limit.": "Vth 偏移落在 ±# mV 測試規格內的晶粒比例。",
+"Parametric yield": "參數良率",
+"Two vias in parallel fail only if both fail.": "兩個並聯的介層窗只有在兩個都失效時才會失效。",
+"Redundant via": "冗餘介層窗",
+"P_open = p → p² for a double via": "雙介層窗：P_open = p → p²",
+"modelled as −# % of the via-type defects (not every via can be doubled)": "模型中以介層窗類缺陷 −# % 表示（並非每個介層窗都能加倍）",
+"Defects inside the memory arrays are replaced by spare rows and columns.": "記憶體陣列中的缺陷由備用行列取代。",
+"f_SRAM = #, r = # → D × # when on": "f_SRAM = #，r = # → 開啟時 D × #",
+"Biggest yield detractors": "最大的良率損失來源",
+"— front end": "— 前段",
+"— back end": "— 後段",
+"good dies / wafer": "良品晶粒／晶圓",
+"BE fixes": "後段改善",
+"FE fixes": "前段改善",
+"all six": "全部六項",
+"now": "目前",
+"Yield, layer by layer: where the dies are lost": "逐層良率：晶粒在哪裡損失",
+"FRONT END (FEOL)": "前段製程（FEOL）",
+"BACK END (BEOL)": "後段製程（BEOL）",
+"Parametric: Vth spread σ # mV": "參數性：Vth 分布 σ # mV",
+"Isolation (STI, fins)": "隔離（STI、鰭片）",
+"Gate stack (HKMG)": "閘極堆疊（HKMG）",
+"Implant, anneal, silicide": "佈植、退火、矽化物",
+"Contacts (MOL)": "接觸（MOL）",
+"Local vias V#–V#": "局部介層窗 V#–V#",
+"Local wires M#–M# (EUV)": "局部導線 M#–M#（EUV）",
+"Intermediate + global M#–M#": "中間層 + 全域層 M#–M#",
+"Top metal, pad, passivation": "頂層金屬、焊墊、保護層",
+"Parametric (Vth spread)": "參數性（Vth 分布）",
+"front end": "前段",
+"back end": "後段",
+"front end · −# %": "前段 · −# %",
+"back end · −# %": "後段 · −# %",
+"# gross dies → # good dies per wafer": "每片晶圓 # 個總晶粒 → # 個良品晶粒",
+"Share of the yield loss": "良率損失的組成",
+"FE parametric # % · FE defects # % · BE # %": "前段參數性 # % · 前段缺陷 # % · 後段 # %",
+"Improvements: good dies per wafer": "改善措施：每片晶圓的良品晶粒",
+"off: would add +#": "關閉：可增加 +#",
+"on: +#": "開啟：+#",
+"an open needs both vias to fail": "斷路需要兩個介層窗都失效",
+"misalignment no longer shorts a neighbour": "對準誤差不再與相鄰結構短路",
+"less critical area, flatter CMP": "較小的關鍵面積、更平坦的 CMP",
+"cleans and particle control": "清洗與微粒控制",
+"APC / SPC on the front end": "前段的 APC / SPC",
+"run-to-run control cuts the Vth spread": "逐批控制降低 Vth 分布",
+"SRAM row/column repair": "SRAM 行列修補",
+"spare rows and columns fix array defects": "備用行列修補陣列缺陷",
+"No improvements: # good dies (# %)": "無改善措施：# 個良品晶粒（# %）",
+"Now: # good dies (# %), +#": "目前：# 個良品晶粒（# %），+#",
+"APC / SPC on gate CD, fin or sheet thickness and work-function metal; on the design side, guard-banding or adaptive voltage scaling.": "對閘極 CD、鰭片或奈米片厚度及功函數金屬做 APC / SPC；設計端則可加保護裕度或自適應電壓調整。",
+"Inline SEM review of the trench fill (voids) and fin CD; front-end defect reduction.": "以線上 SEM 檢視溝槽填充（空洞）與鰭片 CD；降低前段缺陷。",
+"Gate-oxide integrity test structures; ALD uniformity of the high-k layer; front-end defect reduction.": "閘極氧化層完整性測試結構；high-k 層的 ALD 均勻度；降低前段缺陷。",
+"Pre-epitaxy clean, control of source/drain merging and faceting; front-end defect reduction.": "磊晶前清洗，控制源極/汲極的合併與晶面；降低前段缺陷。",
+"Junction-leakage test structures; anneal and silicide uniformity.": "接面漏電測試結構；退火與矽化物均勻度。",
+"Self-aligned contacts; contact-chain resistance and contact-to-gate leakage tests.": "自對準接觸；接觸鏈電阻與接觸對閘極漏電測試。",
+"Redundant vias and self-aligned vias; via-chain tests and EUV dose for the via layers.": "冗餘介層窗與自對準介層窗；介層窗鏈測試以及介層窗層的 EUV 劑量。",
+"Wire spreading and dummy fill; comb and serpentine test structures; EUV stochastic defects.": "導線分散與虛擬填充；梳狀與蛇形測試結構；EUV 隨機缺陷。",
+"Redundant vias and wider spacing on the upper levels.": "上層使用冗餘介層窗與較寬間距。",
+"Pad and passivation cleanliness; thick top metal rarely limits yield.": "焊墊與保護層的潔淨度；厚頂層金屬很少限制良率。"
+});
 window.I18N_ZH["Zoom in plot"] = "放大圖表"; window.I18N_ZH["Close zoom"] = "關閉放大";
 Object.assign(window.I18N_ZH, {"SiGe HBT process": "SiGe HBT 製程", "SiGe HBT process physics · base profile and anneal, strain, self-aligned geometry and f_max": "SiGe HBT 製程物理 · 基極輪廓與退火、應變、自對準結構與 f_max", "SiGe HBT process view": "SiGe HBT 製程檢視", "Cross-section": "剖面", "Base profile and anneal": "基極輪廓與退火", "Strain and critical thickness": "應變與臨界厚度", "Self-aligned geometry → f_max": "自對準結構 → f_max", "The finished SiGe HBT": "完成的 SiGe HBT", "A vertical transistor built into a CMOS wafer: buried sub-collector, deep trenches, a thin epitaxial SiGe:C base and a self-aligned polysilicon emitter": "做在 CMOS 晶圓裡的垂直電晶體：埋入式次集極、深溝槽、薄的磊晶 SiGe:C 基極與自對準多晶矽射極", "Finished SiGe HBT, cross-section (schematic proportions)": "完成的 SiGe HBT 剖面（示意比例）", "Layers": "各層", "n+ poly emitter (in situ As)": "n+ 多晶矽射極（臨場摻砷）", "nitride inside spacers: set W_E": "氮化矽內側間隙壁：決定 W_E", "p+ poly extrinsic base": "p+ 多晶矽外質基極", "SiGe:C base (epitaxial)": "SiGe:C 基極（磊晶）", "shallow trench isolation": "淺溝槽隔離", "SIC: implanted collector": "SIC：佈植集極", "n− collector epitaxy": "n− 集極磊晶層", "n+ buried layer (sub-collector)": "n+ 埋層（次集極）", "collector sinker (n+)": "集極沉降區（n+）", "deep trench (oxide + poly)": "深溝槽（氧化層 + 多晶矽）", "p− substrate": "p− 基板", "silicide, W plugs, Cu M1": "矽化物、W 插塞、Cu M#", "inter-layer oxide": "層間氧化層", "Electron path, n regions": "電子路徑、n 型區", "p+ base regions": "p+ 基極區", "Numbered layers": "編號各層", "Oxide, substrate": "氧化層、基板", "I_C at this V_BE; the emitter is W_E × 5 µm (W_E is set in the f_max view).": "此 V_BE 下的 I_C；射極為 W_E × # µm（W_E 在 f_max 檢視中設定）。", "HBT collector current": "HBT 集極電流", "I_C / I_B at this V_BE.": "此 V_BE 下的 I_C / I_B。", "HBT current gain β": "HBT 電流增益 β", "Highest current-gain cut-off over current density.": "掃過電流密度時最高的電流增益截止頻率。", "Peak f_T": "峰值 f_T", "Highest power-gain cut-off over current density.": "掃過電流密度時最高的功率增益截止頻率。", "Peak f_max": "峰值 f_max", "Forward bias of the emitter-base junction; the collector current grows by a decade every 60 mV.": "射極-基極接面的順向偏壓；每增加 # mV，集極電流增加十倍。", "Base–emitter voltage V_BE": "基極-射極電壓 V_BE", "Highest germanium fraction of the graded SiGe base. More germanium gives a stronger drift field but a thinner stable layer.": "漸變 SiGe 基極中最高的鍺比例。鍺越多，漂移電場越強，但穩定的層厚越薄。", "Peak Ge fraction": "峰值 Ge 比例", "Total thickness of the epitaxial SiGe layer, including the undoped spacers around the boron spike.": "磊晶 SiGe 層的總厚度，包含硼尖峰兩側未摻雜的間隔層。", "SiGe layer thickness": "SiGe 層厚度", "About 10²⁰ cm⁻³ of substitutional carbon in the SiGe traps the silicon interstitials that otherwise speed up boron diffusion (transient-enhanced diffusion).": "SiGe 中約 #²⁰ cm⁻³ 的替代位碳會捕捉矽間隙原子，否則這些間隙原子會加速硼擴散（暫態增強擴散）。", "Carbon in the base": "基極中的碳", "Carbon": "碳", "SiGe (no carbon)": "SiGe（無碳）", "Peak temperature of the rapid thermal anneal that activates the emitter after the base is grown.": "基極成長後，用來活化射極的快速熱退火峰值溫度。", "Anneal temperature": "退火溫度", "Time at the anneal temperature; a spike anneal is about 1 s.": "停留在退火溫度的時間；尖峰退火約 # s。", "Anneal time": "退火時間", "Doping of the selectively implanted collector under the emitter. Higher doping delays the Kirk effect and shortens the collector transit, but raises C_CB.": "射極正下方選擇性佈植集極的摻雜。摻雜越高，Kirk 效應越晚出現、集極渡越越短，但 C_CB 變大。", "Collector doping (SIC)": "集極摻雜（SIC）", "Width of the emitter window, set by lithography and the inside spacers. The emitter is 5 µm long.": "射極窗口的寬度，由微影與內側間隙壁決定。射極長 # µm。", "Emitter width W_E": "射極寬度 W_E", "Collector current per emitter area, the operating point on the f_T curve.": "每單位射極面積的集極電流，也就是 f_T 曲線上的工作點。", "Current density J_C": "電流密度 J_C", "Exponential in V_BE.": "隨 V_BE 指數增加。", "SiGe HBT collector current": "SiGe HBT 集極電流", "Collector over base current.": "集極電流除以基極電流。", "SiGe HBT current gain": "SiGe HBT 電流增益", "Sum of the delay times.": "各段延遲時間的總和。", "SiGe HBT transit frequency": "SiGe HBT 截止頻率", "peak 1 GHz at 1 mA/µm²": "峰值 # GHz，於 # mA/µm²", "Needs low R_B and C_CB.": "需要低 R_B 與低 C_CB。", "Maximum oscillation frequency": "最大振盪頻率", "peak 1 GHz": "峰值 # GHz", "Doping profile, transit frequency versus anneal temperature, critical thickness versus germanium fraction, or f_T and f_max versus current density": "摻雜輪廓、截止頻率對退火溫度、臨界厚度對鍺比例，或 f_T 與 f_max 對電流密度", "Gummel plot, base width versus anneal temperature, band-gap reduction versus germanium fraction, or f_max versus emitter width": "Gummel 圖、基極寬度對退火溫度、能隙縮減對鍺比例，或 f_max 對射極寬度", "— Ge (0–40 %)": "— Ge（#–# %）", "Unlike a MOSFET, whose current flows along the surface, the bipolar transistor works vertically. Electrons are injected from the n+ polysilicon emitter at the top, cross the very thin SiGe:C base in about half a picosecond, are swept through the collector and then have to get out again: down into the heavily doped n+ buried layer, sideways under the device and up through the collector sinker to the collector contact, which is why the sub-collector must have a very low resistance. Deep trenches filled with oxide and polysilicon surround each transistor, cutting its capacitance to the substrate and isolating it from its neighbours; shallow trenches separate the emitter-base region from the sinker. The base is not implanted but grown: a 20–50 nm layer of silicon-germanium with boron and a little carbon, deposited by low-temperature epitaxy after the hot CMOS steps are done. Over the active silicon it grows as a single crystal, over the oxide as polysilicon that later connects it to the p+ polysilicon base contact. The emitter opening is cut in that p+ polysilicon and narrowed by nitride spacers, and the in-situ doped n+ polysilicon emitter is deposited into it, so the base contact lands a fixed, tiny distance from the emitter without any alignment error. The Gummel plot shows the result: the collector current rises by a decade every 60 mV of V_BE, and the base current is several hundred times smaller.": "MOSFET 的電流沿著表面流動，雙極電晶體則是垂直工作。電子從上方的 n+ 多晶矽射極注入，大約半個皮秒就穿過極薄的 SiGe:C 基極，被掃過集極，接著還得出去：往下進入重摻雜的 n+ 埋層，在元件下方橫向走，再經集極沉降區往上到集極接點，所以次集極的電阻必須非常低。每顆電晶體四周都有填氧化層與多晶矽的深溝槽，降低它對基板的電容並與鄰近元件隔離；淺溝槽則把射極-基極區與沉降區分開。基極不是佈植出來的，而是成長出來的：一層 #–# nm、含硼和少量碳的矽鍺，在高溫 CMOS 步驟都完成後以低溫磊晶沉積。在主動區矽上它長成單晶，在氧化層上則長成多晶矽，之後與 p+ 多晶矽基極接點相連。射極開口就開在這層 p+ 多晶矽上，再以氮化矽間隙壁縮窄，然後把臨場摻雜的 n+ 多晶矽射極沉積進去，因此基極接點與射極之間的距離固定且極小，完全沒有對準誤差。Gummel 圖顯示了結果：V_BE 每增加 # mV，集極電流增加十倍，而基極電流小了好幾百倍。", "Explain the terms: SiGe:C base, graded germanium, transient-enhanced diffusion, parasitic barrier, pseudomorphic growth, critical thickness, misfit dislocation, double-polysilicon self-aligned, SIC, Kirk effect, f_T and f_max": "名詞解釋：SiGe:C 基極、漸變鍺、暫態增強擴散、寄生能障、擬晶成長、臨界厚度、錯配差排、雙多晶矽自對準、SIC、Kirk 效應、f_T 與 f_max", "Typical SiGe HBT generations": "典型的 SiGe HBT 世代", "Node": "節點", "GSM, GPS front ends": "GSM、GPS 前端", "77 GHz radar, optical links": "# GHz 雷達、光通訊鏈路", "D-band, 100 Gb/s optics": "D 頻段、# Gb/s 光通訊", "Research": "研究", "The thermal budget after the base": "基極之後的熱預算", "The SiGe:C base is grown by low-temperature epitaxy (about 550–650 °C) after all the hot CMOS steps.": "SiGe:C 基極在所有高溫 CMOS 步驟之後，以低溫磊晶（約 #–# °C）成長。", "Every later step must stay cool enough that boron stays inside the SiGe and the metastable layer does not relax.": "之後每一步的溫度都必須夠低，讓硼留在 SiGe 裡，亞穩態的層也不會鬆弛。", "Only one short spike anneal is allowed to activate the emitter.": "只允許一次短暫的尖峰退火來活化射極。", "SiGe:C base": "SiGe:C 基極", "A thin p-type silicon-germanium base with about 0.1–0.3 % carbon that suppresses boron diffusion.": "含約 #–# % 碳的薄 p 型矽鍺基極，碳可抑制硼擴散。", "Graded germanium": "漸變鍺", "Germanium rising from the emitter side to the collector side lowers the band gap gradually and builds a field that speeds electrons across the base.": "鍺含量從射極端往集極端遞增，讓能隙逐漸變小，形成把電子加速推過基極的電場。", "Transient-enhanced diffusion": "暫態增強擴散", "Extra silicon interstitials from implant damage make boron diffuse many times faster for a short time.": "佈植損傷產生的額外矽間隙原子，讓硼在短時間內擴散快上好幾倍。", "Parasitic barrier": "寄生能障", "A conduction-band step that appears when boron diffuses out of the SiGe into silicon, blocking electrons at the base-collector side.": "硼擴散出 SiGe 進入矽時出現的導帶台階，會在基極-集極端擋住電子。", "Pseudomorphic growth": "擬晶成長", "The SiGe layer takes the in-plane lattice constant of silicon and is compressed; it stays defect-free only below a critical thickness.": "SiGe 層在平面方向採用矽的晶格常數而受壓縮；只有在臨界厚度以下才能保持無缺陷。", "Misfit dislocation": "錯配差排", "A line defect at the interface that relieves the strain once the layer is too thick; it causes leakage and kills the transistor.": "層太厚時在界面出現、用來釋放應變的線缺陷；會造成漏電並毀掉電晶體。", "Double-polysilicon self-aligned": "雙多晶矽自對準", "The emitter is opened in the p+ polysilicon base contact and narrowed by spacers, so the base contact sits a fixed tiny distance from the emitter.": "射極開在 p+ 多晶矽基極接點上，再以間隙壁縮窄，因此基極接點與射極之間的距離固定且極小。", "SIC": "SIC", "Selectively implanted collector: extra collector doping only under the emitter, through the emitter window.": "選擇性佈植集極：透過射極窗口，只在射極正下方加入額外的集極摻雜。", "At high current the electrons in the collector neutralize its doping, the base pushes into the collector and f_T collapses.": "大電流時集極中的電子抵銷了它的摻雜，基極被推進集極，f_T 隨之崩落。", "f_T and f_max": "f_T 與 f_max", "Current-gain and power-gain cut-off frequencies; f_max = √(f_T/(8π R_B C_CB)).": "電流增益與功率增益的截止頻率；f_max = √(f_T/(#π R_B C_CB))。", "— SiGe (no carbon)": "— SiGe（無碳）", "n+ poly": "n+ 多晶矽", "The base is a few tens of nanometres of boron inside the SiGe: every degree of thermal budget after its growth spreads it": "基極只是 SiGe 裡幾十奈米的硼：成長之後每一分熱預算都會讓它擴散開", "The performance of the HBT is decided by a profile only a few tens of nanometres deep. Boron is grown as a narrow spike inside the SiGe layer, the germanium is graded from little at the emitter side to its peak at the collector side, and the collector doping meets the boron at the base-collector junction. Every hot step after the growth spreads the boron with a diffusion length √(D·t), and D rises exponentially with temperature: at 1000 °C a 10 s anneal gives about 4 nm, at 1050 °C almost twice that. Worse, the emitter implant and the polysilicon create silicon interstitials that speed up boron diffusion several times for a short while (transient-enhanced diffusion). Adding about 10²⁰ cm⁻³ of carbon to the SiGe traps those interstitials, which is why every modern HBT base is SiGe:C. If the boron still escapes beyond the end of the germanium, the base-collector junction moves into plain silicon: there the band gap is larger, and the conduction band forms a parasitic barrier right where the electrons should leave the base. Electrons pile up in front of it, the stored charge grows, the base gets wider and f_T and the current gain collapse. Watch the conduction band: with a clean profile the germanium grading tilts it into a drift field that pushes electrons across; with out-diffused boron a step appears at the collector side.": "HBT 的性能取決於一個只有幾十奈米深的輪廓。硼在 SiGe 層裡長成一個窄尖峰，鍺從射極端的少量漸增到集極端的峰值，集極摻雜則在基極-集極接面與硼相遇。成長之後的每一道高溫步驟都會讓硼以擴散長度 √(D·t) 擴散開，而 D 隨溫度指數上升：# °C 退火 # s 約擴散 # nm，# °C 時幾乎加倍。更糟的是，射極佈植與多晶矽會產生矽間隙原子，在短時間內讓硼擴散快好幾倍（暫態增強擴散）。在 SiGe 中加入約 #²⁰ cm⁻³ 的碳可以捕捉這些間隙原子，這就是為什麼現代 HBT 的基極都是 SiGe:C。如果硼仍然跑出鍺的範圍，基極-集極接面就會移到純矽裡：那裡能隙較大，導帶就在電子應該離開基極的位置形成寄生能障。電子堆積在它前面，儲存電荷增加，基極等效變寬，f_T 與電流增益隨之崩落。觀察導帶：輪廓乾淨時，鍺的漸變把導帶傾斜成把電子推過去的漂移電場；硼外擴時，集極端就會出現一個台階。", "Arsenic, collector doping, E_c": "砷、集極摻雜、E_c", "Boron": "硼", "Base width": "基極寬度", "Metallurgical base width between the E–B and B–C junctions.": "E–B 與 B–C 接面之間的冶金基極寬度。", "Base width W_B": "基極寬度 W_B", "√(D·t) of the anneal.": "退火的 √(D·t)。", "Boron diffusion length": "硼擴散長度", "Conduction-band step from boron outside the SiGe.": "硼跑出 SiGe 所造成的導帶台階。", "Transit-time limit of the vertical profile.": "垂直輪廓的渡越時間極限。", "f_T from the base profile": "由基極輪廓決定的 f_T", "none": "無", "Arrhenius diffusion, faster without carbon.": "Arrhenius 型擴散，沒有碳時更快。", "Boron diffusion": "硼擴散", "About 7.4 meV per % Ge, strained.": "應變下每 % Ge 約 # meV。", "Ge band-gap shrink": "Ge 造成的能隙縮減", "1 meV at the peak, 1 meV graded across the base": "峰值處 # meV，跨基極漸變 # meV", "Kroemer formula for a graded base.": "漸變基極的 Kroemer 公式。", "Base transit time": "基極渡越時間", "Boron beyond the germanium.": "硼超出鍺的範圍。", "Barrier": "能障", "Φ = 0.74 · (x_peak − x at the B–C junction)": "Φ = # · (x_peak − B–C 接面處的 x)", "junction inside the SiGe: no barrier": "接面在 SiGe 內：沒有能障", "1 meV, collector current × 1e-1": "# meV，集極電流 × #e-#", "anneal temperature (°C)": "退火溫度 (°C)", "anneal (°C)": "退火 (°C)", "- - edge of the SiGe": "- - SiGe 邊緣", "Doping and germanium under the emitter, after the anneal": "退火後射極下方的摻雜與鍺", "Si cap": "Si 覆蓋層", "SiGe:C layer": "SiGe:C 層", "SiGe layer": "SiGe 層", "n collector (Si)": "n 集極（Si）", "B: grown box (dashed), after 1 °C 1 s (solid)": "B：成長時的方塊（虛線），# °C # s 退火後（實線）", "boron outside the SiGe": "硼跑出 SiGe", "emitter reaches the base: punch-through": "射極碰到基極：穿通", "Conduction band through the base (forward bias): graded Ge builds a drift field": "穿過基極的導帶（順偏）：漸變 Ge 形成漂移電場", "drift field ≈ 1 kV/cm from the Ge grading": "Ge 漸變造成的漂移電場 ≈ # kV/cm", "parasitic barrier 1 meV: electrons pile up": "寄生能障 # meV：電子堆積", "SiGe has a 4 % larger lattice: grown on silicon it is compressed, and it stays perfect only below a critical thickness": "SiGe 的晶格大了 # %：長在矽上會受壓縮，只有在臨界厚度以下才能保持完美", "Germanium atoms are larger than silicon atoms: pure germanium has a 4.2 % larger lattice constant, and SiGe lies in between, in proportion to its germanium content. Grown thin on a silicon wafer, the SiGe layer takes the silicon spacing in the plane (it is compressed) and stretches vertically instead: it is pseudomorphic and free of defects. The stored elastic energy grows with the layer thickness and with the square of the mismatch. Above the Matthews–Blakeslee critical thickness it becomes favourable to relieve it by misfit dislocations at the interface, whose threading arms run up through the device and create leakage paths and recombination centres that destroy the transistor. Layers grown at low temperature can stay strained well above that limit, up to the People–Bean curve, because forming the dislocations needs thermal activation: they are metastable, and a later hot step can make them relax. This is the second reason the thermal budget after the base growth is so tight, and why HBT designers grade the germanium and keep the average content and thickness modest. The compressive strain is also useful: it lowers the band gap of SiGe further than in relaxed material, about 75 meV per 10 % germanium, which gives the base its drift field and the transistor its high current gain.": "鍺原子比矽原子大：純鍺的晶格常數大了 {0} %，SiGe 則依鍺含量介於兩者之間。薄薄地長在矽晶圓上時，SiGe 層在平面方向採用矽的原子間距（受到壓縮），改為在垂直方向拉長：這就是擬晶成長，沒有缺陷。儲存的彈性能隨層厚以及晶格失配的平方增加。超過 Matthews–Blakeslee 臨界厚度後，在界面形成錯配差排來釋放應變就變得有利，差排的穿透臂會往上貫穿元件，形成漏電路徑與復合中心，毀掉電晶體。低溫成長的層可以遠超過這個極限仍保持應變，一直到 People–Bean 曲線，因為形成差排需要熱活化：這些層是亞穩態的，之後的高溫步驟可能讓它們鬆弛。這是基極成長後熱預算如此緊的第二個原因，也是 HBT 設計者讓鍺漸變、並控制平均含量與厚度的原因。壓縮應變也有好處：它讓 SiGe 的能隙比鬆弛材料縮得更多，每 {2} % 鍺約 {1} meV，這給了基極漂移電場，也給了電晶體高電流增益。", "Stable (Matthews–Blakeslee)": "穩定（Matthews–Blakeslee）", "Metastable": "亞穩態", "Relaxed, misfit dislocations": "鬆弛、錯配差排", "Si atoms": "Si 原子", "Strain of the SiGe layer on silicon.": "SiGe 層在矽上的應變。", "Lattice mismatch": "晶格失配", "Layer-average germanium that sets the strain energy.": "整層的平均鍺含量，決定應變能。", "Average Ge content": "平均 Ge 含量", "Matthews–Blakeslee equilibrium limit.": "Matthews–Blakeslee 平衡極限。", "Critical thickness (MB)": "臨界厚度（MB）", "Stable, metastable or relaxed.": "穩定、亞穩態或鬆弛。", "SiGe layer state": "SiGe 層狀態", "meta­stable": "亞穩態", "stable": "穩定", "metastable": "亞穩態", "relaxed": "鬆弛", "Proportional to the Ge fraction.": "與 Ge 比例成正比。", "Lattice mismatch f": "晶格失配 f", "Force balance on a threading dislocation.": "穿透差排上的力平衡。", "Energy balance, metastable limit.": "能量平衡，亞穩態極限。", "Grows with f² times thickness.": "隨 f² 乘以厚度增加。", "Strain energy": "應變能", "E ∝ Y·f²·h per area": "單位面積 E ∝ Y·f²·h", "your layer 1 nm: metastable": "你的層 # nm：亞穩態", "your layer 1 nm: stable": "你的層 # nm：穩定", "your layer 1 nm: relaxed": "你的層 # nm：鬆弛", "Ge fraction x": "Ge 比例 x", "— strained": "— 應變", "- - relaxed": "- - 鬆弛", "SiGe on Si, atom by atom (mismatch ×15)": "長在 Si 上的 SiGe，原子示意（失配放大 ×#）", "Si substrate: a = 0.5431 nm": "Si 基板：a = # nm", "in-plane: same spacing as Si (compressed)": "平面方向：與 Si 間距相同（受壓縮）", "vertical: stretched (tetragonal)": "垂直方向：拉長（四方晶）", "misfit dislocation + threading arm": "錯配差排 + 穿透臂", "relaxed SiGe: own lattice constant": "鬆弛的 SiGe：恢復自己的晶格常數", "Critical thickness: stable, metastable or relaxed": "臨界厚度：穩定、亞穩態或鬆弛", "average Ge content": "平均 Ge 含量", "relaxes": "鬆弛", "typical HBT bases": "典型 HBT 基極", "your layer: 1 %, 1 nm": "你的層：# %，# nm", "f_T is set by the vertical profile, f_max by the lateral geometry: the base resistance and the collector-base capacitance": "f_T 由垂直輪廓決定，f_max 則由橫向結構決定：基極電阻與集極-基極電容", "f_T, the frequency where the current gain drops to one, is set by how quickly charge moves vertically: through the emitter, the base and the collector depletion region, plus the time to charge the junction capacitances through the transconductance. f_max, where the power gain drops to one, also depends on two parasitic elements set by the lateral layout: f_max = √(f_T/(8π R_B C_CB)). The base current has to travel sideways from the base contact, through the p+ polysilicon, the link region under the spacer and the thin intrinsic base under the emitter. The intrinsic part scales with the emitter width, which is why emitters are made as narrow as lithography and spacers allow; the self-aligned double-polysilicon structure brings the low-resistance p+ polysilicon within a spacer width of the emitter without alignment margin. C_CB is the depletion capacitance of the collector window under the base. A selectively implanted collector (SIC) adds doping only under the emitter: it shortens the collector transit and pushes the Kirk effect to higher current, at the price of a larger C_CB. Raise the current density and f_T first rises as the junction capacitances are charged faster, then collapses when the electron density in the collector cancels its doping and the base pushes into the collector, the Kirk effect.": "f_T 是電流增益降到 1 的頻率，取決於電荷垂直移動有多快：穿過射極、基極與集極空乏區，再加上經由轉導對接面電容充電的時間。f_max 是功率增益降到 1 的頻率，還取決於橫向佈局決定的兩個寄生元素：f_max = √(f_T/(#π R_B C_CB))。基極電流必須從基極接點橫向流過 p+ 多晶矽、間隙壁下方的連接區，以及射極下方薄薄的本質基極。本質部分與射極寬度成正比，所以射極要做到微影與間隙壁允許的最窄；自對準雙多晶矽結構把低電阻的 p+ 多晶矽帶到距射極一個間隙壁寬度的地方，不需要對準餘量。C_CB 是基極下方集極窗口的空乏電容。選擇性佈植集極（SIC）只在射極下方增加摻雜：縮短集極渡越，並把 Kirk 效應推到更大電流，代價是 C_CB 變大。提高電流密度時，f_T 先因接面電容充電變快而上升，接著當集極中的電子密度抵銷其摻雜、基極被推進集極時崩落，這就是 Kirk 效應。", "Electrons, f_T": "電子、f_T", "Base resistance, Kirk": "基極電阻、Kirk", "f_max, W_E": "f_max、W_E", "Depletion (C_CB)": "空乏區（C_CB）", "Intrinsic, link, extrinsic and contact parts.": "本質、連接、外質與接點各部分。", "Base resistance R_B": "基極電阻 R_B", "Depletion capacitance of the collector window.": "集極窗口的空乏電容。", "Collector–base capacitance": "集極-基極電容", "Current-gain cut-off at J_C.": "J_C 下的電流增益截止頻率。", "f_T at this current": "此電流下的 f_T", "Power-gain cut-off at J_C.": "J_C 下的功率增益截止頻率。", "f_max at this current": "此電流下的 f_max", "Sum along the base current path.": "沿基極電流路徑的總和。", "Base resistance": "基極電阻", "ε·area/depletion width.": "ε·面積/空乏寬度。", "Collector–base capacitance C_CB": "集極-基極電容 C_CB", "Onset of base push-out.": "基極外推開始的電流。", "Kirk current density": "Kirk 電流密度", "From f_T, R_B and C_CB.": "由 f_T、R_B 與 C_CB 求得。", "- - J_K (Kirk)": "- - J_K（Kirk）", "peak f_max (GHz)": "峰值 f_max (GHz)", "— peak f_max": "— 峰值 f_max", "- - peak f_T": "- - 峰值 f_T", "Double-poly self-aligned emitter–base: where R_B and C_CB come from": "雙多晶矽自對準射極-基極：R_B 與 C_CB 從哪裡來", "n+ poly emitter": "n+ 多晶矽射極", "nitride spacer": "氮化矽間隙壁", "oxide": "氧化層", "SiGe:C intrinsic base": "SiGe:C 本質基極", "STI": "STI", "SIC collector": "SIC 集極", "C_CB 1 fF: depletion 1 nm × collector window": "C_CB # fF：空乏 # nm × 集極窗口", "Budget at this current": "此電流下的預算", "contact": "接點", "base τ_B": "基極 τ_B", "collector τ_BC": "集極 τ_BC", "emitter + RC": "射極 + RC", "Kirk: base pushed into the collector": "Kirk：基極被推進集極"});
 window.I18N_ZH_PREFIX = {"÷ sequence": "÷ 序列", "prototype g:": "原型 g："};
@@ -13788,6 +13882,7 @@ input[type=range]{width:100%;accent-color:var(--accent);height:24px}
         <button data-v="ym" aria-pressed="false">Yield models (D0, die size)</button>
         <button data-v="sc" aria-pressed="false">Screening (GDBN, PAT)</button>
         <button data-v="lat" aria-pressed="false">Latent defects from the fab</button>
+        <button data-v="fb" aria-pressed="false">Front end vs back end</button>
       </div>
     </div>
 
@@ -13832,6 +13927,29 @@ input[type=range]{width:100%;accent-color:var(--accent);height:24px}
             <button class="chipbtn" data-d="scr">CMP micro-scratch</button>
             <button class="chipbtn" data-d="ion">Mobile ions (Na⁺, K⁺)</button>
             <button class="chipbtn" data-d="pid">Plasma (antenna) damage</button>
+          </div>
+        </div>
+        <div id="yd-c-fb" style="display:grid;gap:12px">
+          <div class="slider">
+            <div class="lab"><span class="term" tabindex="0" data-tip="Killer defects per cm² added by the front-end steps: isolation, gate stack, source/drain epitaxy, implant, anneal and silicide.">Front-end D0</span><span id="yd-fe-v"></span></div>
+            <input id="yd-fe" type="range" min="0" max="0.3" step="0.005" value="0.04">
+          </div>
+          <div class="slider">
+            <div class="lab"><span class="term" tabindex="0" data-tip="Killer defects per cm² added by the back-end steps: contacts, vias, wires, top metal and passivation.">Back-end D0</span><span id="yd-be-v"></span></div>
+            <input id="yd-be" type="range" min="0" max="0.3" step="0.005" value="0.06">
+          </div>
+          <div class="slider">
+            <div class="lab"><span class="term" tabindex="0" data-tip="Die-to-die spread of the threshold voltage from the front end (gate CD, work-function metal, fin or sheet thickness). A die fails parametric test outside ±30 mV.">Vth spread σ</span><span id="yd-sv-v"></span></div>
+            <input id="yd-sv" type="range" min="4" max="20" step="0.5" value="11">
+          </div>
+          <span class="term" tabindex="0" data-tip="Switch on design and process improvements; the panel on the right shows what each one is worth in good dies per wafer.">Improvements</span>
+          <div class="chips" id="yd-imp">
+            <button class="chipbtn" data-i="rv">Redundant vias</button>
+            <button class="chipbtn" data-i="sa">Self-aligned contacts + vias</button>
+            <button class="chipbtn" data-i="ws">Wire spreading + dummy fill</button>
+            <button class="chipbtn" data-i="dr">Front-end defect reduction</button>
+            <button class="chipbtn" data-i="apc">APC / SPC</button>
+            <button class="chipbtn" data-i="sr">SRAM repair</button>
           </div>
         </div>
         <div class="chips" id="yd-c-seed"><button class="chipbtn" id="yd-seed">New wafer (new random data)</button></div>
@@ -24669,7 +24787,7 @@ $("pk-step").addEventListener("input", e => { PK.s = +e.target.value; PK.p = 0.9
    TAB — yield & WAT: sparse WAT sites vs the CP wafer map, yield models, GDBN / PAT screening
    ========================================================= */
 const YDC = setupCanvas($("cvyd"), 1000, 520);
-const YD = {view:"map", sig:"edge", layer:"true", die:10, sites:1, amp:50, d0:0.1, al:2, gn:3, pk:4, seed:1, rev:0, dp:0, data:null, key:"", lat:"fm", sev:0.6, bih:48, vs:1.2, ppm:500};
+const YD = {view:"map", fe:0.04, be:0.06, sv:11, imp:[], sig:"edge", layer:"true", die:10, sites:1, amp:50, d0:0.1, al:2, gn:3, pk:4, seed:1, rev:0, dp:0, data:null, key:"", lat:"fm", sev:0.6, bih:48, vs:1.2, ppm:500};
 const YD_R = 150, YD_EE = 3, YD_RU = YD_R - YD_EE, YD_SPEC = 30, YD_K = 2;   // mm, mm, mm, mV, MHz per mV of ring-oscillator shift
 function ydSitePts(k){
   const pts = [[0, 0]], ring = (r, a0) => { for (let i=0;i<4;i++){ const a = a0 + i*Math.PI/2; pts.push([r*Math.cos(a), r*Math.sin(a)]); } };
@@ -25120,14 +25238,104 @@ function ydLatUpdate(){
   b += Q.frame + dotSvg(Q.X(-1), Q.Y(m0)) + `<text x="46" y="12" style="fill:var(--accent)">this die, s = ${YD.sev.toFixed(2)}</text>`;
   $("yd-p1").innerHTML = a; $("yd-p2").innerHTML = b;
 }
+/* ---------------- front end vs back end: layer-by-layer yield ---------------- */
+// share of each part's killer-defect density per module; v / w = share of it that is via-type / wire-type
+const YD_MOD = [
+  {p:"fe", k:"iso", name:"Isolation (STI, fins)", sh:0.25},
+  {p:"fe", k:"gate", name:"Gate stack (HKMG)", sh:0.35},
+  {p:"fe", k:"epi", name:"Source/drain epitaxy", sh:0.25},
+  {p:"fe", k:"imp", name:"Implant, anneal, silicide", sh:0.15},
+  {p:"be", k:"ct", name:"Contacts (MOL)", sh:0.15},
+  {p:"be", k:"lv", name:"Local vias V0–V2", sh:0.25, v:1},
+  {p:"be", k:"lw", name:"Local wires M0–M3 (EUV)", sh:0.30, w:1},
+  {p:"be", k:"gw", name:"Intermediate + global M4–M12", sh:0.20, v:0.5, w:0.5},
+  {p:"be", k:"top", name:"Top metal, pad, passivation", sh:0.10}
+];
+const YD_IMP = [
+  {k:"rv", name:"Redundant vias", txt:"an open needs both vias to fail"},
+  {k:"sa", name:"Self-aligned contacts + vias", txt:"misalignment no longer shorts a neighbour"},
+  {k:"ws", name:"Wire spreading + dummy fill", txt:"less critical area, flatter CMP"},
+  {k:"dr", name:"Front-end defect reduction", txt:"cleans and particle control"},
+  {k:"apc", name:"APC / SPC on the front end", txt:"run-to-run control cuts the Vth spread"},
+  {k:"sr", name:"SRAM row/column repair", txt:"spare rows and columns fix array defects"}
+];
+const YD_SRAM = 0.35, YD_LIM = 30;                                               // SRAM share of the die, Vth test limit (mV)
+const ydErf = x => { const t = 1/(1 + 0.3275911*Math.abs(x)), y = 1 - ((((1.061405429*t - 1.453152027)*t + 1.421413741)*t - 0.284496736)*t + 0.254829592)*t*Math.exp(-x*x); return x < 0 ? -y : y; };
+function ydFB(imp = YD.imp){
+  const on = k => imp.includes(k), A = (YD.die/10)**2, al = YD.al, sram = on("sr") ? 1 - YD_SRAM*0.9 : 1;
+  const sv = YD.sv*(on("apc") ? 0.6 : 1), yP = ydErf(YD_LIM/(Math.SQRT2*sv));
+  const rows = YD_MOD.map(m => {
+    let D = (m.p === "fe" ? YD.fe : YD.be)*m.sh;
+    if (m.p === "fe" && on("dr")) D *= 0.7;
+    if (m.v && on("rv")) D *= 1 - m.v*0.65;
+    if ((m.k === "ct" || m.k === "lv") && on("sa")) D *= 0.6;
+    if (m.k === "lw" && on("sa")) D *= 0.85;
+    if (m.w && on("ws")) D *= 1 - m.w*0.28;
+    D *= sram;
+    return Object.assign({}, m, {D, y: (1 + A*D/al)**(-al)});
+  });
+  const yK = p => rows.filter(r => r.p === p).reduce((a, r) => a*r.y, 1);
+  const yFE = yP*yK("fe"), yBE = yK("be"), Y = yFE*yBE, dpw = ydDPW(YD.die);
+  return {rows, yP, sv, yFE, yBE, Y, dpw, good: dpw*Y, A};
+}
+function drawYDfb(T){
+  const F = ydFB(), g = YD.dp;
+  panel(8, 8, 600, 504, "Yield, layer by layer: where the dies are lost");
+  const ymin = Math.max(0, Math.floor((100*F.Y - 4)/5)*5), X = v => 250 + 300*(v - ymin)/(100 - ymin);
+  txt(`${ymin} %`, X(ymin), 40, {al:"center", px:9}); txt("100 %", X(100), 40, {al:"center", px:9});
+  let cum = 100, y = 64;
+  const row = (lab, lost, col) => {
+    const after = cum*(1 - lost*g);
+    ctx.fillStyle = C.line; ctx.fillRect(X(ymin), y - 7, X(100) - X(ymin), 14);
+    ctx.fillStyle = C.muted; ctx.globalAlpha = 0.35; ctx.fillRect(X(ymin), y - 7, Math.max(0, X(after) - X(ymin)), 14); ctx.globalAlpha = 1;
+    ctx.fillStyle = col; ctx.fillRect(X(after), y - 7, Math.max(1.5, X(cum) - X(after)), 14);
+    txt(lab, 22, y, {px:11, col:C.fg});
+    txt(`−${(100*lost).toFixed(2)} %`, 562, y, {px:10, col, w:700});
+    cum = after; y += 31;
+  };
+  const head = (lab, yv, col) => { ctx.fillStyle = col; ctx.globalAlpha = 0.12; ctx.fillRect(14, y - 11, 588, 22); ctx.globalAlpha = 1; txt(lab, 22, y, {px:11, col, w:700}); txt(`${(100*yv).toFixed(1)} %`, 596, y, {al:"right", px:11, col, w:700}); y += 31; };
+  head("FRONT END (FEOL)", F.yFE, C.electron);
+  row(`Parametric: Vth spread σ ${F.sv.toFixed(1)} mV`, 1 - F.yP, C.electron);
+  F.rows.filter(r => r.p === "fe").forEach(r => row(r.name, 1 - r.y, C.electron));
+  head("BACK END (BEOL)", F.yBE, C.hole);
+  F.rows.filter(r => r.p === "be").forEach(r => row(r.name, 1 - r.y, C.hole));
+  ctx.strokeStyle = C.fg; ctx.lineWidth = 1; pl([[22, y - 14], [596, y - 14]]);
+  txt("Die yield", 22, y + 2, {px:12, col:C.fg, w:700}); txt(`${(100*F.Y).toFixed(1)} %`, 596, y + 2, {al:"right", px:13, col:C.accent, w:700});
+  ctx.fillStyle = C.accent; ctx.fillRect(X(ymin), y - 5, Math.max(0, X(100*F.Y) - X(ymin))*g, 12);
+
+  panel(616, 8, 376, 504, "Front end vs back end");
+  const big = (lab, v, x, col) => { txt(lab, x, 50, {al:"center", px:10, col:C.fg}); txt(v, x, 74, {al:"center", px:20, col, w:700}); };
+  big("front end", `${(100*F.yFE).toFixed(1)} %`, 682, C.electron); big("back end", `${(100*F.yBE).toFixed(1)} %`, 804, C.hole); big("total", `${(100*F.Y).toFixed(1)} %`, 924, C.accent);
+  txt(`${F.dpw.toFixed(0)} gross dies → ${F.good.toFixed(0)} good dies per wafer`, 804, 104, {al:"center", px:11, col:C.fg, w:700});
+  // share of the loss, on a log scale so the parts add up: −ln Y
+  const lp = -Math.log(F.yP), lf = -Math.log(F.yFE) - lp, lb = -Math.log(F.yBE), lt = lp + lf + lb || 1;
+  txt("Share of the yield loss", 632, 136, {px:11, col:C.fg, w:700});
+  let bx = 632; [[lp, C.electron, .5], [lf, C.electron, 1], [lb, C.hole, 1]].forEach(([v, c, o]) => { const w = 344*v/lt; ctx.fillStyle = c; ctx.globalAlpha = o; ctx.fillRect(bx, 148, w, 18); bx += w; }); ctx.globalAlpha = 1;
+  txt(`FE parametric ${(100*lp/lt).toFixed(0)} % · FE defects ${(100*lf/lt).toFixed(0)} % · BE ${(100*lb/lt).toFixed(0)} %`, 632, 180, {px:10, col:C.fg});
+  // what each improvement is worth on its own, from the current setting
+  txt("Improvements: good dies per wafer", 632, 212, {px:11, col:C.fg, w:700});
+  YD_IMP.forEach((m, i) => {
+    const on = YD.imp.includes(m.k), alt = ydFB(on ? YD.imp.filter(k => k !== m.k) : YD.imp.concat(m.k)), d = on ? F.good - alt.good : alt.good - F.good, yy = 236 + i*40;
+    ctx.fillStyle = on ? C.channel : C.line; ctx.beginPath(); ctx.arc(640, yy, 5, 0, 6.283); ctx.fill();
+    txt(m.name, 652, yy, {px:11, col: on ? C.fg : C.muted, w: on ? 700 : 500});
+    txt(`${on ? "on: " : "off: would add "}+${d.toFixed(1)}`, 976, yy, {al:"right", px:10, col: on ? C.channel : C.muted, w:700});
+    txt(m.txt, 652, yy + 15, {px:9});
+  });
+  const base = ydFB([]);
+  txt(`No improvements: ${base.good.toFixed(0)} good dies (${(100*base.Y).toFixed(1)} %)`, 632, 484, {px:10, col:C.fg});
+  txt(`Now: ${F.good.toFixed(0)} good dies (${(100*F.Y).toFixed(1)} %), +${(F.good - base.good).toFixed(0)}`, 632, 500, {px:10, col:C.accent, w:700});
+}
 function drawYD(dt, T){
   begin(YDC); ydEnsure(); ctx.fillStyle = C.panel2; ctx.fillRect(0, 0, 1000, 520);
+  if (YD.view === "fb"){ drawYDfb(T); return; }
   if (YD.view === "lat") drawYDlat(T); else if (YD.view === "ym") drawYDym(T); else if (YD.view === "sc"){ YD.scr = YD.scr || ydScreen(); drawYDsc(T); } else drawYDmap(T);
 }
 function ydTick(dt){ if (!(dt >= 0)) return; YD.rev = Math.min(1, YD.rev + (reduce ? 1 : dt/3)); YD.dp = Math.min(1, YD.dp + (reduce ? 1 : dt/2.5)); }
 
 /* ---------------- DOM ---------------- */
 const YDINFO = {
+  fb:{pill:"FE/BE", name:"Front end vs back end yield", sub:"Every layer adds its own defects: the die yield is the product of the front-end and back-end yields",
+    text:"A die only works if every layer works, so the die yield is the product of the yields of all layers: Y = Y_param · Π Y_FE · Π Y_BE. Each layer's killer defects follow the negative-binomial model with its share of the defect density. The front end builds the transistors: its defects (voids in the isolation, gate-oxide pinholes, merged or faulted source/drain epitaxy, silicide spikes) are buried under the wiring and are mostly found only at the final electrical test, and it adds a parametric loss: dies whose threshold voltage spread pushes them outside the test limit even though nothing is broken. The back end adds a dozen or more wiring levels across the whole die, so at advanced nodes it usually carries the larger share of random shorts and opens; the single biggest back-end detractor is the via, because a die has billions of them and one open is enough. The fixes differ. Back-end losses respond strongly to design: redundant vias (two vias fail together with probability p² instead of p), wire spreading and dummy fill (less critical area, flatter CMP) and self-aligned contacts and vias (misalignment no longer shorts). Front-end losses respond to process control: cleans and particle reduction for defects, APC and SPC on gate CD and work-function metal for the Vth spread. SRAM row and column repair helps both, because a defect inside a memory array can be replaced by a spare. The right panel shows what each improvement is worth in good dies per wafer from the current setting; the waterfall on the left shows which layer loses the most, and the box below suggests where to look. The split of the defect density between modules is illustrative, not data from a particular fab."},
   map:{pill:"MAP", name:"Wafer map and WAT sampling", sub:"The fab measures a few test sites, the tester measures every die: what to do where WAT has no data",
     text:"WAT (wafer acceptance test) measures test structures (PCM, testkeys) that sit in the scribe lines between the dies, at only 5 to 13 sites per wafer and often on only some wafers of a lot. Its job is to prove that the process was on target, not to map every die. CP (circuit probe, wafer sort) tests every die, so the bin map covers the whole wafer but only tells you pass, fail and the bin. When a low-yield area falls between WAT sites, as an edge ring usually does because the outermost site sits 15–20 mm inside the edge, the WAT report can be fully in spec while the yield is poor. The way out is to combine data. The shape of the failing area points to a process step. Parameters measured on every die at CP, such as a ring-oscillator frequency, IDDQ or Vmin, can be calibrated against WAT where both exist and turned into a ΔVth map of the whole wafer. Inline data (thickness, CD, defect scans) usually has more points than WAT. Defect-type signatures such as a scratch, a reticle repeat or a probe-card fault leave no trace in WAT or in the ring oscillator: they need the defect scan, the position in the reticle field or the tester's per-site yield."},
   ym:{pill:"D0", name:"Yield models", sub:"Random defects, die size and clustering: Poisson, Murphy and negative binomial",
@@ -25182,6 +25390,7 @@ Object.assign(TIP, {
   "Field fallout":"Latent dies of this type that would fail in the customer's first year."
 });
 const YDLEG = {
+  fb:[["electron","Front-end loss"],["hole","Back-end loss"],["accent","Die yield"],["channel","Improvement on"]],
   map:[["channel","Pass (bin 1)"],["hole","Parametric fail (bin 2)"],["accent","Functional / defect fail (bin 3)"],["metal","Contact fail (bin 5)"],["fg","WAT site (PCM in the scribe line)"]],
   ym:[["channel","Good die"],["hole","Killed by a defect"],["fg","Killer defect"]],
   lat:[["accent","Metal / copper"],["oxide","Oxide / dielectric"],["si","Silicon"],["hole","Defect, damage, failure"],["electron","Current / electrons"]],
@@ -25195,14 +25404,15 @@ function updateYD(){
   document.querySelectorAll("#yd-view button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === v));
   ydChip("#yd-sig button", "s", YD.sig); ydChip("#yd-layer button", "l", YD.layer);
   const LV = v === "lat";
-  const vis = {"yd-c-sig":v === "map" || v === "sc", "yd-c-layer":v === "map", "yd-c-sites":v === "map", "yd-c-amp":v === "map" || v === "sc", "yd-c-d0":!LV, "yd-c-die":!LV, "yd-c-seed":!LV,
-    "yd-c-lat":LV, "yd-c-sev":LV, "yd-c-bih":LV, "yd-c-vs":LV, "yd-c-ppm":LV, "yd-c-al":v === "ym", "yd-c-gn":v === "sc", "yd-c-pk":v === "sc", "yd-diag-card":v !== "ym"};
+  const vis = {"yd-c-sig":v === "map" || v === "sc", "yd-c-layer":v === "map", "yd-c-sites":v === "map", "yd-c-amp":v === "map" || v === "sc", "yd-c-d0":!LV && v !== "fb", "yd-c-die":!LV, "yd-c-seed":!LV && v !== "fb", "yd-c-fb":v === "fb",
+    "yd-c-lat":LV, "yd-c-sev":LV, "yd-c-bih":LV, "yd-c-vs":LV, "yd-c-ppm":LV, "yd-c-al":v === "ym" || v === "fb", "yd-c-gn":v === "sc", "yd-c-pk":v === "sc", "yd-diag-card":v !== "ym"};
   Object.entries(vis).forEach(([id, on]) => $(id).hidden = !on);
   $("yd-die-v").textContent = `${YD.die} mm`; $("yd-sites-v").textContent = `${D.sites.length} sites`; $("yd-amp-v").textContent = `${YD.amp} mV`;
   $("yd-d0-v").textContent = `${YD.d0.toFixed(2)} /cm²`; $("yd-al-v").textContent = YD.al >= 8 ? "≥ 8 (random)" : YD.al.toFixed(1);
   $("yd-gn-v").textContent = `≥ ${YD.gn} of 8`; $("yd-pk-v").textContent = `${YD.pk} σ`;
   setHTML("yd-legend", YDLEG[v].map(([c, l]) => rfSw(c) + l + "</span>").join(""));
   if (LV){ ydLatUpdate(); return; }
+  if (v === "fb"){ ydFBUpdate(); return; }
   $("yd-diag-h").textContent = "What this signature suggests";
   const st = ydStats(), A = (YD.die/10)**2;
   YD.scr = ydScreen(); const sc = YD.scr;
@@ -25240,6 +25450,59 @@ function updateYD(){
     + `<li>Yield per position in the 2×2 reticle field: ${st.ret.map(x => x.toFixed(0)).join(" / ")} %</li>`
     + `<li>WAT: ${st.watIn} of ${D.sites.length} sites in spec</li></ul>`);
   drawYDPlots(st, sc);
+}
+const YD_FIX = {
+  par:"APC / SPC on gate CD, fin or sheet thickness and work-function metal; on the design side, guard-banding or adaptive voltage scaling.",
+  iso:"Inline SEM review of the trench fill (voids) and fin CD; front-end defect reduction.",
+  gate:"Gate-oxide integrity test structures; ALD uniformity of the high-k layer; front-end defect reduction.",
+  epi:"Pre-epitaxy clean, control of source/drain merging and faceting; front-end defect reduction.",
+  imp:"Junction-leakage test structures; anneal and silicide uniformity.",
+  ct:"Self-aligned contacts; contact-chain resistance and contact-to-gate leakage tests.",
+  lv:"Redundant vias and self-aligned vias; via-chain tests and EUV dose for the via layers.",
+  lw:"Wire spreading and dummy fill; comb and serpentine test structures; EUV stochastic defects.",
+  gw:"Redundant vias and wider spacing on the upper levels.",
+  top:"Pad and passivation cleanliness; thick top metal rarely limits yield."
+};
+Object.assign(TIP, {
+  "Front-end yield":"Parametric yield times the yield of the front-end layers.",
+  "Back-end yield":"Product of the yields of the contacts, vias, wires and top metal.",
+  "Die yield":"Front-end yield times back-end yield.",
+  "Good dies / wafer":"Gross dies per wafer times the die yield.",
+  "Layer yield":"Negative-binomial yield of one layer with its own defect density.",
+  "Die yield model":"A die works only if every layer works.",
+  "Parametric yield":"Share of dies whose Vth shift stays inside the ±30 mV test limit.",
+  "Redundant via":"Two vias in parallel fail only if both fail.",
+  "SRAM repair":"Defects inside the memory arrays are replaced by spare rows and columns."
+});
+function ydFBUpdate(){
+  const F = ydFB();
+  $("yd-fe-v").textContent = `${YD.fe.toFixed(3)} /cm²`; $("yd-be-v").textContent = `${YD.be.toFixed(3)} /cm²`; $("yd-sv-v").textContent = `${YD.sv.toFixed(1)} mV`;
+  document.querySelectorAll("#yd-imp button").forEach(b => { const on = YD.imp.includes(b.dataset.i); b.setAttribute("aria-pressed", on); b.style.borderColor = on ? "var(--accent)" : ""; b.style.color = on ? "var(--accent)" : ""; });
+  renderRo($("yd-ro"), [["Front-end yield", `${(100*F.yFE).toFixed(1)} %`], ["Back-end yield", `${(100*F.yBE).toFixed(1)} %`], ["Die yield", `${(100*F.Y).toFixed(1)} %`], ["Good dies / wafer", `${F.good.toFixed(0)}`]]);
+  const via = F.rows.find(r => r.k === "lv");
+  renderEq($("yd-eq"), [
+    {name:"Layer yield", f:"Y_i = (1 + A·D_i/α)^(−α)", sub:`A = ${F.A.toFixed(2)} cm², α = ${YD.al.toFixed(1)}; local vias: D = ${via.D.toFixed(4)} /cm² → ${(100*via.y).toFixed(2)} %`},
+    {name:"Die yield model", f:"Y = Y_param · Π Y_FE · Π Y_BE", sub:`${(100*F.yP).toFixed(1)} % · ${(100*F.yFE/F.yP).toFixed(1)} % · ${(100*F.yBE).toFixed(1)} % = ${(100*F.Y).toFixed(1)} %`},
+    {name:"Parametric yield", f:"Y_param = erf(30 mV / (√2·σ))", sub:`σ = ${F.sv.toFixed(1)} mV → ${(100*F.yP).toFixed(2)} %`},
+    {name:"Redundant via", f:"P_open = p → p² for a double via", sub:"modelled as −65 % of the via-type defects (not every via can be doubled)"},
+    {name:"SRAM repair", f:"D_eff = D · (1 − f_SRAM · r)", sub:`f_SRAM = ${YD_SRAM}, r = 0.9 → D × ${(1 - YD_SRAM*0.9).toFixed(3)} when on`}
+  ]);
+  const cand = [{k:"par", name:"Parametric (Vth spread)", p:"fe", l:-Math.log(F.yP)}].concat(F.rows.map(r => ({k:r.k, name:r.name, p:r.p, l:-Math.log(r.y)}))).sort((a, b) => b.l - a.l);
+  $("yd-diag-h").textContent = "Biggest yield detractors";
+  setHTML("yd-diag", cand.slice(0, 3).map(c => `<p style="margin:10px 0 0;font-weight:700">${c.name}</p><p style="margin:0;color:var(--${c.p === "fe" ? "electron" : "hole"})">${c.p === "fe" ? "front end" : "back end"} · −${(100*(1 - Math.exp(-c.l))).toFixed(2)} %</p><p style="margin:0">${YD_FIX[c.k]}</p>`).join(""));
+  const As = range(0.05, 4, 80), sv = YD.die;
+  const yAt = (a, part) => { YD.die = 10*Math.sqrt(a); const G = ydFB(); return part === "fe" ? G.yFE : part === "be" ? G.yBE : G.Y; };
+  const P = axesR(300, 230, {l:38,r:10,t:28,b:30}, 0, 4, 40, 100, 1, 10, "die area A (cm²)", "yield (%)");
+  let a = P.s + [["electron", "fe"], ["hole", "be"], ["accent", "all"]].map(([c, k]) => `<path d="${pathOf(As.map(x => [x, 100*yAt(x, k)]), P.X, P.Y)}" stroke="var(--${c})" stroke-width="2.2" fill="none"/>`).join("");
+  YD.die = sv;
+  a += P.frame + dotSvg(P.X(F.A), P.Y(100*F.Y)) + `<text x="44" y="12" style="fill:var(--electron)">— front end</text><text x="122" y="12" style="fill:var(--hole)">— back end</text><text x="196" y="12" style="fill:var(--accent)">— die</text>`;
+  const sets = [["none", []], ["BE fixes", ["rv", "sa", "ws"]], ["FE fixes", ["dr", "apc"]], ["all six", YD_IMP.map(m => m.k)]].map(([l, im]) => [l, ydFB(im).good]);
+  const mx = Math.max(10, ...sets.map(q => q[1]), F.good), st = niceStep(mx/4);
+  const Q = axesR(220, 230, {l:40,r:8,t:28,b:30}, 0, 4, 0, Math.ceil(1.1*mx/st)*st, 1, st, "", "good dies / wafer");
+  let b = Q.s + sets.map(([l, v], k) => `<rect x="${Q.X(k + 0.15).toFixed(1)}" y="${Q.Y(v).toFixed(1)}" width="${(Q.X(0.7) - Q.X(0)).toFixed(1)}" height="${(Q.Y(0) - Q.Y(v)).toFixed(1)}" fill="var(--${k === 1 ? "hole" : k === 2 ? "electron" : k === 3 ? "channel" : "muted"})"/><text x="${Q.X(k + 0.5).toFixed(1)}" y="${(Q.Y(v) - 4).toFixed(1)}" text-anchor="middle" style="font-size:8px">${v.toFixed(0)}</text><text x="${Q.X(k + 0.5).toFixed(1)}" y="212" text-anchor="middle" style="font-size:8px">${l}</text>`).join("");
+  b += `<line x1="40" x2="212" y1="${Q.Y(F.good)}" y2="${Q.Y(F.good)}" stroke="var(--accent)" stroke-dasharray="4 3"/><text x="44" y="12" style="fill:var(--accent)">-- now</text>`;
+  b += Q.frame;
+  $("yd-p1").innerHTML = a; $("yd-p2").innerHTML = b;
 }
 function drawYDPlots(st, sc){
   const D = YD.data, v = YD.view, step = Math.max(1, Math.ceil(D.dies.length/1200)), sub = D.dies.filter((d, k) => k % step === 0);
@@ -25287,6 +25550,8 @@ document.querySelectorAll("#yd-view button").forEach(b => b.addEventListener("cl
 document.querySelectorAll("#yd-sig button").forEach(b => b.addEventListener("click", () => { YD.sig = b.dataset.s; updateYD(); }));
 document.querySelectorAll("#yd-layer button").forEach(b => b.addEventListener("click", () => { YD.layer = b.dataset.l; updateYD(); }));
 $("yd-seed").addEventListener("click", () => { YD.seed++; updateYD(); });
+document.querySelectorAll("#yd-imp button").forEach(b => b.addEventListener("click", () => { const k = b.dataset.i; YD.imp = YD.imp.includes(k) ? YD.imp.filter(q => q !== k) : YD.imp.concat(k); updateYD(); }));
+[["yd-fe","fe"],["yd-be","be"],["yd-sv","sv"]].forEach(([id, k]) => $(id).addEventListener("input", e => { YD[k] = +e.target.value; updateYD(); }));
 document.querySelectorAll("#yd-lat button").forEach(b => b.addEventListener("click", () => { YD.lat = b.dataset.d; updateYD(); }));
 [["yd-sev","sev"],["yd-bih","bih"],["yd-vs","vs"],["yd-ppm","ppm"]].forEach(([id, k]) => $(id).addEventListener("input", e => { YD[k] = +e.target.value; updateYD(); }));
 [["yd-die","die"],["yd-sites","sites"],["yd-amp","amp"],["yd-d0","d0"],["yd-al","al"],["yd-gn","gn"],["yd-pk","pk"]].forEach(([id, k]) => $(id).addEventListener("input", e => { YD[k] = +e.target.value; updateYD(); }));
