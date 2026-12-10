@@ -10654,6 +10654,199 @@ Object.assign(window.I18N_ZH, {
 });
 Object.assign(window.I18N_ZH, {"Learning path": "學習路徑", "Close learning path": "關閉學習路徑", "Reset progress": "重設進度", "Suggested order, from the physics of the crystal to complete systems. A tab is ticked once you have spent a few seconds in it.": "建議的學習順序，從晶體的物理到完整系統。在分頁停留幾秒後就會自動打勾。", "tabs visited": "個分頁已看過", "Continue with": "接著看", "You have visited every tab.": "你已經看過所有分頁了。", "Foundations": "基礎", "Bands, carriers and doping, then the two structures everything else is built from.": "能帶、載子與摻雜，然後是其他一切的兩個基本結構。", "Devices and their limits": "元件與它們的極限", "How real transistors leak, break down and vary, and the other device families: bipolar, wide-gap power and optoelectronics.": "真實電晶體如何漏電、崩潰與變異，以及其他元件家族：雙極性、寬能隙功率元件與光電元件。", "Circuits": "電路", "From the inverter and the current mirror to analog blocks, memory, power management and on-chip capacitors.": "從反相器與電流鏡，到類比方塊、記憶體、電源管理與晶片上的電容。", "Design and manufacturing": "設計與製造", "How a design becomes a layout, and how the fab builds, measures and tests it.": "設計如何變成佈局，以及晶圓廠如何製造、量測與測試它。", "Package and reliability": "封裝與可靠度", "Getting the chip into a package, keeping it cool and powered, and making it survive ESD, latch-up and ageing.": "把晶片放進封裝、讓它散熱並供電，並讓它撐過 ESD、閂鎖效應與老化。", "Signals and interfaces": "訊號與介面", "Wires as transmission lines, chip-to-chip interfaces and high-frequency passives.": "把導線當成傳輸線、晶片之間的介面，以及高頻被動元件。", "Communications and radar": "通訊與雷達", "Modulation and OFDM, then a complete 77 GHz radar from the PLL to the antennas and the signal processing.": "調變與 OFDM，然後是一整套 # GHz 雷達，從 PLL 到天線與訊號處理。"});
 Object.assign(window.I18N_ZH, {"E_F − E_v = # eV, # % ionized": "E_F − E_v = # eV，# % 游離"});
+Object.assign(window.I18N_ZH, {
+"CPP # nm": "CPP # nm",
+"MMP # nm": "MMP # nm",
+"← a real # nm": "← 真正的 # nm",
+"# gates in # nm": "{1} nm 內有 {0} 個閘極",
+"FinFET: gate on # sides of each fin": "FinFET：閘極包住每個鰭片的 # 個面",
+"Side by side (A grey, B orange)": "並排比較（A 灰色，B 橘色）",
+"Transistor density": "電晶體密度",
+"SRAM bit cell": "SRAM 位元單元",
+"Gate pitch CPP": "閘極間距 CPP",
+"Metal pitch MMP": "金屬間距 MMP",
+"B / A: density ×# · CPP ×#": "B / A：密度 ×# · CPP ×#",
+"MMP ×# · SRAM cell ×#": "MMP ×# · SRAM 單元 ×#",
+"MMP — · SRAM cell ×#": "MMP — · SRAM 單元 ×#",
+"MMP ×# · SRAM cell —": "MMP ×# · SRAM 單元 —",
+"MMP — · SRAM cell —": "MMP — · SRAM 單元 —",
+"Published claim:": "官方宣稱：",
+"No published claim for this pair": "這一組沒有官方宣稱",
+"no published claim for this pair": "這一組沒有官方宣稱",
+"TSMC (Cortex-A#): #–#× area": "TSMC（Cortex-A#）：面積 #–#×",
+"+#–# % speed": "速度 +#–# %",
+"−#–# % energy": "能耗 −#–# %",
+"by FinFlex cell": "依 FinFlex 單元而定",
+"Process nodes · TSMC, Samsung and Intel from # nm to # nm · FinFET and gate-all-around": "製程節點 · TSMC、Samsung 與 Intel 從 # nm 到 # nm · FinFET 與閘極全環繞",
+"Process nodes (# nm · # nm)": "製程節點（# nm · # nm）",
+"Process nodes compared": "製程節點比較",
+"Gate and metal pitch drawn to scale: the name is a label, the pitches are the shrink": "閘極與金屬間距按比例繪製：名稱只是標籤，間距才是真正的微縮",
+"Process node view": "製程節點檢視",
+"Compare nodes": "比較節點",
+"# nm → # nm: FinFlex vs GAA": "# nm → # nm：FinFlex vs GAA",
+"Gate (CPP)": "閘極（CPP）",
+"Metal track (MMP)": "金屬走線（MMP）",
+"A real # nm": "真正的 # nm",
+"Transistor density of node B divided by node A.": "節點 B 的電晶體密度除以節點 A。",
+"Density B/A": "密度 B/A",
+"Gate pitch of B relative to A. Below # means a tighter pitch.": "B 相對於 A 的閘極間距。小於 # 代表間距更緊密。",
+"Tightest metal pitch of B relative to A.": "B 相對於 A 的最小金屬間距。",
+"SRAM bit-cell area of B relative to A. Close to # means SRAM barely shrank.": "B 相對於 A 的 SRAM 位元單元面積。接近 # 代表 SRAM 幾乎沒有縮小。",
+"The older or reference process, drawn on the left.": "較舊或作為參考的製程，畫在左邊。",
+"Node A": "節點 A",
+"The process to compare with A, drawn on the right at the same scale.": "要和 A 比較的製程，以相同比例畫在右邊。",
+"Node B": "節點 B",
+"TSMC FinFlex: N#E standard cells with different numbers of fins in their two transistor rows. More fins: faster but larger.": "TSMC FinFlex：N#E 標準單元的兩排電晶體可用不同的鰭片數。鰭片越多越快，但面積越大。",
+"N#E FinFlex cell": "N#E FinFlex 單元",
+"FinFlex cell": "FinFlex 單元",
+"#-# fin": "#-# 鰭片",
+"Effective channel width the circuit needs for its drive current. A FinFET can only give it in whole fins; a nanosheet's width can be drawn to any value.": "電路為了驅動電流所需的等效通道寬度。FinFET 只能以整數個鰭片提供；奈米片的寬度則可以畫成任意值。",
+"Drive width needed": "所需驅動寬度",
+"Transistor density, as listed on Wikipedia (mostly WikiChip / TechInsights estimates).": "電晶體密度，取自 Wikipedia（多為 WikiChip / TechInsights 的估計值）。",
+"How much of the density gain the two pitches explain; the rest comes from cell design (DTCO).": "兩種間距能解釋多少密度提升；其餘來自單元設計（DTCO）。",
+"Pitch area": "間距面積",
+"= ×# from the pitches; ×# from cell design (DTCO)": "= 間距貢獻 ×#；單元設計（DTCO）貢獻 ×#",
+"The foundry's own speed, power and area claim for this pair, where one is published.": "晶圓廠對這一組公布的速度、功耗與面積宣稱（若有公布）。",
+"Claim": "宣稱",
+"foundry claim, newer vs older": "晶圓廠宣稱，新節點 vs 舊節點",
+"TSMC (Cortex-A#): #–#× area, +#–# % speed, −#–# % energy, by FinFlex cell": "TSMC（Cortex-A#）：面積 #–#×、速度 +#–# %、能耗 −#–# %，依 FinFlex 單元而定",
+"A node name is a generation label, not a measurement.": "節點名稱是世代標籤，不是量測值。",
+"Name vs size": "名稱 vs 尺寸",
+"\"# nm\": CPP # nm, MMP #–# nm, gate length ≈ # nm (IRDS #)": "「# nm」：CPP # nm、MMP #–# nm、閘極長度 ≈ # nm（IRDS #）",
+"Scaling trends": "微縮趨勢",
+"Transistor density versus year, or drive width versus footprint": "電晶體密度對年份，或驅動寬度對佔用面積",
+"year of volume production": "量產年份",
+"MTr/mm² (log)": "MTr/mm²（對數）",
+"Gate pitch versus metal pitch, or published performance and power claims": "閘極間距對金屬間距，或官方公布的效能與功耗宣稱",
+"smaller = denser (bottom left)": "越小越密（左下）",
+"N#B and SF#: MMP not published": "N#B 與 SF#：未公布 MMP",
+"Every two to three years a foundry introduces a new node, but the number in its name stopped matching any physical dimension around #. TSMC N# has a contacted gate pitch of # nm and a tightest metal pitch of # nm; its gates are about # nm long. The real gains come from shrinking those pitches, which sets how many transistors fit in a standard cell row, and from design-technology co-optimisation: fewer metal tracks per cell, fewer fins per transistor, contacts placed over the gate. From N# to N# TSMC moved to EUV for the tightest layers and gained #× in density. From N# to N# the gate pitch barely moved (# → #–# nm) while the metal pitch shrank to # nm, so logic density rose about #× but SRAM cells hardly shrank at all, a sign that classic scaling is running out. At # nm the industry split: TSMC kept FinFETs and added FinFlex, Samsung switched to gate-all-around nanosheets (MBCFET) a generation early, and TSMC N# and Intel #A followed with GAA at # nm-class nodes. Compare any two processes: the left panel is A, the right is B, both at the same scale, with a real # nm bar for reference.": "晶圓廠每兩到三年推出一個新節點，但名稱裡的數字大約從 # 年起就不再對應任何實體尺寸。TSMC N# 的接觸閘極間距是 # nm、最小金屬間距是 # nm；閘極長度約 # nm。真正的進步來自縮小這些間距（決定一排標準單元能放多少電晶體），以及設計與製程共同最佳化：每個單元更少的金屬軌道、每個電晶體更少的鰭片、把接觸放在閘極上方。從 N# 到 N#，TSMC 在最緊密的層改用 EUV，密度提升 # 倍。從 N# 到 N#，閘極間距幾乎沒動（# → #–# nm），金屬間距則縮到 # nm，所以邏輯密度提升約 # 倍，但 SRAM 單元幾乎沒有縮小，這顯示傳統微縮已接近盡頭。到了 # nm，業界分道揚鑣：TSMC 保留 FinFET 並加入 FinFlex；Samsung 提早一代改用閘極全環繞奈米片（MBCFET）；TSMC N# 與 Intel #A 則在 # nm 級節點跟進 GAA。任選兩個製程比較：左邊是 A、右邊是 B，比例相同，並附上真正 # nm 的長度作參考。",
+"Explain the terms: node name, CPP, MMP, density, SRAM cell, FinFlex, GAA, PPA": "名詞解釋：節點名稱、CPP、MMP、密度、SRAM 單元、FinFlex、GAA、PPA",
+"What \"# nm\" and \"# nm\" really mean": "「# nm」與「# nm」到底是什麼意思",
+"The name is a <b>generation label</b>, not a size. \"# nm\" does not mean any feature is # nm: an N# gate pitch is # nm and its gate length is around # nm (IRDS #).": "名稱是<b>世代標籤</b>，不是尺寸。「# nm」並不代表任何結構是 # nm：N# 的閘極間距是 # nm，閘極長度約 # nm（IRDS #）。",
+"What shrinks are the <b>pitches</b>: the contacted gate pitch (CPP) across the transistor row and the minimum metal pitch (MMP) of the tightest wires. A standard cell is a few CPP wide and a few metal tracks tall.": "真正縮小的是<b>間距</b>：沿電晶體排的接觸閘極間距（CPP），以及最密導線的最小金屬間距（MMP）。一個標準單元寬幾個 CPP、高幾條金屬軌道。",
+"A new node also wins area with <b>design-technology co-optimisation</b>: fewer fins per transistor, fewer metal tracks per cell, contacts over the gate, single diffusion breaks.": "新節點也靠<b>設計與製程共同最佳化</b>節省面積：每個電晶體更少的鰭片、每個單元更少的金屬軌道、閘極上方接觸、單一擴散隔斷。",
+"The transistor itself changed: <b>FinFET</b> from #/# nm to TSMC N#, <b>gate-all-around</b> nanosheets at Samsung # nm (MBCFET), TSMC N# and Intel #A (RibbonFET).": "電晶體本身也改變了：從 #/# nm 到 TSMC N# 使用 <b>FinFET</b>；Samsung # nm（MBCFET）、TSMC N# 與 Intel #A（RibbonFET）使用<b>閘極全環繞</b>奈米片。",
+"All processes in this tab:": "本分頁的所有製程：",
+"Process": "製程",
+"Density (MTr/mm²)": "密度（MTr/mm²）",
+"SRAM (µm²)": "SRAM（µm²）",
+"Production": "量產",
+"# risk, # volume": "# 年風險試產，# 年量產",
+"# Q# volume": "# 年 Q# 量產",
+"GAA MBCFET": "GAA MBCFET",
+"GAA RibbonFET": "GAA RibbonFET",
+"GAA nanosheet": "GAA 奈米片",
+"Figures as listed in Wikipedia's \"# nm\", \"# nm\", \"# nm\" and \"# nm process\" articles (December #). Transistor densities there are mostly estimates by WikiChip and TechInsights; foundries publish few pitches, and different sources disagree by a few nm. Treat the numbers as representative, not as design rules.": "數據取自 Wikipedia 的「# nm」、「# nm」、「# nm」與「# nm process」條目（# 年 12 月）。其中電晶體密度多為 WikiChip 與 TechInsights 的估計值；晶圓廠公布的間距很少，不同來源相差數 nm。請把這些數字當作代表值，而非設計規則。",
+"Technology node": "技術節點",
+"A process generation. Since about # the number in its name no longer matches any physical dimension.": "一個製程世代。大約從 # 年起，名稱中的數字已不再對應任何實體尺寸。",
+"CPP (contacted poly pitch)": "CPP（接觸閘極間距）",
+"Distance from one transistor gate to the next, including the source/drain contact between them.": "相鄰兩個電晶體閘極之間的距離，包含其間的源/汲極接觸。",
+"MMP (minimum metal pitch)": "MMP（最小金屬間距）",
+"Line plus space of the tightest wiring layer.": "最密導線層的線寬加線距。",
+"Millions of transistors per mm² in a standard mix of logic cells (a weighted NAND# / scan flip-flop metric).": "標準邏輯單元組合中每 mm² 的百萬電晶體數（以 NAND# 與掃描正反器加權的指標）。",
+"Area of one six-transistor memory cell. It shrinks much more slowly than logic at # nm.": "一個六電晶體記憶體單元的面積。在 # nm 時它縮小得比邏輯慢很多。",
+"Spacing of the silicon fins of a FinFET.": "FinFET 矽鰭片之間的間距。",
+"TSMC N#E cell libraries with #-#, #-# or #-# fins, mixed on one chip: speed where it is needed, area and power elsewhere.": "TSMC N#E 的 #-#、#-#、#-# 鰭片單元庫，可在同一晶片混用：需要的地方要速度，其他地方省面積與功耗。",
+"Gate-all-around transistors made of stacked nanosheets; Samsung, TSMC and Intel use different names for the same idea.": "由堆疊奈米片構成的閘極全環繞電晶體；Samsung、TSMC 與 Intel 對同一概念用不同名稱。",
+"Total channel width under the gate: #·Hfin + Wfin per fin, or #·(W + T) per nanosheet.": "閘極下的總通道寬度：每個鰭片 #·Hfin + Wfin，或每片奈米片 #·(W + T)。",
+"Power, performance, area: foundry claims are speed at the same power, or power at the same speed, and density, against the previous node.": "功耗、效能、面積：晶圓廠的宣稱是相同功耗下的速度、或相同速度下的功耗，以及密度，均相對於上一代。",
+"Design-technology co-optimisation: shrinking cells by changing the cell design together with the process.": "設計與製程共同最佳化：同時改變單元設計與製程來縮小單元。",
+"# nm lithography, used from N#+ / N# onward for the tightest layers instead of quadruple patterning.": "# nm 微影，從 N#+ / N# 起用於最緊密的層，取代四重圖形。",
+"pick N#–N#, N#–N#B, N#–N#E, #LPE–SF#E or N#E–N#": "請選 N#–N#、N#–N#B、N#–N#E、#LPE–SF#E 或 N#E–N#",
+"MMP not published for one of the two": "其中一個未公布 MMP",
+"MMP not published": "未公布 MMP",
+"TSMC: #× density, +# % speed or −# % power": "TSMC：密度 #×，速度 +# % 或功耗 −# %",
+"TSMC: #× density": "TSMC：密度 #×",
+"+# % speed or −# % power": "速度 +# % 或功耗 −# %",
+"TSMC: +#–# % speed or −#–# % power, #× logic, #× SRAM density": "TSMC：速度 +#–# % 或功耗 −#–# %，邏輯 #×，SRAM 密度 #×",
+"TSMC: +#–# % speed or −#–# % power": "TSMC：速度 +#–# % 或功耗 −#–# %",
+"#× logic": "邏輯 #×",
+"#× SRAM density": "SRAM 密度 #×",
+"Samsung: +# % performance, −# % power, −# % area": "Samsung：效能 +# %、功耗 −# %、面積 −# %",
+"Samsung: +# % performance": "Samsung：效能 +# %",
+"−# % power": "功耗 −# %",
+"−# % area": "面積 −# %",
+"TSMC (Cortex-A#): +# % speed at the same power, or −# % power at the same speed": "TSMC（Cortex-A#）：相同功耗下速度 +# %，或相同速度下功耗 −# %",
+"TSMC (Cortex-A#): +# % speed at the same power": "TSMC（Cortex-A#）：相同功耗下速度 +# %",
+"or −# % power at the same speed": "或相同速度下功耗 −# %",
+"# nm → # nm: FinFlex vs gate-all-around": "# nm → # nm：FinFlex vs 閘極全環繞",
+"Two ways to buy performance at # nm: choose the number of fins per cell, or draw the nanosheet width": "在 # nm 換取效能的兩種方法：選擇每個單元的鰭片數，或自由畫出奈米片寬度",
+"A FinFET's drive current comes in whole fins: every fin adds about #·Hfin + Wfin of channel width, and nothing in between. At N# most cells used two fins per transistor. TSMC N#E keeps FinFETs but offers FinFlex: cells with #-#, #-# or #-# fins in their two transistor rows, mixed on one chip. Against N# #-# cells TSMC publishes #–#× area, +#–# % speed and −#–# % energy (on a Cortex-A# core): the #-# cells give the smallest area and the largest energy saving, the #-# cells the most speed. Gate-all-around transistors remove the quantisation: each device is a stack of thin horizontal sheets with the gate on all four sides, and the sheet width can be drawn to any value, so the designer gets exactly the drive needed, with better electrostatics than a fin. Samsung took that step at # nm (SF#E, MBCFET) and claimed +# % performance or −# % power against its # nm; TSMC moved at N#, claiming +# % speed or −# % power against N#E. The right panel shows how many fins a drive width needs, against a nanosheet drawn to fit.": "FinFET 的驅動電流只能以整數個鰭片計：每個鰭片增加約 #·Hfin + Wfin 的通道寬度，中間沒有其他選擇。在 N# 時大多數單元每個電晶體用兩個鰭片。TSMC N#E 保留 FinFET，但提供 FinFlex：兩排電晶體分別用 #-#、#-# 或 #-# 鰭片的單元，可在同一晶片混用。相對於 N# 的 #-# 單元，TSMC 公布面積 #–#×、速度 +#–# %、能耗 −#–# %（以 Cortex-A# 核心）：#-# 單元面積最小、最省能，#-# 單元速度最快。閘極全環繞電晶體消除了這種量化：每個元件是一疊薄的水平奈米片，閘極包住四個面，奈米片寬度可以畫成任意值，設計者就能得到剛好需要的驅動力，靜電控制也比鰭片更好。Samsung 在 # nm（SF#E，MBCFET）就跨出這一步，宣稱相對其 # nm 效能 +# % 或功耗 −# %；TSMC 在 N# 才轉換，宣稱相對 N#E 速度 +# % 或功耗 −# %。右側面板顯示某個驅動寬度需要幾個鰭片，並與剛好合適的奈米片比較。",
+"P-type fins": "P 型鰭片",
+"N-type fins": "N 型鰭片",
+"Channel (fin or nanosheet)": "通道（鰭片或奈米片）",
+"Area of the selected N#E FinFlex cell relative to an N# #-# fin cell.": "所選 N#E FinFlex 單元相對於 N# #-# 鰭片單元的面積。",
+"Cell area vs N#": "單元面積 vs N#",
+"Speed gain of the selected cell over N# at the same power (Cortex-A#).": "所選單元相對 N# 在相同功耗下的速度提升（Cortex-A#）。",
+"Speed vs N#": "速度 vs N#",
+"Energy saved by the selected cell over N# at the same speed (Cortex-A#).": "所選單元相對 N# 在相同速度下節省的能耗（Cortex-A#）。",
+"Energy vs N#": "能耗 vs N#",
+"Whole fins a FinFET needs to reach the drive width.": "FinFET 達到驅動寬度所需的整數鰭片數。",
+"Fins needed": "所需鰭片數",
+"N#E cells with #-#, #-# or #-# fins: area, speed and energy trade-off.": "N#E 的 #-#、#-#、#-# 鰭片單元：面積、速度與能耗的取捨。",
+"N#E vs N# #-# (Cortex-A#): #–#× area, +#–# % speed, −#–# % energy": "N#E vs N# #-#（Cortex-A#）：面積 #–#×、速度 +#–# %、能耗 −#–# %",
+"#-# fin lies between the #-# and #-# ends": "#-# 鰭片介於 #-# 與 #-# 兩端之間",
+"Channel width per fin: both sidewalls and the top.": "每個鰭片的通道寬度：兩側壁加頂面。",
+"Fin width": "鰭片寬度",
+"= # · (#·# + #) = # nm for # nm needed": "= # · (#·# + #) = # nm（需要 # nm）",
+"Nanosheet width needed for the same drive with three stacked sheets.": "三片堆疊奈米片達到相同驅動所需的奈米片寬度。",
+"Sheet width": "奈米片寬度",
+"W = # nm with # × # sheets, T = # nm → # nm": "W = # nm，# × # 片，T = # nm → # nm",
+"What the foundries claim when moving to gate-all-around.": "各晶圓廠轉向閘極全環繞時的宣稱。",
+"GAA claims": "GAA 宣稱",
+"Samsung SF#E vs # nm · TSMC N# vs N#E": "Samsung SF#E vs # nm · TSMC N# vs N#E",
+"+# % performance or −# % power · +# % speed or −# % power": "效能 +# % 或功耗 −# % · 速度 +# % 或功耗 −# %",
+"drive width needed (nm)": "所需驅動寬度（nm）",
+"width delivered (nm)": "實際寬度（nm）",
+"— FinFET (whole fins)": "— FinFET（整數鰭片）",
+"— GAA (any width)": "— GAA（任意寬度）",
+"Claims:": "宣稱：",
+"■ speed +%": "■ 速度 +%",
+"■ power −%": "■ 功耗 −%",
+"speed or power, not both · light = range": "速度或功耗擇一 · 淺色 = 範圍",
+"Standard cells to scale: N# #-# fin vs N#E FinFlex": "按比例的標準單元：N# #-# 鰭片 vs N#E FinFlex",
+"N# · #-# fin · area #": "N# · #-# 鰭片 · 面積 #",
+"N#E · #-# fin · area #×": "N#E · #-# 鰭片 · 面積 #×",
+"N#E · #-# fin · between #× and #×": "N#E · #-# 鰭片 · 介於 #× 與 #× 之間",
+"P-type fins (red) and N-type fins (blue) run along the cell; grey = gates": "P 型鰭片（紅）與 N 型鰭片（藍）沿單元排列；灰色 = 閘極",
+"#-# fin: balanced, between the two ends": "#-# 鰭片：平衡型，介於兩端之間",
+"#-# fin: smallest, most power-efficient": "#-# 鰭片：面積最小、最省電",
+"#-# fin: fastest, largest": "#-# 鰭片：最快、面積最大",
+"TSMC range #–#× area, +#–# % speed, −#–# % energy; #-# sits inside": "TSMC 範圍：面積 #–#×、速度 +#–# %、能耗 −#–# %；#-# 落在其中",
+"vs N# #-# (Cortex-A#): #× area, +# % speed, −# % energy": "相對 N# #-#（Cortex-A#）：面積 #×、速度 +# %、能耗 −# %",
+"#-# fin: #×, +# %, −# %": "#-# 鰭片：#×、+# %、−# %",
+"One chip mixes all three: #-# cells on critical paths, #-# cells everywhere else.": "一顆晶片混用三種：關鍵路徑用 #-# 單元，其他地方用 #-# 單元。",
+"Cell heights follow TSMC's area ratios; the absolute height is illustrative.": "單元高度依 TSMC 的面積比例；絕對高度僅為示意。",
+"Drive width # nm: fins vs nanosheets": "驅動寬度 # nm：鰭片 vs 奈米片",
+"FinFET: # fins → # nm (≥ # nm needed)": "FinFET：# 個鰭片 → # nm（需要 ≥ # nm）",
+"FinFET: # fin → # nm (≥ # nm needed)": "FinFET：# 個鰭片 → # nm（需要 ≥ # nm）",
+"footprint ≈ # nm (fin pitch # nm)": "佔用寬度 ≈ # nm（鰭片間距 # nm）",
+"waste: # nm more width than needed": "浪費：比需要多出 # nm 寬度",
+"GAA: # stack × # sheets, sheet width # nm → # nm": "GAA：# 疊 × # 片，奈米片寬 # nm → # nm",
+"GAA: # stacks × # sheets, sheet width # nm → # nm": "GAA：# 疊 × # 片，奈米片寬 # nm → # nm",
+"footprint ≈ # nm · width matched exactly": "佔用寬度 ≈ # nm · 寬度剛好符合",
+"geometry illustrative: fin # × # nm, sheets # nm thick": "幾何為示意：鰭片 # × # nm，奈米片厚 # nm",
+"GAA MBCFET: gate on all # sides of each sheet": "GAA MBCFET：閘極包住每片奈米片的全部 # 個面",
+"GAA nanosheet: gate on all # sides of each sheet": "GAA 奈米片：閘極包住每片奈米片的全部 # 個面",
+"GAA RibbonFET: gate on all # sides of each sheet": "GAA RibbonFET：閘極包住每片奈米片的全部 # 個面"
+});
+Object.assign(window.I18N_ZH, {
+"TSMC N# · FinFET · #": "TSMC N# · FinFET · #",
+"TSMC N# · FinFET · # risk, # volume": "TSMC N# · FinFET · # 年風險試產，# 年量產",
+"Samsung #LPE · FinFET · # risk, # volume": "Samsung #LPE · FinFET · # 年風險試產，# 年量產",
+"TSMC N# (N#B) · FinFET · # Q# volume": "TSMC N# (N#B) · FinFET · # 年 Q# 量產",
+"TSMC N#E · FinFET · # Q#": "TSMC N#E · FinFET · # 年 Q#",
+"Samsung SF#E (#GAE) · GAA MBCFET · #": "Samsung SF#E (#GAE) · GAA MBCFET · #",
+"Samsung SF# (#GAP) · GAA MBCFET · # H#": "Samsung SF# (#GAP) · GAA MBCFET · # 年 H#",
+"TSMC N# · GAA nanosheet · # Q# volume": "TSMC N# · GAA 奈米片 · # 年 Q# 量產",
+"Intel #A · GAA RibbonFET · # Q# volume": "Intel #A · GAA RibbonFET · # 年 Q# 量產",
+"N#B: not published": "N#B：未公布",
+"SF#E: not published": "SF#E：未公布",
+"SF#: not published": "SF#：未公布",
+"#LPE: not published": "#LPE：未公布",
+"N#: CPP # nm, MMP # nm, GAA nanosheet": "N#：CPP # nm、MMP # nm、GAA 奈米片"
+});
 window.I18N_ZH["Zoom in plot"] = "放大圖表"; window.I18N_ZH["Close zoom"] = "關閉放大";
 Object.assign(window.I18N_ZH, {"SiGe HBT process": "SiGe HBT 製程", "SiGe HBT process physics · base profile and anneal, strain, self-aligned geometry and f_max": "SiGe HBT 製程物理 · 基極輪廓與退火、應變、自對準結構與 f_max", "SiGe HBT process view": "SiGe HBT 製程檢視", "Cross-section": "剖面", "Base profile and anneal": "基極輪廓與退火", "Strain and critical thickness": "應變與臨界厚度", "Self-aligned geometry → f_max": "自對準結構 → f_max", "The finished SiGe HBT": "完成的 SiGe HBT", "A vertical transistor built into a CMOS wafer: buried sub-collector, deep trenches, a thin epitaxial SiGe:C base and a self-aligned polysilicon emitter": "做在 CMOS 晶圓裡的垂直電晶體：埋入式次集極、深溝槽、薄的磊晶 SiGe:C 基極與自對準多晶矽射極", "Finished SiGe HBT, cross-section (schematic proportions)": "完成的 SiGe HBT 剖面（示意比例）", "Layers": "各層", "n+ poly emitter (in situ As)": "n+ 多晶矽射極（臨場摻砷）", "nitride inside spacers: set W_E": "氮化矽內側間隙壁：決定 W_E", "p+ poly extrinsic base": "p+ 多晶矽外質基極", "SiGe:C base (epitaxial)": "SiGe:C 基極（磊晶）", "shallow trench isolation": "淺溝槽隔離", "SIC: implanted collector": "SIC：佈植集極", "n− collector epitaxy": "n− 集極磊晶層", "n+ buried layer (sub-collector)": "n+ 埋層（次集極）", "collector sinker (n+)": "集極沉降區（n+）", "deep trench (oxide + poly)": "深溝槽（氧化層 + 多晶矽）", "p− substrate": "p− 基板", "silicide, W plugs, Cu M1": "矽化物、W 插塞、Cu M#", "inter-layer oxide": "層間氧化層", "Electron path, n regions": "電子路徑、n 型區", "p+ base regions": "p+ 基極區", "Numbered layers": "編號各層", "Oxide, substrate": "氧化層、基板", "I_C at this V_BE; the emitter is W_E × 5 µm (W_E is set in the f_max view).": "此 V_BE 下的 I_C；射極為 W_E × # µm（W_E 在 f_max 檢視中設定）。", "HBT collector current": "HBT 集極電流", "I_C / I_B at this V_BE.": "此 V_BE 下的 I_C / I_B。", "HBT current gain β": "HBT 電流增益 β", "Highest current-gain cut-off over current density.": "掃過電流密度時最高的電流增益截止頻率。", "Peak f_T": "峰值 f_T", "Highest power-gain cut-off over current density.": "掃過電流密度時最高的功率增益截止頻率。", "Peak f_max": "峰值 f_max", "Forward bias of the emitter-base junction; the collector current grows by a decade every 60 mV.": "射極-基極接面的順向偏壓；每增加 # mV，集極電流增加十倍。", "Base–emitter voltage V_BE": "基極-射極電壓 V_BE", "Highest germanium fraction of the graded SiGe base. More germanium gives a stronger drift field but a thinner stable layer.": "漸變 SiGe 基極中最高的鍺比例。鍺越多，漂移電場越強，但穩定的層厚越薄。", "Peak Ge fraction": "峰值 Ge 比例", "Total thickness of the epitaxial SiGe layer, including the undoped spacers around the boron spike.": "磊晶 SiGe 層的總厚度，包含硼尖峰兩側未摻雜的間隔層。", "SiGe layer thickness": "SiGe 層厚度", "About 10²⁰ cm⁻³ of substitutional carbon in the SiGe traps the silicon interstitials that otherwise speed up boron diffusion (transient-enhanced diffusion).": "SiGe 中約 #²⁰ cm⁻³ 的替代位碳會捕捉矽間隙原子，否則這些間隙原子會加速硼擴散（暫態增強擴散）。", "Carbon in the base": "基極中的碳", "Carbon": "碳", "SiGe (no carbon)": "SiGe（無碳）", "Peak temperature of the rapid thermal anneal that activates the emitter after the base is grown.": "基極成長後，用來活化射極的快速熱退火峰值溫度。", "Anneal temperature": "退火溫度", "Time at the anneal temperature; a spike anneal is about 1 s.": "停留在退火溫度的時間；尖峰退火約 # s。", "Anneal time": "退火時間", "Doping of the selectively implanted collector under the emitter. Higher doping delays the Kirk effect and shortens the collector transit, but raises C_CB.": "射極正下方選擇性佈植集極的摻雜。摻雜越高，Kirk 效應越晚出現、集極渡越越短，但 C_CB 變大。", "Collector doping (SIC)": "集極摻雜（SIC）", "Width of the emitter window, set by lithography and the inside spacers. The emitter is 5 µm long.": "射極窗口的寬度，由微影與內側間隙壁決定。射極長 # µm。", "Emitter width W_E": "射極寬度 W_E", "Collector current per emitter area, the operating point on the f_T curve.": "每單位射極面積的集極電流，也就是 f_T 曲線上的工作點。", "Current density J_C": "電流密度 J_C", "Exponential in V_BE.": "隨 V_BE 指數增加。", "SiGe HBT collector current": "SiGe HBT 集極電流", "Collector over base current.": "集極電流除以基極電流。", "SiGe HBT current gain": "SiGe HBT 電流增益", "Sum of the delay times.": "各段延遲時間的總和。", "SiGe HBT transit frequency": "SiGe HBT 截止頻率", "peak 1 GHz at 1 mA/µm²": "峰值 # GHz，於 # mA/µm²", "Needs low R_B and C_CB.": "需要低 R_B 與低 C_CB。", "Maximum oscillation frequency": "最大振盪頻率", "peak 1 GHz": "峰值 # GHz", "Doping profile, transit frequency versus anneal temperature, critical thickness versus germanium fraction, or f_T and f_max versus current density": "摻雜輪廓、截止頻率對退火溫度、臨界厚度對鍺比例，或 f_T 與 f_max 對電流密度", "Gummel plot, base width versus anneal temperature, band-gap reduction versus germanium fraction, or f_max versus emitter width": "Gummel 圖、基極寬度對退火溫度、能隙縮減對鍺比例，或 f_max 對射極寬度", "— Ge (0–40 %)": "— Ge（#–# %）", "Unlike a MOSFET, whose current flows along the surface, the bipolar transistor works vertically. Electrons are injected from the n+ polysilicon emitter at the top, cross the very thin SiGe:C base in about half a picosecond, are swept through the collector and then have to get out again: down into the heavily doped n+ buried layer, sideways under the device and up through the collector sinker to the collector contact, which is why the sub-collector must have a very low resistance. Deep trenches filled with oxide and polysilicon surround each transistor, cutting its capacitance to the substrate and isolating it from its neighbours; shallow trenches separate the emitter-base region from the sinker. The base is not implanted but grown: a 20–50 nm layer of silicon-germanium with boron and a little carbon, deposited by low-temperature epitaxy after the hot CMOS steps are done. Over the active silicon it grows as a single crystal, over the oxide as polysilicon that later connects it to the p+ polysilicon base contact. The emitter opening is cut in that p+ polysilicon and narrowed by nitride spacers, and the in-situ doped n+ polysilicon emitter is deposited into it, so the base contact lands a fixed, tiny distance from the emitter without any alignment error. The Gummel plot shows the result: the collector current rises by a decade every 60 mV of V_BE, and the base current is several hundred times smaller.": "MOSFET 的電流沿著表面流動，雙極電晶體則是垂直工作。電子從上方的 n+ 多晶矽射極注入，大約半個皮秒就穿過極薄的 SiGe:C 基極，被掃過集極，接著還得出去：往下進入重摻雜的 n+ 埋層，在元件下方橫向走，再經集極沉降區往上到集極接點，所以次集極的電阻必須非常低。每顆電晶體四周都有填氧化層與多晶矽的深溝槽，降低它對基板的電容並與鄰近元件隔離；淺溝槽則把射極-基極區與沉降區分開。基極不是佈植出來的，而是成長出來的：一層 #–# nm、含硼和少量碳的矽鍺，在高溫 CMOS 步驟都完成後以低溫磊晶沉積。在主動區矽上它長成單晶，在氧化層上則長成多晶矽，之後與 p+ 多晶矽基極接點相連。射極開口就開在這層 p+ 多晶矽上，再以氮化矽間隙壁縮窄，然後把臨場摻雜的 n+ 多晶矽射極沉積進去，因此基極接點與射極之間的距離固定且極小，完全沒有對準誤差。Gummel 圖顯示了結果：V_BE 每增加 # mV，集極電流增加十倍，而基極電流小了好幾百倍。", "Explain the terms: SiGe:C base, graded germanium, transient-enhanced diffusion, parasitic barrier, pseudomorphic growth, critical thickness, misfit dislocation, double-polysilicon self-aligned, SIC, Kirk effect, f_T and f_max": "名詞解釋：SiGe:C 基極、漸變鍺、暫態增強擴散、寄生能障、擬晶成長、臨界厚度、錯配差排、雙多晶矽自對準、SIC、Kirk 效應、f_T 與 f_max", "Typical SiGe HBT generations": "典型的 SiGe HBT 世代", "Node": "節點", "GSM, GPS front ends": "GSM、GPS 前端", "77 GHz radar, optical links": "# GHz 雷達、光通訊鏈路", "D-band, 100 Gb/s optics": "D 頻段、# Gb/s 光通訊", "Research": "研究", "The thermal budget after the base": "基極之後的熱預算", "The SiGe:C base is grown by low-temperature epitaxy (about 550–650 °C) after all the hot CMOS steps.": "SiGe:C 基極在所有高溫 CMOS 步驟之後，以低溫磊晶（約 #–# °C）成長。", "Every later step must stay cool enough that boron stays inside the SiGe and the metastable layer does not relax.": "之後每一步的溫度都必須夠低，讓硼留在 SiGe 裡，亞穩態的層也不會鬆弛。", "Only one short spike anneal is allowed to activate the emitter.": "只允許一次短暫的尖峰退火來活化射極。", "SiGe:C base": "SiGe:C 基極", "A thin p-type silicon-germanium base with about 0.1–0.3 % carbon that suppresses boron diffusion.": "含約 #–# % 碳的薄 p 型矽鍺基極，碳可抑制硼擴散。", "Graded germanium": "漸變鍺", "Germanium rising from the emitter side to the collector side lowers the band gap gradually and builds a field that speeds electrons across the base.": "鍺含量從射極端往集極端遞增，讓能隙逐漸變小，形成把電子加速推過基極的電場。", "Transient-enhanced diffusion": "暫態增強擴散", "Extra silicon interstitials from implant damage make boron diffuse many times faster for a short time.": "佈植損傷產生的額外矽間隙原子，讓硼在短時間內擴散快上好幾倍。", "Parasitic barrier": "寄生能障", "A conduction-band step that appears when boron diffuses out of the SiGe into silicon, blocking electrons at the base-collector side.": "硼擴散出 SiGe 進入矽時出現的導帶台階，會在基極-集極端擋住電子。", "Pseudomorphic growth": "擬晶成長", "The SiGe layer takes the in-plane lattice constant of silicon and is compressed; it stays defect-free only below a critical thickness.": "SiGe 層在平面方向採用矽的晶格常數而受壓縮；只有在臨界厚度以下才能保持無缺陷。", "Misfit dislocation": "錯配差排", "A line defect at the interface that relieves the strain once the layer is too thick; it causes leakage and kills the transistor.": "層太厚時在界面出現、用來釋放應變的線缺陷；會造成漏電並毀掉電晶體。", "Double-polysilicon self-aligned": "雙多晶矽自對準", "The emitter is opened in the p+ polysilicon base contact and narrowed by spacers, so the base contact sits a fixed tiny distance from the emitter.": "射極開在 p+ 多晶矽基極接點上，再以間隙壁縮窄，因此基極接點與射極之間的距離固定且極小。", "SIC": "SIC", "Selectively implanted collector: extra collector doping only under the emitter, through the emitter window.": "選擇性佈植集極：透過射極窗口，只在射極正下方加入額外的集極摻雜。", "At high current the electrons in the collector neutralize its doping, the base pushes into the collector and f_T collapses.": "大電流時集極中的電子抵銷了它的摻雜，基極被推進集極，f_T 隨之崩落。", "f_T and f_max": "f_T 與 f_max", "Current-gain and power-gain cut-off frequencies; f_max = √(f_T/(8π R_B C_CB)).": "電流增益與功率增益的截止頻率；f_max = √(f_T/(#π R_B C_CB))。", "— SiGe (no carbon)": "— SiGe（無碳）", "n+ poly": "n+ 多晶矽", "The base is a few tens of nanometres of boron inside the SiGe: every degree of thermal budget after its growth spreads it": "基極只是 SiGe 裡幾十奈米的硼：成長之後每一分熱預算都會讓它擴散開", "The performance of the HBT is decided by a profile only a few tens of nanometres deep. Boron is grown as a narrow spike inside the SiGe layer, the germanium is graded from little at the emitter side to its peak at the collector side, and the collector doping meets the boron at the base-collector junction. Every hot step after the growth spreads the boron with a diffusion length √(D·t), and D rises exponentially with temperature: at 1000 °C a 10 s anneal gives about 4 nm, at 1050 °C almost twice that. Worse, the emitter implant and the polysilicon create silicon interstitials that speed up boron diffusion several times for a short while (transient-enhanced diffusion). Adding about 10²⁰ cm⁻³ of carbon to the SiGe traps those interstitials, which is why every modern HBT base is SiGe:C. If the boron still escapes beyond the end of the germanium, the base-collector junction moves into plain silicon: there the band gap is larger, and the conduction band forms a parasitic barrier right where the electrons should leave the base. Electrons pile up in front of it, the stored charge grows, the base gets wider and f_T and the current gain collapse. Watch the conduction band: with a clean profile the germanium grading tilts it into a drift field that pushes electrons across; with out-diffused boron a step appears at the collector side.": "HBT 的性能取決於一個只有幾十奈米深的輪廓。硼在 SiGe 層裡長成一個窄尖峰，鍺從射極端的少量漸增到集極端的峰值，集極摻雜則在基極-集極接面與硼相遇。成長之後的每一道高溫步驟都會讓硼以擴散長度 √(D·t) 擴散開，而 D 隨溫度指數上升：# °C 退火 # s 約擴散 # nm，# °C 時幾乎加倍。更糟的是，射極佈植與多晶矽會產生矽間隙原子，在短時間內讓硼擴散快好幾倍（暫態增強擴散）。在 SiGe 中加入約 #²⁰ cm⁻³ 的碳可以捕捉這些間隙原子，這就是為什麼現代 HBT 的基極都是 SiGe:C。如果硼仍然跑出鍺的範圍，基極-集極接面就會移到純矽裡：那裡能隙較大，導帶就在電子應該離開基極的位置形成寄生能障。電子堆積在它前面，儲存電荷增加，基極等效變寬，f_T 與電流增益隨之崩落。觀察導帶：輪廓乾淨時，鍺的漸變把導帶傾斜成把電子推過去的漂移電場；硼外擴時，集極端就會出現一個台階。", "Arsenic, collector doping, E_c": "砷、集極摻雜、E_c", "Boron": "硼", "Base width": "基極寬度", "Metallurgical base width between the E–B and B–C junctions.": "E–B 與 B–C 接面之間的冶金基極寬度。", "Base width W_B": "基極寬度 W_B", "√(D·t) of the anneal.": "退火的 √(D·t)。", "Boron diffusion length": "硼擴散長度", "Conduction-band step from boron outside the SiGe.": "硼跑出 SiGe 所造成的導帶台階。", "Transit-time limit of the vertical profile.": "垂直輪廓的渡越時間極限。", "f_T from the base profile": "由基極輪廓決定的 f_T", "none": "無", "Arrhenius diffusion, faster without carbon.": "Arrhenius 型擴散，沒有碳時更快。", "Boron diffusion": "硼擴散", "About 7.4 meV per % Ge, strained.": "應變下每 % Ge 約 # meV。", "Ge band-gap shrink": "Ge 造成的能隙縮減", "1 meV at the peak, 1 meV graded across the base": "峰值處 # meV，跨基極漸變 # meV", "Kroemer formula for a graded base.": "漸變基極的 Kroemer 公式。", "Base transit time": "基極渡越時間", "Boron beyond the germanium.": "硼超出鍺的範圍。", "Barrier": "能障", "Φ = 0.74 · (x_peak − x at the B–C junction)": "Φ = # · (x_peak − B–C 接面處的 x)", "junction inside the SiGe: no barrier": "接面在 SiGe 內：沒有能障", "1 meV, collector current × 1e-1": "# meV，集極電流 × #e-#", "anneal temperature (°C)": "退火溫度 (°C)", "anneal (°C)": "退火 (°C)", "- - edge of the SiGe": "- - SiGe 邊緣", "Doping and germanium under the emitter, after the anneal": "退火後射極下方的摻雜與鍺", "Si cap": "Si 覆蓋層", "SiGe:C layer": "SiGe:C 層", "SiGe layer": "SiGe 層", "n collector (Si)": "n 集極（Si）", "B: grown box (dashed), after 1 °C 1 s (solid)": "B：成長時的方塊（虛線），# °C # s 退火後（實線）", "boron outside the SiGe": "硼跑出 SiGe", "emitter reaches the base: punch-through": "射極碰到基極：穿通", "Conduction band through the base (forward bias): graded Ge builds a drift field": "穿過基極的導帶（順偏）：漸變 Ge 形成漂移電場", "drift field ≈ 1 kV/cm from the Ge grading": "Ge 漸變造成的漂移電場 ≈ # kV/cm", "parasitic barrier 1 meV: electrons pile up": "寄生能障 # meV：電子堆積", "SiGe has a 4 % larger lattice: grown on silicon it is compressed, and it stays perfect only below a critical thickness": "SiGe 的晶格大了 # %：長在矽上會受壓縮，只有在臨界厚度以下才能保持完美", "Germanium atoms are larger than silicon atoms: pure germanium has a 4.2 % larger lattice constant, and SiGe lies in between, in proportion to its germanium content. Grown thin on a silicon wafer, the SiGe layer takes the silicon spacing in the plane (it is compressed) and stretches vertically instead: it is pseudomorphic and free of defects. The stored elastic energy grows with the layer thickness and with the square of the mismatch. Above the Matthews–Blakeslee critical thickness it becomes favourable to relieve it by misfit dislocations at the interface, whose threading arms run up through the device and create leakage paths and recombination centres that destroy the transistor. Layers grown at low temperature can stay strained well above that limit, up to the People–Bean curve, because forming the dislocations needs thermal activation: they are metastable, and a later hot step can make them relax. This is the second reason the thermal budget after the base growth is so tight, and why HBT designers grade the germanium and keep the average content and thickness modest. The compressive strain is also useful: it lowers the band gap of SiGe further than in relaxed material, about 75 meV per 10 % germanium, which gives the base its drift field and the transistor its high current gain.": "鍺原子比矽原子大：純鍺的晶格常數大了 {0} %，SiGe 則依鍺含量介於兩者之間。薄薄地長在矽晶圓上時，SiGe 層在平面方向採用矽的原子間距（受到壓縮），改為在垂直方向拉長：這就是擬晶成長，沒有缺陷。儲存的彈性能隨層厚以及晶格失配的平方增加。超過 Matthews–Blakeslee 臨界厚度後，在界面形成錯配差排來釋放應變就變得有利，差排的穿透臂會往上貫穿元件，形成漏電路徑與復合中心，毀掉電晶體。低溫成長的層可以遠超過這個極限仍保持應變，一直到 People–Bean 曲線，因為形成差排需要熱活化：這些層是亞穩態的，之後的高溫步驟可能讓它們鬆弛。這是基極成長後熱預算如此緊的第二個原因，也是 HBT 設計者讓鍺漸變、並控制平均含量與厚度的原因。壓縮應變也有好處：它讓 SiGe 的能隙比鬆弛材料縮得更多，每 {2} % 鍺約 {1} meV，這給了基極漂移電場，也給了電晶體高電流增益。", "Stable (Matthews–Blakeslee)": "穩定（Matthews–Blakeslee）", "Metastable": "亞穩態", "Relaxed, misfit dislocations": "鬆弛、錯配差排", "Si atoms": "Si 原子", "Strain of the SiGe layer on silicon.": "SiGe 層在矽上的應變。", "Lattice mismatch": "晶格失配", "Layer-average germanium that sets the strain energy.": "整層的平均鍺含量，決定應變能。", "Average Ge content": "平均 Ge 含量", "Matthews–Blakeslee equilibrium limit.": "Matthews–Blakeslee 平衡極限。", "Critical thickness (MB)": "臨界厚度（MB）", "Stable, metastable or relaxed.": "穩定、亞穩態或鬆弛。", "SiGe layer state": "SiGe 層狀態", "meta­stable": "亞穩態", "stable": "穩定", "metastable": "亞穩態", "relaxed": "鬆弛", "Proportional to the Ge fraction.": "與 Ge 比例成正比。", "Lattice mismatch f": "晶格失配 f", "Force balance on a threading dislocation.": "穿透差排上的力平衡。", "Energy balance, metastable limit.": "能量平衡，亞穩態極限。", "Grows with f² times thickness.": "隨 f² 乘以厚度增加。", "Strain energy": "應變能", "E ∝ Y·f²·h per area": "單位面積 E ∝ Y·f²·h", "your layer 1 nm: metastable": "你的層 # nm：亞穩態", "your layer 1 nm: stable": "你的層 # nm：穩定", "your layer 1 nm: relaxed": "你的層 # nm：鬆弛", "Ge fraction x": "Ge 比例 x", "— strained": "— 應變", "- - relaxed": "- - 鬆弛", "SiGe on Si, atom by atom (mismatch ×15)": "長在 Si 上的 SiGe，原子示意（失配放大 ×#）", "Si substrate: a = 0.5431 nm": "Si 基板：a = # nm", "in-plane: same spacing as Si (compressed)": "平面方向：與 Si 間距相同（受壓縮）", "vertical: stretched (tetragonal)": "垂直方向：拉長（四方晶）", "misfit dislocation + threading arm": "錯配差排 + 穿透臂", "relaxed SiGe: own lattice constant": "鬆弛的 SiGe：恢復自己的晶格常數", "Critical thickness: stable, metastable or relaxed": "臨界厚度：穩定、亞穩態或鬆弛", "average Ge content": "平均 Ge 含量", "relaxes": "鬆弛", "typical HBT bases": "典型 HBT 基極", "your layer: 1 %, 1 nm": "你的層：# %，# nm", "f_T is set by the vertical profile, f_max by the lateral geometry: the base resistance and the collector-base capacitance": "f_T 由垂直輪廓決定，f_max 則由橫向結構決定：基極電阻與集極-基極電容", "f_T, the frequency where the current gain drops to one, is set by how quickly charge moves vertically: through the emitter, the base and the collector depletion region, plus the time to charge the junction capacitances through the transconductance. f_max, where the power gain drops to one, also depends on two parasitic elements set by the lateral layout: f_max = √(f_T/(8π R_B C_CB)). The base current has to travel sideways from the base contact, through the p+ polysilicon, the link region under the spacer and the thin intrinsic base under the emitter. The intrinsic part scales with the emitter width, which is why emitters are made as narrow as lithography and spacers allow; the self-aligned double-polysilicon structure brings the low-resistance p+ polysilicon within a spacer width of the emitter without alignment margin. C_CB is the depletion capacitance of the collector window under the base. A selectively implanted collector (SIC) adds doping only under the emitter: it shortens the collector transit and pushes the Kirk effect to higher current, at the price of a larger C_CB. Raise the current density and f_T first rises as the junction capacitances are charged faster, then collapses when the electron density in the collector cancels its doping and the base pushes into the collector, the Kirk effect.": "f_T 是電流增益降到 1 的頻率，取決於電荷垂直移動有多快：穿過射極、基極與集極空乏區，再加上經由轉導對接面電容充電的時間。f_max 是功率增益降到 1 的頻率，還取決於橫向佈局決定的兩個寄生元素：f_max = √(f_T/(#π R_B C_CB))。基極電流必須從基極接點橫向流過 p+ 多晶矽、間隙壁下方的連接區，以及射極下方薄薄的本質基極。本質部分與射極寬度成正比，所以射極要做到微影與間隙壁允許的最窄；自對準雙多晶矽結構把低電阻的 p+ 多晶矽帶到距射極一個間隙壁寬度的地方，不需要對準餘量。C_CB 是基極下方集極窗口的空乏電容。選擇性佈植集極（SIC）只在射極下方增加摻雜：縮短集極渡越，並把 Kirk 效應推到更大電流，代價是 C_CB 變大。提高電流密度時，f_T 先因接面電容充電變快而上升，接著當集極中的電子密度抵銷其摻雜、基極被推進集極時崩落，這就是 Kirk 效應。", "Electrons, f_T": "電子、f_T", "Base resistance, Kirk": "基極電阻、Kirk", "f_max, W_E": "f_max、W_E", "Depletion (C_CB)": "空乏區（C_CB）", "Intrinsic, link, extrinsic and contact parts.": "本質、連接、外質與接點各部分。", "Base resistance R_B": "基極電阻 R_B", "Depletion capacitance of the collector window.": "集極窗口的空乏電容。", "Collector–base capacitance": "集極-基極電容", "Current-gain cut-off at J_C.": "J_C 下的電流增益截止頻率。", "f_T at this current": "此電流下的 f_T", "Power-gain cut-off at J_C.": "J_C 下的功率增益截止頻率。", "f_max at this current": "此電流下的 f_max", "Sum along the base current path.": "沿基極電流路徑的總和。", "Base resistance": "基極電阻", "ε·area/depletion width.": "ε·面積/空乏寬度。", "Collector–base capacitance C_CB": "集極-基極電容 C_CB", "Onset of base push-out.": "基極外推開始的電流。", "Kirk current density": "Kirk 電流密度", "From f_T, R_B and C_CB.": "由 f_T、R_B 與 C_CB 求得。", "- - J_K (Kirk)": "- - J_K（Kirk）", "peak f_max (GHz)": "峰值 f_max (GHz)", "— peak f_max": "— 峰值 f_max", "- - peak f_T": "- - 峰值 f_T", "Double-poly self-aligned emitter–base: where R_B and C_CB come from": "雙多晶矽自對準射極-基極：R_B 與 C_CB 從哪裡來", "n+ poly emitter": "n+ 多晶矽射極", "nitride spacer": "氮化矽間隙壁", "oxide": "氧化層", "SiGe:C intrinsic base": "SiGe:C 本質基極", "STI": "STI", "SIC collector": "SIC 集極", "C_CB 1 fF: depletion 1 nm × collector window": "C_CB # fF：空乏 # nm × 集極窗口", "Budget at this current": "此電流下的預算", "contact": "接點", "base τ_B": "基極 τ_B", "collector τ_BC": "集極 τ_BC", "emitter + RC": "射極 + RC", "Kirk: base pushed into the collector": "Kirk：基極被推進集極"});
 window.I18N_ZH_PREFIX = {"÷ sequence": "÷ 序列", "prototype g:": "原型 g："};
@@ -11065,6 +11258,7 @@ input[type=range]{width:100%;accent-color:var(--accent);height:24px}
         <button role="tab" id="tab-btn-an" aria-selected="false" aria-controls="tab-an">Analog (bandgap · op-amp)</button>
         <button role="tab" id="tab-btn-re" aria-selected="false" aria-controls="tab-re">Latch-up & ESD</button>
         <button role="tab" id="tab-btn-fb" aria-selected="false" aria-controls="tab-fb">Process flow (fab)</button>
+        <button role="tab" id="tab-btn-nd" aria-selected="false" aria-controls="tab-nd">Process nodes (5 nm · 3 nm)</button>
         <button role="tab" id="tab-btn-pk" aria-selected="false" aria-controls="tab-pk">Packaging (assembly)</button>
         <button role="tab" id="tab-btn-yd" aria-selected="false" aria-controls="tab-yd">Yield &amp; WAT</button>
         <button role="tab" id="tab-btn-lt" aria-selected="false" aria-controls="tab-lt">Lithography</button>
@@ -16827,6 +17021,99 @@ input[type=range]{width:100%;accent-color:var(--accent);height:24px}
       </details>
     </section>
   </section>
+  <!-- ===================== PROCESS NODES TAB ===================== -->
+  <section id="tab-nd" role="tabpanel" aria-labelledby="tab-btn-nd" hidden style="display:grid;gap:18px">
+    <div class="stagehead">
+      <div class="row"><span class="pill" id="nd-pill">NODE</span><h2 id="nd-name">Process nodes compared</h2></div>
+      <p id="nd-sub"></p>
+    </div>
+    <div class="stepper">
+      <div class="seg" id="nd-view" role="group" aria-label="Process node view" style="flex-wrap:wrap">
+        <button data-v="cmp" aria-pressed="true">Compare nodes</button>
+        <button data-v="flex" aria-pressed="false">5 nm → 3 nm: FinFlex vs GAA</button>
+      </div>
+    </div>
+
+    <section class="device">
+      <canvas id="cvnd" aria-label="Gate and metal pitch of two process nodes drawn to scale, standard cells and transistor cross-sections"></canvas>
+      <div class="legend" id="nd-legend"></div>
+    </section>
+
+    <div class="bench">
+      <section class="card">
+        <p class="eyebrow">Controls</p>
+        <div class="readouts four" id="nd-ro"></div>
+        <div id="nd-c-cmp" style="display:grid;gap:12px">
+          <div class="lab"><span class="term" tabindex="0" data-tip="The older or reference process, drawn on the left.">Node A</span></div>
+          <div class="chips"><div class="seg" id="nd-a" role="group" aria-label="Node A" style="flex-wrap:wrap"></div></div>
+          <div class="lab"><span class="term" tabindex="0" data-tip="The process to compare with A, drawn on the right at the same scale.">Node B</span></div>
+          <div class="chips"><div class="seg" id="nd-b" role="group" aria-label="Node B" style="flex-wrap:wrap"></div></div>
+        </div>
+        <div id="nd-c-flex" hidden style="display:grid;gap:12px">
+          <div class="lab"><span class="term" tabindex="0" data-tip="TSMC FinFlex: N3E standard cells with different numbers of fins in their two transistor rows. More fins: faster but larger.">N3E FinFlex cell</span></div>
+          <div class="chips"><div class="seg" id="nd-fx" role="group" aria-label="FinFlex cell">
+            <button data-f="21">2-1 fin</button><button data-f="22">2-2 fin</button><button data-f="32">3-2 fin</button>
+          </div></div>
+          <div class="slider">
+            <div class="lab"><span class="term" tabindex="0" data-tip="Effective channel width the circuit needs for its drive current. A FinFET can only give it in whole fins; a nanosheet's width can be drawn to any value.">Drive width needed</span><span id="nd-w-v"></span></div>
+            <input id="nd-w" type="range" min="40" max="400" step="2" value="150">
+          </div>
+        </div>
+        <p class="eyebrow">Equations</p>
+        <div class="eq" id="nd-eq"></div>
+      </section>
+
+      <section class="card">
+        <p class="eyebrow">Scaling trends</p>
+        <div class="plots">
+          <div class="plot"><svg id="nd-p1" viewBox="0 0 300 230" role="img" aria-label="Transistor density versus year, or drive width versus footprint"></svg></div>
+          <div class="plot"><svg id="nd-p2" viewBox="0 0 220 230" role="img" aria-label="Gate pitch versus metal pitch, or published performance and power claims"></svg></div>
+        </div>
+        <div class="sub-card explain">
+          <p class="eyebrow">How it works</p>
+          <p id="nd-explain"></p>
+        </div>
+      </section>
+    </div>
+
+    <section class="card">
+      <details class="gloss" open>
+        <summary>Explain the terms: node name, CPP, MMP, density, SRAM cell, FinFlex, GAA, PPA</summary>
+        <div class="gloss-grid">
+          <div>
+            <h3>What "5 nm" and "3 nm" really mean</h3>
+            <ol>
+              <li>The name is a <b>generation label</b>, not a size. "5 nm" does not mean any feature is 5 nm: an N5 gate pitch is 51 nm and its gate length is around 18 nm (IRDS 2021).</li>
+              <li>What shrinks are the <b>pitches</b>: the contacted gate pitch (CPP) across the transistor row and the minimum metal pitch (MMP) of the tightest wires. A standard cell is a few CPP wide and a few metal tracks tall.</li>
+              <li>A new node also wins area with <b>design-technology co-optimisation</b>: fewer fins per transistor, fewer metal tracks per cell, contacts over the gate, single diffusion breaks.</li>
+              <li>The transistor itself changed: <b>FinFET</b> from 16/14 nm to TSMC N3, <b>gate-all-around</b> nanosheets at Samsung 3 nm (MBCFET), TSMC N2 and Intel 18A (RibbonFET).</li>
+            </ol>
+            <p id="nd-g-head">All processes in this tab:</p>
+            <div class="tbl" id="nd-g-live"></div>
+            <p class="note">Figures as listed in Wikipedia's "7 nm", "5 nm", "3 nm" and "2 nm process" articles (December 2026). Transistor densities there are mostly estimates by WikiChip and TechInsights; foundries publish few pitches, and different sources disagree by a few nm. Treat the numbers as representative, not as design rules.</p>
+          </div>
+          <div>
+            <h3>Terms</h3>
+            <dl>
+              <dt>Technology node</dt><dd>A process generation. Since about 2011 the number in its name no longer matches any physical dimension.</dd>
+              <dt>CPP (contacted poly pitch)</dt><dd>Distance from one transistor gate to the next, including the source/drain contact between them.</dd>
+              <dt>MMP (minimum metal pitch)</dt><dd>Line plus space of the tightest wiring layer.</dd>
+              <dt>Transistor density</dt><dd>Millions of transistors per mm² in a standard mix of logic cells (a weighted NAND2 / scan flip-flop metric).</dd>
+              <dt>SRAM bit cell</dt><dd>Area of one six-transistor memory cell. It shrinks much more slowly than logic at 3 nm.</dd>
+              <dt>Fin pitch</dt><dd>Spacing of the silicon fins of a FinFET.</dd>
+              <dt>FinFlex</dt><dd>TSMC N3E cell libraries with 3-2, 2-2 or 2-1 fins, mixed on one chip: speed where it is needed, area and power elsewhere.</dd>
+              <dt>GAA / MBCFET / RibbonFET</dt><dd>Gate-all-around transistors made of stacked nanosheets; Samsung, TSMC and Intel use different names for the same idea.</dd>
+              <dt>Effective width</dt><dd>Total channel width under the gate: 2·Hfin + Wfin per fin, or 2·(W + T) per nanosheet.</dd>
+              <dt>PPA</dt><dd>Power, performance, area: foundry claims are speed at the same power, or power at the same speed, and density, against the previous node.</dd>
+              <dt>DTCO</dt><dd>Design-technology co-optimisation: shrinking cells by changing the cell design together with the process.</dd>
+              <dt>EUV</dt><dd>13.5 nm lithography, used from N7+ / N5 onward for the tightest layers instead of quadruple patterning.</dd>
+            </dl>
+          </div>
+        </div>
+      </details>
+    </section>
+  </section>
+
   <!-- ===================== POWER INTEGRITY TAB ===================== -->
   <section id="tab-pi" role="tabpanel" aria-labelledby="tab-btn-pi" hidden style="display:grid;gap:18px">
     <div class="stagehead">
@@ -16964,8 +17251,7 @@ input[type=range]{width:100%;accent-color:var(--accent);height:24px}
     <div class="find-in"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="find-q" type="search" placeholder="Search every tab: terms, views, controls (e.g. TSV, GDBN, latch-up)" autocomplete="off" spellcheck="false" aria-controls="find-res"><kbd>Esc</kbd></div>
     <div id="find-res" class="find-res" role="listbox" aria-label="Results"></div>
     <p class="find-foot" id="find-foot">Searches every tab, including the ones that are not open. ↑ ↓ to move, Enter to open, Esc to close.</p>
-  </div>
-</div>
+  </div></div>
 
 <script>
 (() => {
@@ -31542,12 +31828,267 @@ document.querySelectorAll("#hp-view button").forEach(b => b.addEventListener("cl
 document.querySelectorAll("#hp-carbon button").forEach(b => b.addEventListener("click", () => { HPS.carbon = b.dataset.c === "1"; updateHP(); }));
 [["hp-vbe", "vbe"], ["hp-x", "x"], ["hp-h", "h"], ["hp-T", "T"], ["hp-t", "t"], ["hp-nc", "nc"], ["hp-we", "we"], ["hp-jc", "jc"]].forEach(([id, k]) => $(id).addEventListener("input", e => { HPS[k] = +e.target.value; updateHP(); }));
 
+
+/* =========================================================
+   Process nodes: 7 → 5 → 3 → 2 nm (data as listed in Wikipedia's node articles, Dec 2026)
+   ========================================================= */
+const NDC = setupCanvas($("cvnd"), 1000, 488);
+const ND_N = [
+  {k:"N7",   name:"TSMC N7",            fab:"TSMC",    type:"FinFET",   cpp:57, mmp:40,   den:[91.2, 96.5], sram:0.027,  yr:2018.5, prod:"2018"},
+  {k:"N5",   name:"TSMC N5",            fab:"TSMC",    type:"FinFET",   cpp:51, mmp:28,   den:[138.2],      sram:0.021,  yr:2020.3, prod:"2019 risk, 2020 volume"},
+  {k:"5LPE", name:"Samsung 5LPE",       fab:"Samsung", type:"FinFET",   cpp:57, mmp:36,   den:[126.9],      sram:0.0262, yr:2020.5, prod:"2018 risk, 2020 volume"},
+  {k:"N3B",  name:"TSMC N3 (N3B)",      fab:"TSMC",    type:"FinFET",   cpp:45, mmp:null, den:[197],        sram:0.0199, yr:2022.9, prod:"2022 Q4 volume"},
+  {k:"N3E",  name:"TSMC N3E",           fab:"TSMC",    type:"FinFET",   cpp:48, mmp:23,   den:[216],        sram:0.021,  yr:2023.9, prod:"2023 Q4"},
+  {k:"SF3E", name:"Samsung SF3E (3GAE)",fab:"Samsung", type:"GAA",      gname:"MBCFET",    cpp:54, mmp:32,   den:[150], sram:null,   yr:2022.5, prod:"2022"},
+  {k:"SF3",  name:"Samsung SF3 (3GAP)", fab:"Samsung", type:"GAA",      gname:"MBCFET",    cpp:48, mmp:null, den:[190], sram:0.02,   yr:2024.6, prod:"2024 H2"},
+  {k:"N2",   name:"TSMC N2",            fab:"TSMC",    type:"GAA",      gname:"nanosheet", cpp:48, mmp:26,   den:[313], sram:0.0175, yr:2025.9, prod:"2025 Q4 volume"},
+  {k:"18A",  name:"Intel 18A",          fab:"Intel",   type:"GAA",      gname:"RibbonFET", cpp:50, mmp:32,   den:[238], sram:0.021,  yr:2025.9, prod:"2025 Q4 volume"}
+];
+const ndBy = k => ND_N.find(n => n.k === k);
+const ndDen = n => n.den.length > 1 ? (n.den[0] + n.den[1])/2 : n.den[0];
+const ndDenS = n => n.den.length > 1 ? `${n.den[0]}–${n.den[1]}` : `${n.den[0]}`;
+// published foundry claims for a pair (newer vs older)
+const ND_CLAIMS = [
+  {a:"N7",  b:"N5",  txt:"TSMC: 1.8× density, +15 % speed or −30 % power"},
+  {a:"N5",  b:"N3B", txt:"TSMC: +10–15 % speed or −25–35 % power, 1.7× logic, 1.2× SRAM density"},
+  {a:"N5",  b:"N3E", txt:"TSMC (Cortex-A72): 0.64–0.85× area, +11–32 % speed, −12–30 % energy, by FinFlex cell"},
+  {a:"5LPE",b:"SF3E",txt:"Samsung: +23 % performance, −45 % power, −16 % area"},
+  {a:"N3E", b:"N2",  txt:"TSMC (Cortex-A715): +16.4 % speed at the same power, or −37.2 % power at the same speed"}
+];
+const ndClaim = (a, b) => ND_CLAIMS.find(c => (c.a === a && c.b === b) || (c.a === b && c.b === a));
+// N3E FinFlex endpoints (vs N5 2-2 fin cells): more fins = faster, larger, less energy saved
+const ND_FX = {21:{area:0.64, sp:11, en:30, fins:[2, 1], txt:"2-1 fin: smallest, most power-efficient"},
+               22:{area:null, sp:null, en:null, fins:[2, 2], txt:"2-2 fin: balanced, between the two ends"},
+               32:{area:0.85, sp:32, en:12, fins:[3, 2], txt:"3-2 fin: fastest, largest"}};
+// illustrative device geometry for the width comparison (not foundry data)
+const ND_G = {hfin:50, wfin:6, fp:26, nsh:3, tsh:5, sp:20};
+const ndFinW = () => 2*ND_G.hfin + ND_G.wfin;                     // nm of channel width per fin
+const ND = {view:"cmp", a:"N5", b:"N3E", fx:22, w:150, t:0};
+
+function ndCalc(){
+  const A = ndBy(ND.a), B = ndBy(ND.b);
+  return {A, B, rd: ndDen(B)/ndDen(A), rc: B.cpp/A.cpp, rm: A.mmp && B.mmp ? B.mmp/A.mmp : null, rs: A.sram && B.sram ? B.sram/A.sram : null,
+    rp: A.mmp && B.mmp ? (A.cpp*A.mmp)/(B.cpp*B.mmp) : null, claim: ndClaim(ND.a, ND.b)};
+}
+function ndWidth(){
+  const w = ND.w, nf = Math.max(1, Math.ceil(w/ndFinW())), fpF = nf*ND_G.fp;
+  const per = 2*ND.w/ (2*ND_G.nsh) - ND_G.tsh, ws = clamp(ND.w/(2*ND_G.nsh) - ND_G.tsh, 8, 80), stacks = Math.max(1, Math.ceil((ND.w/(2*ND_G.nsh) - ND_G.tsh)/80));
+  const wsh = clamp((ND.w/stacks)/(2*ND_G.nsh) - ND_G.tsh, 8, 80), fpG = stacks*(wsh + ND_G.sp);
+  return {nf, wF: nf*ndFinW(), fpF, wsh, stacks, wG: stacks*ND_G.nsh*2*(wsh + ND_G.tsh), fpG};
+}
+
+/* ---------------- drawing ---------------- */
+function ndDevice(n, x, y, w, h){
+  // small cross-section of the transistor type, across the channel
+  ctx.fillStyle = C.si; ctx.fillRect(x, y + h - 14, w, 14);
+  if (n.type === "FinFET"){
+    for (let i=0;i<3;i++){ const fx = x + w*(0.25 + 0.25*i); ctx.fillStyle = C.metal; ctx.fillRect(fx - 12, y + 6, 24, h - 20); ctx.fillStyle = C.oxide; ctx.fillRect(fx - 7, y + 12, 14, h - 26); ctx.fillStyle = C.channel; ctx.fillRect(fx - 4, y + 14, 8, h - 28); }
+    txt("FinFET: gate on 3 sides of each fin", x + w/2, y + h + 12, {al:"center", px:10, col:C.fg});
+  } else {
+    ctx.fillStyle = C.metal; ctx.fillRect(x + w*0.18, y + 2, w*0.64, h - 16);
+    for (let i=0;i<3;i++){ const sy = y + 10 + i*(h - 30)/3; ctx.fillStyle = C.oxide; ctx.fillRect(x + w*0.24, sy - 1, w*0.52, 12); ctx.fillStyle = C.channel; ctx.fillRect(x + w*0.26, sy + 1, w*0.48, 8); }
+    txt(`GAA ${n.gname}: gate on all 4 sides of each sheet`, x + w/2, y + h + 12, {al:"center", px:10, col:C.fg});
+  }
+}
+function ndPitch(n, ox, oy, pw, ph, s, col){
+  panel(ox, oy, pw, ph, `${n.name} · ${n.type === "GAA" ? "GAA " + n.gname : "FinFET"} · ${n.prod}`);
+  const x0 = ox + 16, y0 = oy + 34, W = pw - 32, H = 150;
+  ctx.save(); ctx.beginPath(); ctx.rect(x0, y0, W, H); ctx.clip();
+  ctx.fillStyle = C.si; ctx.fillRect(x0, y0, W, H);
+  // metal tracks (horizontal) and gates (vertical), all to scale
+  if (n.mmp){ for (let y = y0 + n.mmp*s/2; y < y0 + H; y += n.mmp*s){ ctx.fillStyle = C.accent; ctx.globalAlpha = .45; ctx.fillRect(x0, y - n.mmp*s/4, W, n.mmp*s/2); } ctx.globalAlpha = 1; }
+  let ng = 0; for (let x = x0 + n.cpp*s/2; x < x0 + W; x += n.cpp*s){ ctx.fillStyle = C.metal; ctx.globalAlpha = .9; ctx.fillRect(x - n.cpp*s*0.18, y0, n.cpp*s*0.36, H); ng++; }
+  ctx.globalAlpha = 1; ctx.restore();
+  // dimension marks
+  const gx = x0 + n.cpp*s/2;
+  ctx.strokeStyle = C.fg; ctx.lineWidth = 1.2; pl([[gx, y0 + H + 8],[gx + n.cpp*s, y0 + H + 8]]); pl([[gx, y0 + H + 3],[gx, y0 + H + 13]]); pl([[gx + n.cpp*s, y0 + H + 3],[gx + n.cpp*s, y0 + H + 13]]);
+  txt(`CPP ${n.cpp} nm`, gx + n.cpp*s + 6, y0 + H + 9, {px:11, col:C.fg, w:700});
+  txt(n.mmp ? `MMP ${n.mmp} nm` : "MMP not published", x0 + W - 4, y0 + H + 9, {al:"right", px:11, col: n.mmp ? C.accent : C.muted, w:700});
+  // a real 5 nm, to the same scale
+  ctx.fillStyle = C.hole; ctx.fillRect(x0 + W - 70, y0 + 12, 5*s, 14);
+  txt("← a real 5 nm", x0 + W - 70 + 5*s + 4, y0 + 19, {px:10, col:C.hole, w:600});
+  txt(`${ng} gates in ${(W/s).toFixed(0)} nm`, x0 + 6, y0 + 14, {px:10, col:C.fg});
+  ndDevice(n, ox + 30, oy + ph - 76, pw - 60, 56);
+}
+function drawNDcmp(dt, T){
+  const K = ndCalc(), s = 1.45;
+  ctx.fillStyle = C.panel2; ctx.fillRect(0, 0, 1000, 488);
+  ndPitch(K.A, 8, 8, 488, 300, s); ndPitch(K.B, 504, 8, 488, 300, s);
+  // comparison bars
+  panel(8, 316, 984, 164, "Side by side (A grey, B orange)");
+  const rows = [["Transistor density", ndDen(K.A), ndDen(K.B), 320, "MTr/mm²", ndDenS], ["SRAM bit cell", K.A.sram, K.B.sram, 0.03, "µm²", n => n.sram], ["Gate pitch CPP", K.A.cpp, K.B.cpp, 60, "nm", n => n.cpp], ["Metal pitch MMP", K.A.mmp, K.B.mmp, 42, "nm", n => n.mmp]];
+  rows.forEach(([lab, a, b, mx, u], i) => {
+    const y = 346 + i*32, bx = 190, bw = 300;
+    txt(lab, 22, y + 8, {px:11, col:C.fg, w:600});
+    [[a, C.muted, 0, K.A], [b, C.accent, 12, K.B]].forEach(([v, col, dy, n]) => {
+      if (v == null){ txt(`${n.k}: not published`, bx, y + dy + 4, {px:10}); return; }
+      ctx.fillStyle = col; ctx.fillRect(bx, y + dy - 1, bw*Math.min(1, v/mx), 10);
+      txt(`${n.k}: ${i === 0 ? ndDenS(n) : v} ${u}`, bx + bw*Math.min(1, v/mx) + 6, y + dy + 4, {px:10, col:C.fg});
+    });
+  });
+  txt(`B / A: density ×${K.rd.toFixed(2)} · CPP ×${K.rc.toFixed(2)}`, 640, 346, {px:11, col:C.fg, w:700});
+  txt(`MMP ${K.rm ? "×" + K.rm.toFixed(2) : "—"} · SRAM cell ${K.rs ? "×" + K.rs.toFixed(2) : "—"}`, 640, 362, {px:11, col:C.fg, w:700});
+  const cl = K.claim; txt(cl ? "Published claim:" : "No published claim for this pair", 640, 384, {px:10, col:C.fg, w:600});
+  if (cl){ const words = cl.txt.split(", "); words.forEach((wd, i) => txt(wd, 640, 400 + i*15, {px:10, col:C.accent})); }
+}
+function drawNDflex(dt, T){
+  const F = ND_FX[ND.fx], Wd = ndWidth();
+  ctx.fillStyle = C.panel2; ctx.fillRect(0, 0, 1000, 488);
+  panel(8, 8, 560, 472, "Standard cells to scale: N5 2-2 fin vs N3E FinFlex");
+  // N5 reference cell: 4 gates wide; height chosen for the drawing, N3E height follows the published area ratio
+  const s = 1.1, nG = 4, wN5 = nG*51*s, hN5 = 230, wN3 = nG*48*s, ar = F.area || Math.sqrt(0.64*0.85), hN3 = hN5*ar*wN5/wN3;
+  const cell = (x, y, w, h, cpp, fins, lab, dash, col) => {
+    ctx.fillStyle = C.si; ctx.fillRect(x, y, w, h);
+    ctx.strokeStyle = col; ctx.lineWidth = 2; if (dash) ctx.setLineDash([5,4]); ctx.strokeRect(x + .5, y + .5, w - 1, h - 1); ctx.setLineDash([]);
+    // rails
+    ctx.fillStyle = C.accent; ctx.globalAlpha = .5; ctx.fillRect(x, y, w, 8); ctx.fillRect(x, y + h - 8, w, 8); ctx.globalAlpha = 1;
+    // fins: P row on top, N row below
+    [[fins[0], y + h*0.30, C.hole], [fins[1], y + h*0.70, C.electron]].forEach(([nf, cy, fc]) => { for (let i=0;i<nf;i++){ ctx.fillStyle = fc; ctx.globalAlpha = .75; ctx.fillRect(x + 4, cy + (i - (nf - 1)/2)*12 - 2, w - 8, 4); } ctx.globalAlpha = 1; });
+    for (let i=0;i<nG;i++){ const gx = x + (i + 0.5)*cpp*s; ctx.fillStyle = C.metal; ctx.fillRect(gx - 5, y + 10, 10, h - 20); }
+    txt(lab, x + w/2, y + h + 16, {al:"center", px:11, col:C.fg, w:700});
+  };
+  cell(40, 60, wN5, hN5, 51, [2, 2], "N5 · 2-2 fin · area 1.00", false, C.muted);
+  cell(320, 60 + (hN5 - hN3), wN3, hN3, 48, F.fins, F.area ? `N3E · ${F.fins.join("-")} fin · area ${F.area.toFixed(2)}×` : "N3E · 2-2 fin · between 0.64× and 0.85×", !F.area, C.accent);
+  txt("P-type fins (red) and N-type fins (blue) run along the cell; grey = gates", 24, 334, {px:10, col:C.fg});
+  txt(F.txt, 24, 358, {px:12, col:C.accent, w:700});
+  if (F.area){ txt(`vs N5 2-2 (Cortex-A72): ${F.area}× area, +${F.sp} % speed, −${F.en} % energy`, 24, 380, {px:11, col:C.fg}); }
+  else txt("TSMC range 0.64–0.85× area, +11–32 % speed, −12–30 % energy; 2-2 sits inside", 24, 380, {px:11, col:C.fg});
+  txt("One chip mixes all three: 3-2 cells on critical paths, 2-1 cells everywhere else.", 24, 404, {px:10});
+  txt("Cell heights follow TSMC's area ratios; the absolute height is illustrative.", 24, 420, {px:10});
+  // FinFET vs GAA width
+  panel(580, 8, 412, 472, `Drive width ${ND.w} nm: fins vs nanosheets`);
+  const sx = 0.9, by = 210;
+  // FinFET row
+  txt(`FinFET: ${Wd.nf} fin${Wd.nf > 1 ? "s" : ""} → ${Wd.wF} nm (≥ ${ND.w} nm needed)`, 596, 46, {px:11, col:C.fg, w:700});
+  ctx.fillStyle = C.si; ctx.fillRect(600, by - 20, 370, 20);
+  for (let i=0;i<Math.min(Wd.nf, 12);i++){ const fx = 620 + i*ND_G.fp*sx*1.6; ctx.fillStyle = C.metal; ctx.fillRect(fx - 8, by - 20 - ND_G.hfin*sx*2.2 - 6, 24, ND_G.hfin*sx*2.2 + 6); ctx.fillStyle = C.channel; ctx.fillRect(fx - 1, by - 20 - ND_G.hfin*sx*2.2, ND_G.wfin*1.6, ND_G.hfin*sx*2.2); }
+  txt(`footprint ≈ ${Wd.fpF} nm (fin pitch ${ND_G.fp} nm)`, 596, by + 14, {px:10});
+  txt(`waste: ${Wd.wF - ND.w} nm more width than needed`, 596, by + 30, {px:10, col: Wd.wF - ND.w > 40 ? C.hole : C.muted});
+  // GAA row
+  const gy = 430;
+  txt(`GAA: ${Wd.stacks} stack${Wd.stacks > 1 ? "s" : ""} × ${ND_G.nsh} sheets, sheet width ${Wd.wsh.toFixed(0)} nm → ${Wd.wG.toFixed(0)} nm`, 596, 268, {px:11, col:C.fg, w:700});
+  ctx.fillStyle = C.si; ctx.fillRect(600, gy - 20, 370, 20);
+  for (let k=0;k<Wd.stacks;k++){
+    const gx = 620 + k*(Wd.wsh + ND_G.sp)*sx*2.2, gw = Wd.wsh*sx*2.2;
+    ctx.fillStyle = C.metal; ctx.fillRect(gx - 8, gy - 20 - 120, gw + 16, 120);
+    for (let i=0;i<ND_G.nsh;i++){ const yy = gy - 30 - i*36; ctx.fillStyle = C.oxide; ctx.fillRect(gx - 3, yy - 14, gw + 6, 18); ctx.fillStyle = C.channel; ctx.fillRect(gx, yy - 11, gw, 12); }
+  }
+  txt(`footprint ≈ ${Wd.fpG.toFixed(0)} nm · width matched exactly`, 596, gy + 14, {px:10});
+  txt("geometry illustrative: fin 50 × 6 nm, sheets 5 nm thick", 596, gy + 30, {px:10});
+}
+function drawND(dt, T){ begin(NDC); (ND.view === "cmp" ? drawNDcmp : drawNDflex)(dt, T); }
+function ndTick(dt){ ND.t += dt; }
+
+/* ---------------- DOM ---------------- */
+const NDINFO = {
+  cmp:{pill:"NODE", name:"Process nodes compared", sub:"Gate and metal pitch drawn to scale: the name is a label, the pitches are the shrink",
+    text:"Every two to three years a foundry introduces a new node, but the number in its name stopped matching any physical dimension around 2011. TSMC N5 has a contacted gate pitch of 51 nm and a tightest metal pitch of 28 nm; its gates are about 18 nm long. The real gains come from shrinking those pitches, which sets how many transistors fit in a standard cell row, and from design-technology co-optimisation: fewer metal tracks per cell, fewer fins per transistor, contacts placed over the gate. From N7 to N5 TSMC moved to EUV for the tightest layers and gained 1.8× in density. From N5 to N3 the gate pitch barely moved (51 → 45–48 nm) while the metal pitch shrank to 23 nm, so logic density rose about 1.6× but SRAM cells hardly shrank at all, a sign that classic scaling is running out. At 3 nm the industry split: TSMC kept FinFETs and added FinFlex, Samsung switched to gate-all-around nanosheets (MBCFET) a generation early, and TSMC N2 and Intel 18A followed with GAA at 2 nm-class nodes. Compare any two processes: the left panel is A, the right is B, both at the same scale, with a real 5 nm bar for reference."},
+  flex:{pill:"3nm", name:"5 nm → 3 nm: FinFlex vs gate-all-around", sub:"Two ways to buy performance at 3 nm: choose the number of fins per cell, or draw the nanosheet width",
+    text:"A FinFET's drive current comes in whole fins: every fin adds about 2·Hfin + Wfin of channel width, and nothing in between. At N5 most cells used two fins per transistor. TSMC N3E keeps FinFETs but offers FinFlex: cells with 3-2, 2-2 or 2-1 fins in their two transistor rows, mixed on one chip. Against N5 2-2 cells TSMC publishes 0.64–0.85× area, +11–32 % speed and −12–30 % energy (on a Cortex-A72 core): the 2-1 cells give the smallest area and the largest energy saving, the 3-2 cells the most speed. Gate-all-around transistors remove the quantisation: each device is a stack of thin horizontal sheets with the gate on all four sides, and the sheet width can be drawn to any value, so the designer gets exactly the drive needed, with better electrostatics than a fin. Samsung took that step at 3 nm (SF3E, MBCFET) and claimed +23 % performance or −45 % power against its 5 nm; TSMC moved at N2, claiming +16.4 % speed or −37.2 % power against N3E. The right panel shows how many fins a drive width needs, against a nanosheet drawn to fit."}
+};
+Object.assign(TIP, {
+  "Density B/A":"Transistor density of node B divided by node A.",
+  "CPP B/A":"Gate pitch of B relative to A. Below 1 means a tighter pitch.",
+  "MMP B/A":"Tightest metal pitch of B relative to A.",
+  "SRAM B/A":"SRAM bit-cell area of B relative to A. Close to 1 means SRAM barely shrank.",
+  "Density":"Transistor density, as listed on Wikipedia (mostly WikiChip / TechInsights estimates).",
+  "Pitch area":"How much of the density gain the two pitches explain; the rest comes from cell design (DTCO).",
+  "Claim":"The foundry's own speed, power and area claim for this pair, where one is published.",
+  "Name vs size":"A node name is a generation label, not a measurement.",
+  "Cell area vs N5":"Area of the selected N3E FinFlex cell relative to an N5 2-2 fin cell.",
+  "Speed vs N5":"Speed gain of the selected cell over N5 at the same power (Cortex-A72).",
+  "Energy vs N5":"Energy saved by the selected cell over N5 at the same speed (Cortex-A72).",
+  "Fins needed":"Whole fins a FinFET needs to reach the drive width.",
+  "FinFlex":"N3E cells with 3-2, 2-2 or 2-1 fins: area, speed and energy trade-off.",
+  "Fin width":"Channel width per fin: both sidewalls and the top.",
+  "Sheet width":"Nanosheet width needed for the same drive with three stacked sheets.",
+  "GAA claims":"What the foundries claim when moving to gate-all-around."
+});
+const NDLEG = {
+  cmp:[["metal","Gate (CPP)"],["accent","Metal track (MMP)"],["hole","A real 5 nm"],["channel","Channel"]],
+  flex:[["hole","P-type fins"],["electron","N-type fins"],["metal","Gate"],["channel","Channel (fin or nanosheet)"]]
+};
+function ndButtons(){
+  ["a", "b"].forEach(s => { const el = $("nd-" + s); if (el.children.length) return; el.innerHTML = ND_N.map(n => `<button data-k="${n.k}">${n.k}</button>`).join("");
+    el.querySelectorAll("button").forEach(b => b.addEventListener("click", () => { ND[s] = b.dataset.k; updateND(); })); });
+}
+let ndGlossKey = "";
+function updateND(){
+  ndButtons();
+  const v = ND.view, info = NDINFO[v];
+  $("nd-pill").textContent = info.pill; $("nd-name").textContent = info.name; $("nd-sub").textContent = info.sub; $("nd-explain").textContent = info.text;
+  document.querySelectorAll("#nd-view button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === v));
+  $("nd-c-cmp").hidden = v !== "cmp"; $("nd-c-flex").hidden = v !== "flex";
+  document.querySelectorAll("#nd-a button").forEach(b => b.setAttribute("aria-pressed", b.dataset.k === ND.a));
+  document.querySelectorAll("#nd-b button").forEach(b => b.setAttribute("aria-pressed", b.dataset.k === ND.b));
+  document.querySelectorAll("#nd-fx button").forEach(b => b.setAttribute("aria-pressed", +b.dataset.f === ND.fx));
+  $("nd-w-v").textContent = `${ND.w} nm`;
+  setHTML("nd-legend", NDLEG[v].map(([c, l]) => rfSw(c) + l + "</span>").join(""));
+  const ro = [], rows = [];
+  if (v === "cmp"){
+    const K = ndCalc();
+    ro.push(["Density B/A", `×${K.rd.toFixed(2)}`], ["CPP B/A", `×${K.rc.toFixed(2)}`], ["MMP B/A", K.rm ? `×${K.rm.toFixed(2)}` : "—"], ["SRAM B/A", K.rs ? `×${K.rs.toFixed(2)}` : "—"]);
+    rows.push({name:"Density", f:"ρB / ρA  (MTr/mm²)", sub:`${ndDenS(K.B)} / ${ndDenS(K.A)} = ×${K.rd.toFixed(2)}`});
+    rows.push({name:"Pitch area", f:"(CPP·MMP)A / (CPP·MMP)B", sub: K.rp ? `= ×${K.rp.toFixed(2)} from the pitches; ×${(K.rd/K.rp).toFixed(2)} from cell design (DTCO)` : "MMP not published for one of the two"});
+    rows.push({name:"Claim", f: K.claim ? "foundry claim, newer vs older" : "no published claim for this pair", sub: K.claim ? K.claim.txt : "pick N7–N5, N5–N3B, N5–N3E, 5LPE–SF3E or N3E–N2"});
+    rows.push({name:"Name vs size", f:"\"5 nm\": CPP 51 nm, MMP 28–30 nm, gate length ≈ 18 nm (IRDS 2021)", sub:`${K.B.k}: CPP ${K.B.cpp} nm${K.B.mmp ? `, MMP ${K.B.mmp} nm` : ""}, ${K.B.type === "GAA" ? "GAA " + K.B.gname : "FinFET"}`});
+  } else {
+    const F = ND_FX[ND.fx], Wd = ndWidth();
+    ro.push(["Cell area vs N5", F.area ? `${F.area.toFixed(2)}×` : "0.64–0.85×"], ["Speed vs N5", F.sp ? `+${F.sp} %` : "+11–32 %"], ["Energy vs N5", F.en ? `−${F.en} %` : "−12–30 %"], ["Fins needed", `${Wd.nf}`]);
+    rows.push({name:"FinFlex", f:"N3E vs N5 2-2 (Cortex-A72): 0.64–0.85× area, +11–32 % speed, −12–30 % energy", sub: F.area ? `${F.fins.join("-")} fin: ${F.area}×, +${F.sp} %, −${F.en} %` : "2-2 fin lies between the 2-1 and 3-2 ends"});
+    rows.push({name:"Fin width", f:"Weff = n · (2·Hfin + Wfin)", sub:`= ${Wd.nf} · (2·${ND_G.hfin} + ${ND_G.wfin}) = ${Wd.wF} nm for ${ND.w} nm needed`});
+    rows.push({name:"Sheet width", f:"Weff = stacks · Nsheets · 2·(W + T)", sub:`W = ${Wd.wsh.toFixed(1)} nm with ${Wd.stacks} × ${ND_G.nsh} sheets, T = ${ND_G.tsh} nm → ${Wd.wG.toFixed(0)} nm`});
+    rows.push({name:"GAA claims", f:"Samsung SF3E vs 5 nm · TSMC N2 vs N3E", sub:"+23 % performance or −45 % power · +16.4 % speed or −37.2 % power"});
+  }
+  renderRo($("nd-ro"), ro); renderEq($("nd-eq"), rows);
+  updateNDGloss(); drawNDPlots();
+}
+function updateNDGloss(){
+  if (ndGlossKey) return; ndGlossKey = "x";
+  $("nd-g-live").innerHTML = `<table><tr><th>Process</th><th>Transistor</th><th>CPP (nm)</th><th>MMP (nm)</th><th>Density (MTr/mm²)</th><th>SRAM (µm²)</th><th>Production</th></tr>`
+    + ND_N.map(n => `<tr><td>${n.name}</td><td>${n.type === "GAA" ? "GAA " + n.gname : "FinFET"}</td><td>${n.cpp}</td><td>${n.mmp ?? "—"}</td><td>${ndDenS(n)}</td><td>${n.sram ?? "—"}</td><td>${n.prod}</td></tr>`).join("") + `</table>`;
+}
+function drawNDPlots(){
+  let a = "", b = "";
+  if (ND.view === "cmp"){
+    const ly = v => Math.log10(v), A = axesR(300, 230, {l:34,r:10,t:28,b:30}, 2018, 2026.5, ly(80), ly(350), 2, 5, "year of volume production", "MTr/mm² (log)");
+    a = A.s; [100, 150, 200, 300].forEach(v => a += `<line x1="34" x2="290" y1="${A.Y(ly(v))}" y2="${A.Y(ly(v))}" stroke="var(--line)"/><text x="29" y="${A.Y(ly(v)) + 3}" text-anchor="end">${v}</text>`);
+    ND_N.forEach(n => { const sel = n.k === ND.a ? "var(--muted)" : n.k === ND.b ? "var(--accent)" : null, col = n.type === "GAA" ? "var(--channel)" : "var(--electron)";
+      a += `<circle cx="${A.X(n.yr)}" cy="${A.Y(ly(ndDen(n)))}" r="${sel ? 6 : 4}" fill="${col}" stroke="${sel || "none"}" stroke-width="2.5"/><text x="${A.X(n.yr) + 6}" y="${A.Y(ly(ndDen(n))) + 3}" style="font-size:8px">${n.k}</text>`; });
+    a += A.frame + `<text x="40" y="12" style="fill:var(--electron)">● FinFET</text><text x="96" y="12" style="fill:var(--channel)">● GAA</text>`;
+    const B = axesR(220, 230, {l:32,r:8,t:28,b:30}, 20, 42, 42, 60, 5, 4, "MMP (nm)", "CPP (nm)");
+    b = B.s + `<text x="8" y="12" style="fill:var(--fg)">smaller = denser (bottom left)</text><text x="8" y="22" style="font-size:8px">N3B and SF3: MMP not published</text>`;
+    ND_N.filter(n => n.mmp).forEach(n => { const sel = n.k === ND.a ? "var(--muted)" : n.k === ND.b ? "var(--accent)" : null, col = n.type === "GAA" ? "var(--channel)" : "var(--electron)";
+      b += `<circle cx="${B.X(n.mmp)}" cy="${B.Y(n.cpp)}" r="${sel ? 6 : 4}" fill="${col}" stroke="${sel || "none"}" stroke-width="2.5"/><text x="${B.X(n.mmp) + 6}" y="${B.Y(n.cpp) - 3}" style="font-size:8px">${n.k}</text>`; });
+    b += B.frame;
+  } else {
+    const A = axesR(300, 230, {l:34,r:10,t:28,b:30}, 0, 420, 0, 480, 100, 100, "drive width needed (nm)", "width delivered (nm)"), ws = range(40, 420, 190);
+    const fin = ws.map(w => [w, Math.ceil(w/ndFinW())*ndFinW()]);
+    a = A.s + `<path d="${pathOf(ws.map(w => [w, w]), A.X, A.Y)}" fill="none" stroke="var(--channel)" stroke-width="2.2"/><path d="${pathOf(fin, A.X, A.Y)}" fill="none" stroke="var(--electron)" stroke-width="2"/>`;
+    const Wd = ndWidth();
+    a += A.frame + dotSvg(A.X(ND.w), A.Y(Wd.wF)) + `<text x="36" y="12" style="fill:var(--electron)">— FinFET (whole fins)</text><text x="36" y="22" style="fill:var(--channel)">— GAA (any width)</text>`;
+    const cl = [["N5 vs N7", 15, 15, 30, 30], ["N3B vs N5", 10, 15, 25, 35], ["N3E 2-1", 11, 11, 30, 30], ["N3E 3-2", 32, 32, 12, 12], ["SF3E vs 5nm", 23, 23, 45, 45], ["N2 vs N3E", 16.4, 16.4, 37.2, 37.2]];
+    b = `<text x="6" y="12" style="fill:var(--fg)">Claims: <tspan style="fill:var(--accent)">■ speed +%</tspan> <tspan style="fill:var(--electron)">■ power −%</tspan></text>`;
+    cl.forEach(([lab, s0, s1, p0, p1], i) => { const y = 30 + i*32, X = v => 80 + v*2.6;
+      b += `<text x="6" y="${y + 12}" style="font-size:8px">${lab}</text>`;
+      b += `<rect x="80" y="${y + 2}" width="${X(s1) - 80}" height="9" fill="var(--accent)" fill-opacity="${s0 === s1 ? 1 : .45}"/><rect x="80" y="${y + 2}" width="${X(s0) - 80}" height="9" fill="var(--accent)"/>`;
+      b += `<rect x="80" y="${y + 14}" width="${X(p1) - 80}" height="9" fill="var(--electron)" fill-opacity="${p0 === p1 ? 1 : .45}"/><rect x="80" y="${y + 14}" width="${X(p0) - 80}" height="9" fill="var(--electron)"/>`;
+      b += `<text x="${X(s1) + 3}" y="${y + 10}" style="font-size:8px">${s0 === s1 ? s0 : s0 + "–" + s1}</text><text x="${X(p1) + 3}" y="${y + 22}" style="font-size:8px">${p0 === p1 ? p0 : p0 + "–" + p1}</text>`; });
+    b += `<text x="6" y="226" style="font-size:8px">speed or power, not both · light = range</text>`;
+  }
+  $("nd-p1").innerHTML = a; $("nd-p2").innerHTML = b;
+}
+document.querySelectorAll("#nd-view button").forEach(b => b.addEventListener("click", () => { ND.view = b.dataset.v; updateND(); }));
+document.querySelectorAll("#nd-fx button").forEach(b => b.addEventListener("click", () => { ND.fx = +b.dataset.f; updateND(); }));
+$("nd-w").addEventListener("input", e => { ND.w = +e.target.value; updateND(); });
+
+
 /* ================= tabs + loop ================= */
 let tab = "mos";
-const TABS = ["mos","inv","body","cm","pw","rd","rf","mi","pn","lk","mm","rx","bj","an","re","fb","pk","yd","lt","rl","ly","rp","sp","th","up","va","df","hs","sc","ml","mb","ca","sm","la","ee","tl","sb","dm","of","op","sx","gh","pi","hp"];
+const TABS = ["mos","inv","body","cm","pw","rd","rf","mi","pn","lk","mm","rx","bj","an","re","fb","nd","pk","yd","lt","rl","ly","rp","sp","th","up","va","df","hs","sc","ml","mb","ca","sm","la","ee","tl","sb","dm","of","op","sx","gh","pi","hp"];
 let bdInit = false;
-const HASH = {mos:"#transistor", inv:"#inverter", body:"#body-effect", pw:"#power", rd:"#radar", rf:"#rf-passives", mi:"#mimo", cm:"#current-mirror", pn:"#pn-junction", lk:"#leakage-finfet", mm:"#memory", rx:"#radar-receiver", bj:"#bipolar", an:"#analog", re:"#latchup-esd", fb:"#process-flow", pk:"#packaging", yd:"#yield", lt:"#lithography", rl:"#reliability", ly:"#layout", rp:"#radar-dsp", sp:"#metrology-spc", th:"#thermal", up:"#unit-processes", va:"#variability", df:"#design-flow", hs:"#high-speed-links", sc:"#sic", ml:"#miller", mb:"#mos-breakdown", ca:"#capacitors", sm:"#smith-chart", la:"#latchup-antenna", ee:"#esd-eos", tl:"#transmission-lines", sb:"#serial-interfaces", dm:"#modulation", of:"#ofdm", op:"#optoelectronics", sx:"#semiconductor-basics", gh:"#gan-hemt", pi:"#power-integrity", hp:"#sige-hbt-process"};
-const TABCAT = {mos:"dev", body:"dev", pn:"dev", lk:"dev", bj:"dev", inv:"cir", cm:"cir", an:"cir", mm:"cir", pw:"rf", rd:"rf", rx:"rf", rf:"rf", mi:"rf", fb:"fab", pk:"rel", re:"rel", yd:"fab", lt:"fab", rl:"rel", ly:"fab", rp:"rf", sp:"fab", th:"rel", up:"fab", va:"cir", df:"cir", hs:"rf", sc:"fab", ml:"dev", mb:"dev", ca:"rf", sm:"rf", la:"rel", ee:"rel", tl:"rf", sb:"cir", dm:"rf", of:"rf", op:"dev", sx:"dev", gh:"dev", pi:"rel", hp:"fab"};
+const HASH = {mos:"#transistor", inv:"#inverter", body:"#body-effect", pw:"#power", rd:"#radar", rf:"#rf-passives", mi:"#mimo", cm:"#current-mirror", pn:"#pn-junction", lk:"#leakage-finfet", mm:"#memory", rx:"#radar-receiver", bj:"#bipolar", an:"#analog", re:"#latchup-esd", fb:"#process-flow", nd:"#process-nodes", pk:"#packaging", yd:"#yield", lt:"#lithography", rl:"#reliability", ly:"#layout", rp:"#radar-dsp", sp:"#metrology-spc", th:"#thermal", up:"#unit-processes", va:"#variability", df:"#design-flow", hs:"#high-speed-links", sc:"#sic", ml:"#miller", mb:"#mos-breakdown", ca:"#capacitors", sm:"#smith-chart", la:"#latchup-antenna", ee:"#esd-eos", tl:"#transmission-lines", sb:"#serial-interfaces", dm:"#modulation", of:"#ofdm", op:"#optoelectronics", sx:"#semiconductor-basics", gh:"#gan-hemt", pi:"#power-integrity", hp:"#sige-hbt-process"};
+const TABCAT = {mos:"dev", body:"dev", pn:"dev", lk:"dev", bj:"dev", inv:"cir", cm:"cir", an:"cir", mm:"cir", pw:"rf", rd:"rf", rx:"rf", rf:"rf", mi:"rf", fb:"fab", nd:"fab", pk:"rel", re:"rel", yd:"fab", lt:"fab", rl:"rel", ly:"fab", rp:"rf", sp:"fab", th:"rel", up:"fab", va:"cir", df:"cir", hs:"rf", sc:"fab", ml:"dev", mb:"dev", ca:"rf", sm:"rf", la:"rel", ee:"rel", tl:"rf", sb:"cir", dm:"rf", of:"rf", op:"dev", sx:"dev", gh:"dev", pi:"rel", hp:"fab"};
 function setCat(c){
   document.querySelectorAll("#tab-cat button").forEach(b => b.setAttribute("aria-pressed", b.dataset.c === c));
   TABS.forEach(k => { $("tab-btn-" + k).hidden = (TABCAT[k] || "dev") !== c; });
@@ -31576,6 +32117,7 @@ function showTab(t){
   else if (t === "bj"){ $("sub-top").textContent = "Bipolar transistors · silicon BJT and SiGe HBT for mm-wave"; BJC.resize(); updateBJ(); }
   else if (t === "an"){ $("sub-top").textContent = "Analog building blocks · bandgap reference and differential-pair op-amp"; ANC.resize(); updateAN(); }
   else if (t === "re"){ $("sub-top").textContent = "Reliability · parasitic thyristor latch-up and electrostatic discharge"; REC.resize(); updateRE(); }
+  else if (t === "nd"){ $("sub-top").textContent = "Process nodes · TSMC, Samsung and Intel from 7 nm to 2 nm · FinFET and gate-all-around"; NDC.resize(); updateND(); }
   else if (t === "fb"){ $("sub-top").textContent = "CMOS process flow · from a bare wafer to an inverter in 22 steps"; FBC.resize(); updateFB(); }
   else if (t === "pk"){ $("sub-top").textContent = "Packaging and assembly · die attach, wire bond, RDL, bumps, fan-out"; PKC.resize(); updatePK(); }
   else if (t === "yd"){ $("sub-top").textContent = "Yield and WAT · wafer maps, sparse test sites, yield models, screening"; YDC.resize(); updateYD(); }
@@ -31626,6 +32168,7 @@ function frame(now){
   else if (tab === "bj"){ bjTick(dt); if (BJC.cv.clientWidth) drawBJ(dt, T); }
   else if (tab === "an"){ anTickAll(dt); if (ANC.cv.clientWidth) drawANtab(dt, T); }
   else if (tab === "re"){ reTickAll(dt); if (REC.cv.clientWidth) drawRE(dt, T); }
+  else if (tab === "nd"){ ndTick(dt); if (NDC.cv.clientWidth) drawND(dt, T); }
   else if (tab === "fb"){ fbTickAll(dt); if (FBC.cv.clientWidth) drawFB(dt, T); }
   else if (tab === "pk"){ pkTickAll(dt); if (PKC.cv.clientWidth) drawPK(dt, T); }
   else if (tab === "yd"){ ydTick(dt); if (YDC.cv.clientWidth) drawYD(dt, T); }
@@ -31872,7 +32415,7 @@ const LP = [
   {t:"Foundations", why:"Bands, carriers and doping, then the two structures everything else is built from.", k:["sx", "pn", "mos", "body"]},
   {t:"Devices and their limits", why:"How real transistors leak, break down and vary, and the other device families: bipolar, wide-gap power and optoelectronics.", k:["lk", "mb", "ml", "va", "bj", "sc", "gh", "op"]},
   {t:"Circuits", why:"From the inverter and the current mirror to analog blocks, memory, power management and on-chip capacitors.", k:["inv", "cm", "an", "mm", "pw", "ca"]},
-  {t:"Design and manufacturing", why:"How a design becomes a layout, and how the fab builds, measures and tests it.", k:["df", "ly", "fb", "hp", "up", "lt", "sp", "yd"]},
+  {t:"Design and manufacturing", why:"How a design becomes a layout, and how the fab builds, measures and tests it.", k:["df", "ly", "fb", "nd", "hp", "up", "lt", "sp", "yd"]},
   {t:"Package and reliability", why:"Getting the chip into a package, keeping it cool and powered, and making it survive ESD, latch-up and ageing.", k:["pk", "th", "pi", "rl", "re", "la", "ee"]},
   {t:"Signals and interfaces", why:"Wires as transmission lines, chip-to-chip interfaces and high-frequency passives.", k:["tl", "sb", "hs", "rf", "sm"]},
   {t:"Communications and radar", why:"Modulation and OFDM, then a complete 77 GHz radar from the PLL to the antennas and the signal processing.", k:["dm", "of", "rd", "rx", "mi", "rp"]}
