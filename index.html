@@ -11006,6 +11006,150 @@ Object.assign(window.I18N_ZH, {
 "Redundant vias and wider spacing on the upper levels.": "上層使用冗餘介層窗與較寬間距。",
 "Pad and passivation cleanliness; thick top metal rarely limits yield.": "焊墊與保護層的潔淨度；厚頂層金屬很少限制良率。"
 });
+Object.assign(window.I18N_ZH, {
+"WAT / PCM parameters": "WAT / PCM 參數",
+"Parameters measured on the PCM test structures that sit on the transistor level: threshold voltage, drive and leakage current, oxide, sheet resistance, diodes, isolation, ring oscillators.": "在電晶體層 PCM 測試結構上量測的參數：臨界電壓、驅動與漏電電流、氧化層、片電阻、二極體、隔離、環形振盪器。",
+"Front-end parameters": "前段參數",
+"Parameters measured on the wiring test structures: contact and via chains, sheet resistance and line width, combs, serpentines, capacitance and dielectric breakdown.": "在連線測試結構上量測的參數：接觸與介層窗鏈、片電阻與線寬、梳狀、蛇形、電容與介電崩潰。",
+"Back-end parameters": "後段參數",
+"A process step drifts from wafer # on, by this many natural standard deviations of the parameter. Watch the SPC chart flag it.": "某個製程步驟從第 # 片晶圓開始漂移，漂移量為該參數自然標準差的倍數。觀察 SPC 管制圖何時把它標出來。",
+"Process shift (wafers #–#)": "製程偏移（晶圓 #–#）",
+"Spread of the process relative to its normal variation: # is a healthy process, # a process that has become noisy.": "製程分布相對於正常變異的倍數：# 代表健康的製程，# 代表變得不穩定的製程。",
+"Process spread": "製程分布",
+"All WAT / PCM parameters in this view": "此檢視中的所有 WAT / PCM 參數",
+"Vth,lin NMOS": "Vth,lin NMOS",
+"Ioff NMOS": "Ioff NMOS",
+"Tinv (electrical oxide)": "Tinv（電性氧化層厚度）",
+"Gate-oxide breakdown Vbd": "閘極氧化層崩潰 Vbd",
+"N+ silicided sheet resistance": "N+ 矽化片電阻",
+"Junction leakage (large diode)": "接面漏電（大面積二極體）",
+"STI isolation leakage": "STI 隔離漏電",
+"Ring oscillator stage delay": "環形振盪器每級延遲",
+"Contact chain (per contact)": "接觸鏈（每個接觸）",
+"Via-# chain (per via)": "Via-# 鏈（每個介層窗）",
+"M# sheet resistance": "M# 片電阻",
+"M# electrical line width": "M# 電性線寬",
+"M# comb leakage (min space)": "M# 梳狀漏電（最小間距）",
+"M# serpentine resistance": "M# 蛇形電阻",
+"M# line-to-line capacitance": "M# 線間電容",
+"Intermetal dielectric breakdown": "金屬間介電層崩潰",
+"Top metal sheet resistance": "頂層金屬片電阻",
+"Test structure": "測試結構",
+"Spec": "規格",
+"Watches": "監控",
+"single transistor": "單一電晶體",
+"large gate capacitor": "大面積閘極電容",
+"Kelvin cross": "Kelvin 十字",
+"large-area diode": "大面積二極體",
+"interleaved combs": "交錯梳狀",
+"ring oscillator": "環形振盪器",
+"contact / via chain": "接觸／介層窗鏈",
+"Kelvin line + cross": "Kelvin 線 + 十字",
+"serpentine + combs": "蛇形 + 梳狀",
+"What the fab measures in the scribe line, how it is measured, and which yield module each parameter watches": "晶圓廠在切割道上量測什麼、如何量測，以及每個參數監控哪個良率模組",
+"Before a wafer leaves the fab it goes through wafer acceptance test (WAT, also called PCM test or e-test). The probes land on pads in the scribe line between the dies, where the fab has placed process control monitors (PCM): single transistors, large capacitors and diodes, Kelvin crosses for sheet resistance, long chains of contacts and vias, interleaved combs and serpentines. Each one isolates one process module, so a shift in a WAT parameter points straight at a step: Vth and Idsat at the gate stack and implants, Tinv at the high-k layer, sheet resistance at silicide or copper thickness, chain resistance at the contact and via etch, comb leakage at shorts between lines. The front-end parameters watch the transistors and their parametric yield; the back-end parameters watch the wiring. Each parameter has a spec, and the wafer is only shipped if its sites are inside it: the capability index Cpk = min(USL − μ, μ − LSL)/#σ should be at least #. The SPC chart plots the mean of the # sites of each wafer against control limits set from the normal variation of the process, so a drift is flagged long before the parameter leaves its spec. Move the process shift slider and watch which wafer the chart flags; raise the spread and watch Cpk fall even with the mean on target. PCM structures are small, so they almost never catch random killer defects: that is what large defect monitors and SRAM test chips are for. Typical values and limits here are illustrative for an advanced logic process.": "晶圓離開晶圓廠之前要通過晶圓允收測試（WAT，也稱為 PCM 測試或 e-test）。探針落在晶粒之間切割道上的焊墊，晶圓廠在那裡放置了製程監控結構（PCM）：單一電晶體、大面積電容與二極體、量測片電阻的 Kelvin 十字、長串的接觸與介層窗鏈、交錯的梳狀與蛇形結構。每種結構只隔離出一個製程模組，所以 WAT 參數的偏移會直接指向某個步驟：Vth 與 Idsat 指向閘極堆疊與佈植，Tinv 指向 high-k 層，片電阻指向矽化物或銅厚度，鏈電阻指向接觸與介層窗蝕刻，梳狀漏電指向線與線之間的短路。前段參數監控電晶體及其參數良率；後段參數監控連線。每個參數都有規格，只有量測點都在規格內的晶圓才能出貨：製程能力指標 Cpk = min(USL − μ, μ − LSL)/#σ 應至少達到 #。SPC 管制圖把每片晶圓 # 個量測點的平均值與依製程正常變異設定的管制界限比較，因此在參數超出規格之前很久就能標出漂移。移動製程偏移滑桿，看看管制圖標出哪一片晶圓；加大分布，看看即使平均值在目標上，Cpk 也會下降。PCM 結構很小，所以幾乎抓不到隨機致命缺陷：那是大面積缺陷監控結構和 SRAM 測試晶片的工作。此處的典型值與規格為先進邏輯製程的示意值。",
+"Probe pad": "探針焊墊",
+"Active / in spec": "主動區／規格內",
+"Out of spec / defect": "超出規格／缺陷",
+"Mean of all # measurements (# wafers × # sites).": "全部 # 個量測值的平均（# 片晶圓 × # 個量測點）。",
+"Site mean": "量測點平均",
+"Standard deviation of all measurements.": "所有量測值的標準差。",
+"Site sigma": "量測點標準差",
+"How the parameter is extracted from the test structure.": "如何從測試結構萃取此參數。",
+"constant-current method on a single transistor: gate, drain, source and body each on a pad": "在單一電晶體上用定電流法：閘極、汲極、源極和基體各接一個焊墊",
+"Spec limits of the parameter and the capability of the process.": "參數的規格界限與製程能力。",
+"Spec and Cpk": "規格與 Cpk",
+"Each wafer's #-site mean against control limits from the normal process variation.": "每片晶圓 # 點平均值與依製程正常變異設定的管制界限比較。",
+"SPC chart": "SPC 管制圖",
+"no wafer outside the control limits": "沒有晶圓超出管制界限",
+"first wafer outside the control limits: #": "第一片超出管制界限的晶圓：#",
+"The yield module of the Front end vs back end view this parameter watches.": "此參數監控的良率模組（見「前段 vs 後段」檢視）。",
+"Yield link": "良率關聯",
+"When this parameter moves": "當此參數偏移時",
+"No action: the process is in control.": "不需處理：製程在管制內。",
+"All site measurements in spec": "所有量測點都在規格內",
+"# of # site measurements out of spec": "# 個量測點中有 # 個超出規格",
+"Cpk of # or more: capable.": "Cpk 達到 # 以上：製程能力足夠。",
+"Cpk between # and #: capable, but with little margin.": "Cpk 介於 # 與 # 之間：有能力，但裕度很小。",
+"Cpk below #: a visible share of the dies will fail this parameter.": "Cpk 低於 #：會有明顯比例的晶粒在此參數不合格。",
+"Wafer # is the first outside the control limits: hold the lot, check the tools and recipes of the module this parameter watches, and compare with the wafers before the shift.": "第 # 片晶圓是第一片超出管制界限的：暫停此批（hold lot），檢查此參數所監控模組的機台與配方，並與偏移前的晶圓比較。",
+"Wafer # is already outside the control limits: the spread is too large for these limits. Find the source of the variation before chasing the mean.": "第 # 片晶圓已經超出管制界限：分布對這些界限來說太大。先找出變異來源，再去調整平均值。",
+": target": ": 目標",
+"x̄ per wafer": "每片晶圓 x̄",
+"scribe line, ≈ #–# µm wide (drawing not to scale)": "切割道，寬約 #–# µm（示意圖，未依比例）",
+"WAT result · front end": "WAT 結果 · 前段",
+"WAT result · back end": "WAT 結果 · 後段",
+"mean": "平均",
+"Cpk # · # of # sites out of spec": "Cpk # · # 個量測點中 # 個超出規格",
+"wafer #: # sites": "晶圓 #：# 個量測點",
+"red = out of spec": "紅 = 超出規格",
+"green = in spec": "綠 = 規格內",
+"Watches the yield module:": "監控的良率模組：",
+"It catches:": "可抓到：",
+"PCM data checks the process is on target; it says": "PCM 資料確認製程在目標上；",
+"little about random killer defects": "對隨機致命缺陷幾乎沒有資訊",
+"Random-defect hits: ≈ # per # wafers": "隨機缺陷命中：每 {1} 片晶圓約 {0} 次",
+"(# sites × # mm²): PCM sees shifts, not D#;": "（# 點 × # mm²）：PCM 看得到偏移，看不到 D#；",
+"large defect monitors and SRAM test chips do that": "那要靠大面積缺陷監控和 SRAM 測試晶片",
+"gate CD, work-function metal, fin or sheet thickness, channel doping": "閘極 CD、功函數金屬、鰭片或奈米片厚度、通道摻雜",
+"same as NMOS with all voltages negative": "與 NMOS 相同，所有電壓取負值",
+"PMOS work-function metal, SiGe channel or source/drain stress": "PMOS 功函數金屬、SiGe 通道或源極/汲極應力",
+"drain current at full gate and drain voltage, per µm of width": "閘極與汲極都加全電壓時的汲極電流，每 µm 寬度",
+"gate length, mobility and strain, source/drain resistance": "閘極長度、遷移率與應變、源極/汲極電阻",
+"drain current with the gate off: needs a pA-level meter": "閘極關閉時的汲極電流：需要 pA 等級的量測儀",
+"short gates, halo and well implants, punch-through": "閘極過短、halo 與井區佈植、擊穿",
+"capacitance-voltage on a large gate capacitor in inversion": "在反轉狀態下量測大面積閘極電容的 C-V",
+"high-k and interface-layer thickness": "high-k 與界面層厚度",
+"gate plate over the channel, area ≈ #⁴ µm²": "通道上方的閘極板，面積約 #⁴ µm²",
+"voltage ramp on a large gate capacitor; destructive": "在大面積閘極電容上斜升電壓；破壞性量測",
+"pinholes, contamination and plasma damage in the gate dielectric": "閘極介電層中的針孔、污染與電漿損傷",
+"breakdown spot": "崩潰點",
+"force current through two arms of a cross, sense the voltage on the other two": "在十字的兩臂施加電流，在另外兩臂量測電壓",
+"silicide formation, anneal, source/drain doping": "矽化物形成、退火、源極/汲極摻雜",
+"force I: F+ → F−, sense V: S+ / S−": "施加 I：F+ → F−，量測 V：S+ / S−",
+"a big n+/p-well diode makes rare leakage paths measurable": "大面積 n+/p 井二極體讓罕見的漏電路徑也能被量到",
+"source/drain epitaxy defects, metal contamination, implant damage": "源極/汲極磊晶缺陷、金屬污染、佈植損傷",
+"n+ (cathode) in p-well (anode)": "p 井（陽極）中的 n+（陰極）",
+"I between two actives across the trench at VDD": "在 VDD 下跨過溝槽的兩個主動區之間的電流",
+"two interleaved active combs separated by trench oxide": "以溝槽氧化層隔開的兩個交錯主動區梳狀結構",
+"voids or seams in the trench fill, too shallow isolation": "溝槽填充中的空洞或接縫、隔離太淺",
+"a bridge here = short": "這裡橋接 = 短路",
+"an odd ring of inverters with a divided-down output on one pad": "奇數個反相器組成的環，輸出經除頻後接到一個焊墊",
+"overall speed: drive current, capacitance and wire load together": "整體速度：驅動電流、電容與連線負載的綜合",
+"# inverters in a ring": "# 個反相器組成環",
+"÷ # to the pad": "÷ # 後接到焊墊",
+"four-point measurement through thousands of contacts in series": "對數千個串聯接觸做四點量測",
+"contact etch, liner and fill, silicide under the contact, opens": "接觸蝕刻、襯層與填充、接觸下方的矽化物、斷路",
+"black: contacts between active (teal) and M# (orange)": "黑色：主動區（青綠）與 M#（橙色）之間的接觸",
+"× thousands in series: one open makes the whole chain open": "× 數千個串聯：一個斷路就讓整條鏈斷路",
+"M# and M# links joined by thousands of vias in series": "M# 與 M# 連線由數千個串聯的介層窗連接",
+"via etch and misalignment, barrier thickness, copper voids, opens": "介層窗蝕刻與對準誤差、阻障層厚度、銅空洞、斷路",
+"black: vias between M# and M#": "黑色：M# 與 M# 之間的介層窗",
+"a wide copper cross with Kelvin pads": "帶 Kelvin 焊墊的寬銅十字",
+"copper thickness after CMP (dishing, erosion), barrier, grain size": "CMP 後的銅厚度（碟陷、侵蝕）、阻障層、晶粒大小",
+"a long minimum-width line with Kelvin taps next to the sheet-resistance cross": "在片電阻十字旁、帶 Kelvin 分接點的最小線寬長導線",
+"litho and etch CD of the tightest wires": "最密導線的微影與蝕刻 CD",
+"min-width line, L known": "最小線寬導線，L 已知",
+"I_leak between two combs at VDD: short if above the limit": "VDD 下兩個梳狀之間的 I_leak：超過界限即為短路",
+"two interleaved minimum-space combs": "兩個最小間距的交錯梳狀結構",
+"bridging, etch residue, EUV stochastic defects, low-k damage": "橋接、蝕刻殘留、EUV 隨機缺陷、low-k 損傷",
+"one long minimum-width line folded many times, often with combs beside it to test for shorts too": "一條摺疊多次的最小線寬長導線，旁邊常放梳狀結構同時測試短路",
+"opens from particles, voids and CMP scratches": "微粒、空洞與 CMP 刮傷造成的斷路",
+"one line with many folds: a single break opens it": "一條多次摺疊的導線：斷一處就整條斷路",
+"capacitance meter on a large comb pair": "用電容計量測大面積梳狀對",
+"dielectric constant k (low-k damage), line spacing and height": "介電常數 k（low-k 損傷）、線距與線高",
+"voltage ramp between two combs until the current jumps; destructive": "在兩個梳狀之間斜升電壓直到電流跳升；破壞性量測",
+"low-k quality, copper residue between lines, future TDDB failures": "low-k 品質、線間銅殘留、未來的 TDDB 失效",
+"a cross in the thick top copper": "厚頂層銅中的十字結構",
+"thick-copper plating and CMP": "厚銅電鍍與 CMP"
+});
+Object.assign(window.I18N_ZH, {
+"R = Rs · L / W: open if R → ∞": "R = Rs · L / W：R → ∞ 即為斷路",
+"Vbd: ramp Vg until Ig jumps (hard breakdown)": "Vbd：斜升 Vg 直到 Ig 跳升（硬崩潰）",
+"I_R at reverse bias VDD on a large-area diode": "大面積二極體在逆偏 VDD 時的 I_R",
+"C / L of a comb pair at # kHz": "梳狀對在 # kHz 下的 C / L"
+});
+Object.assign(window.I18N_ZH, {"x̄ of # sites, control limits μ# ± #σ_x̄": "# 點的 x̄，管制界限 μ# ± #σ_x̄"});
 window.I18N_ZH["Zoom in plot"] = "放大圖表"; window.I18N_ZH["Close zoom"] = "關閉放大";
 Object.assign(window.I18N_ZH, {"SiGe HBT process": "SiGe HBT 製程", "SiGe HBT process physics · base profile and anneal, strain, self-aligned geometry and f_max": "SiGe HBT 製程物理 · 基極輪廓與退火、應變、自對準結構與 f_max", "SiGe HBT process view": "SiGe HBT 製程檢視", "Cross-section": "剖面", "Base profile and anneal": "基極輪廓與退火", "Strain and critical thickness": "應變與臨界厚度", "Self-aligned geometry → f_max": "自對準結構 → f_max", "The finished SiGe HBT": "完成的 SiGe HBT", "A vertical transistor built into a CMOS wafer: buried sub-collector, deep trenches, a thin epitaxial SiGe:C base and a self-aligned polysilicon emitter": "做在 CMOS 晶圓裡的垂直電晶體：埋入式次集極、深溝槽、薄的磊晶 SiGe:C 基極與自對準多晶矽射極", "Finished SiGe HBT, cross-section (schematic proportions)": "完成的 SiGe HBT 剖面（示意比例）", "Layers": "各層", "n+ poly emitter (in situ As)": "n+ 多晶矽射極（臨場摻砷）", "nitride inside spacers: set W_E": "氮化矽內側間隙壁：決定 W_E", "p+ poly extrinsic base": "p+ 多晶矽外質基極", "SiGe:C base (epitaxial)": "SiGe:C 基極（磊晶）", "shallow trench isolation": "淺溝槽隔離", "SIC: implanted collector": "SIC：佈植集極", "n− collector epitaxy": "n− 集極磊晶層", "n+ buried layer (sub-collector)": "n+ 埋層（次集極）", "collector sinker (n+)": "集極沉降區（n+）", "deep trench (oxide + poly)": "深溝槽（氧化層 + 多晶矽）", "p− substrate": "p− 基板", "silicide, W plugs, Cu M1": "矽化物、W 插塞、Cu M#", "inter-layer oxide": "層間氧化層", "Electron path, n regions": "電子路徑、n 型區", "p+ base regions": "p+ 基極區", "Numbered layers": "編號各層", "Oxide, substrate": "氧化層、基板", "I_C at this V_BE; the emitter is W_E × 5 µm (W_E is set in the f_max view).": "此 V_BE 下的 I_C；射極為 W_E × # µm（W_E 在 f_max 檢視中設定）。", "HBT collector current": "HBT 集極電流", "I_C / I_B at this V_BE.": "此 V_BE 下的 I_C / I_B。", "HBT current gain β": "HBT 電流增益 β", "Highest current-gain cut-off over current density.": "掃過電流密度時最高的電流增益截止頻率。", "Peak f_T": "峰值 f_T", "Highest power-gain cut-off over current density.": "掃過電流密度時最高的功率增益截止頻率。", "Peak f_max": "峰值 f_max", "Forward bias of the emitter-base junction; the collector current grows by a decade every 60 mV.": "射極-基極接面的順向偏壓；每增加 # mV，集極電流增加十倍。", "Base–emitter voltage V_BE": "基極-射極電壓 V_BE", "Highest germanium fraction of the graded SiGe base. More germanium gives a stronger drift field but a thinner stable layer.": "漸變 SiGe 基極中最高的鍺比例。鍺越多，漂移電場越強，但穩定的層厚越薄。", "Peak Ge fraction": "峰值 Ge 比例", "Total thickness of the epitaxial SiGe layer, including the undoped spacers around the boron spike.": "磊晶 SiGe 層的總厚度，包含硼尖峰兩側未摻雜的間隔層。", "SiGe layer thickness": "SiGe 層厚度", "About 10²⁰ cm⁻³ of substitutional carbon in the SiGe traps the silicon interstitials that otherwise speed up boron diffusion (transient-enhanced diffusion).": "SiGe 中約 #²⁰ cm⁻³ 的替代位碳會捕捉矽間隙原子，否則這些間隙原子會加速硼擴散（暫態增強擴散）。", "Carbon in the base": "基極中的碳", "Carbon": "碳", "SiGe (no carbon)": "SiGe（無碳）", "Peak temperature of the rapid thermal anneal that activates the emitter after the base is grown.": "基極成長後，用來活化射極的快速熱退火峰值溫度。", "Anneal temperature": "退火溫度", "Time at the anneal temperature; a spike anneal is about 1 s.": "停留在退火溫度的時間；尖峰退火約 # s。", "Anneal time": "退火時間", "Doping of the selectively implanted collector under the emitter. Higher doping delays the Kirk effect and shortens the collector transit, but raises C_CB.": "射極正下方選擇性佈植集極的摻雜。摻雜越高，Kirk 效應越晚出現、集極渡越越短，但 C_CB 變大。", "Collector doping (SIC)": "集極摻雜（SIC）", "Width of the emitter window, set by lithography and the inside spacers. The emitter is 5 µm long.": "射極窗口的寬度，由微影與內側間隙壁決定。射極長 # µm。", "Emitter width W_E": "射極寬度 W_E", "Collector current per emitter area, the operating point on the f_T curve.": "每單位射極面積的集極電流，也就是 f_T 曲線上的工作點。", "Current density J_C": "電流密度 J_C", "Exponential in V_BE.": "隨 V_BE 指數增加。", "SiGe HBT collector current": "SiGe HBT 集極電流", "Collector over base current.": "集極電流除以基極電流。", "SiGe HBT current gain": "SiGe HBT 電流增益", "Sum of the delay times.": "各段延遲時間的總和。", "SiGe HBT transit frequency": "SiGe HBT 截止頻率", "peak 1 GHz at 1 mA/µm²": "峰值 # GHz，於 # mA/µm²", "Needs low R_B and C_CB.": "需要低 R_B 與低 C_CB。", "Maximum oscillation frequency": "最大振盪頻率", "peak 1 GHz": "峰值 # GHz", "Doping profile, transit frequency versus anneal temperature, critical thickness versus germanium fraction, or f_T and f_max versus current density": "摻雜輪廓、截止頻率對退火溫度、臨界厚度對鍺比例，或 f_T 與 f_max 對電流密度", "Gummel plot, base width versus anneal temperature, band-gap reduction versus germanium fraction, or f_max versus emitter width": "Gummel 圖、基極寬度對退火溫度、能隙縮減對鍺比例，或 f_max 對射極寬度", "— Ge (0–40 %)": "— Ge（#–# %）", "Unlike a MOSFET, whose current flows along the surface, the bipolar transistor works vertically. Electrons are injected from the n+ polysilicon emitter at the top, cross the very thin SiGe:C base in about half a picosecond, are swept through the collector and then have to get out again: down into the heavily doped n+ buried layer, sideways under the device and up through the collector sinker to the collector contact, which is why the sub-collector must have a very low resistance. Deep trenches filled with oxide and polysilicon surround each transistor, cutting its capacitance to the substrate and isolating it from its neighbours; shallow trenches separate the emitter-base region from the sinker. The base is not implanted but grown: a 20–50 nm layer of silicon-germanium with boron and a little carbon, deposited by low-temperature epitaxy after the hot CMOS steps are done. Over the active silicon it grows as a single crystal, over the oxide as polysilicon that later connects it to the p+ polysilicon base contact. The emitter opening is cut in that p+ polysilicon and narrowed by nitride spacers, and the in-situ doped n+ polysilicon emitter is deposited into it, so the base contact lands a fixed, tiny distance from the emitter without any alignment error. The Gummel plot shows the result: the collector current rises by a decade every 60 mV of V_BE, and the base current is several hundred times smaller.": "MOSFET 的電流沿著表面流動，雙極電晶體則是垂直工作。電子從上方的 n+ 多晶矽射極注入，大約半個皮秒就穿過極薄的 SiGe:C 基極，被掃過集極，接著還得出去：往下進入重摻雜的 n+ 埋層，在元件下方橫向走，再經集極沉降區往上到集極接點，所以次集極的電阻必須非常低。每顆電晶體四周都有填氧化層與多晶矽的深溝槽，降低它對基板的電容並與鄰近元件隔離；淺溝槽則把射極-基極區與沉降區分開。基極不是佈植出來的，而是成長出來的：一層 #–# nm、含硼和少量碳的矽鍺，在高溫 CMOS 步驟都完成後以低溫磊晶沉積。在主動區矽上它長成單晶，在氧化層上則長成多晶矽，之後與 p+ 多晶矽基極接點相連。射極開口就開在這層 p+ 多晶矽上，再以氮化矽間隙壁縮窄，然後把臨場摻雜的 n+ 多晶矽射極沉積進去，因此基極接點與射極之間的距離固定且極小，完全沒有對準誤差。Gummel 圖顯示了結果：V_BE 每增加 # mV，集極電流增加十倍，而基極電流小了好幾百倍。", "Explain the terms: SiGe:C base, graded germanium, transient-enhanced diffusion, parasitic barrier, pseudomorphic growth, critical thickness, misfit dislocation, double-polysilicon self-aligned, SIC, Kirk effect, f_T and f_max": "名詞解釋：SiGe:C 基極、漸變鍺、暫態增強擴散、寄生能障、擬晶成長、臨界厚度、錯配差排、雙多晶矽自對準、SIC、Kirk 效應、f_T 與 f_max", "Typical SiGe HBT generations": "典型的 SiGe HBT 世代", "Node": "節點", "GSM, GPS front ends": "GSM、GPS 前端", "77 GHz radar, optical links": "# GHz 雷達、光通訊鏈路", "D-band, 100 Gb/s optics": "D 頻段、# Gb/s 光通訊", "Research": "研究", "The thermal budget after the base": "基極之後的熱預算", "The SiGe:C base is grown by low-temperature epitaxy (about 550–650 °C) after all the hot CMOS steps.": "SiGe:C 基極在所有高溫 CMOS 步驟之後，以低溫磊晶（約 #–# °C）成長。", "Every later step must stay cool enough that boron stays inside the SiGe and the metastable layer does not relax.": "之後每一步的溫度都必須夠低，讓硼留在 SiGe 裡，亞穩態的層也不會鬆弛。", "Only one short spike anneal is allowed to activate the emitter.": "只允許一次短暫的尖峰退火來活化射極。", "SiGe:C base": "SiGe:C 基極", "A thin p-type silicon-germanium base with about 0.1–0.3 % carbon that suppresses boron diffusion.": "含約 #–# % 碳的薄 p 型矽鍺基極，碳可抑制硼擴散。", "Graded germanium": "漸變鍺", "Germanium rising from the emitter side to the collector side lowers the band gap gradually and builds a field that speeds electrons across the base.": "鍺含量從射極端往集極端遞增，讓能隙逐漸變小，形成把電子加速推過基極的電場。", "Transient-enhanced diffusion": "暫態增強擴散", "Extra silicon interstitials from implant damage make boron diffuse many times faster for a short time.": "佈植損傷產生的額外矽間隙原子，讓硼在短時間內擴散快上好幾倍。", "Parasitic barrier": "寄生能障", "A conduction-band step that appears when boron diffuses out of the SiGe into silicon, blocking electrons at the base-collector side.": "硼擴散出 SiGe 進入矽時出現的導帶台階，會在基極-集極端擋住電子。", "Pseudomorphic growth": "擬晶成長", "The SiGe layer takes the in-plane lattice constant of silicon and is compressed; it stays defect-free only below a critical thickness.": "SiGe 層在平面方向採用矽的晶格常數而受壓縮；只有在臨界厚度以下才能保持無缺陷。", "Misfit dislocation": "錯配差排", "A line defect at the interface that relieves the strain once the layer is too thick; it causes leakage and kills the transistor.": "層太厚時在界面出現、用來釋放應變的線缺陷；會造成漏電並毀掉電晶體。", "Double-polysilicon self-aligned": "雙多晶矽自對準", "The emitter is opened in the p+ polysilicon base contact and narrowed by spacers, so the base contact sits a fixed tiny distance from the emitter.": "射極開在 p+ 多晶矽基極接點上，再以間隙壁縮窄，因此基極接點與射極之間的距離固定且極小。", "SIC": "SIC", "Selectively implanted collector: extra collector doping only under the emitter, through the emitter window.": "選擇性佈植集極：透過射極窗口，只在射極正下方加入額外的集極摻雜。", "At high current the electrons in the collector neutralize its doping, the base pushes into the collector and f_T collapses.": "大電流時集極中的電子抵銷了它的摻雜，基極被推進集極，f_T 隨之崩落。", "f_T and f_max": "f_T 與 f_max", "Current-gain and power-gain cut-off frequencies; f_max = √(f_T/(8π R_B C_CB)).": "電流增益與功率增益的截止頻率；f_max = √(f_T/(#π R_B C_CB))。", "— SiGe (no carbon)": "— SiGe（無碳）", "n+ poly": "n+ 多晶矽", "The base is a few tens of nanometres of boron inside the SiGe: every degree of thermal budget after its growth spreads it": "基極只是 SiGe 裡幾十奈米的硼：成長之後每一分熱預算都會讓它擴散開", "The performance of the HBT is decided by a profile only a few tens of nanometres deep. Boron is grown as a narrow spike inside the SiGe layer, the germanium is graded from little at the emitter side to its peak at the collector side, and the collector doping meets the boron at the base-collector junction. Every hot step after the growth spreads the boron with a diffusion length √(D·t), and D rises exponentially with temperature: at 1000 °C a 10 s anneal gives about 4 nm, at 1050 °C almost twice that. Worse, the emitter implant and the polysilicon create silicon interstitials that speed up boron diffusion several times for a short while (transient-enhanced diffusion). Adding about 10²⁰ cm⁻³ of carbon to the SiGe traps those interstitials, which is why every modern HBT base is SiGe:C. If the boron still escapes beyond the end of the germanium, the base-collector junction moves into plain silicon: there the band gap is larger, and the conduction band forms a parasitic barrier right where the electrons should leave the base. Electrons pile up in front of it, the stored charge grows, the base gets wider and f_T and the current gain collapse. Watch the conduction band: with a clean profile the germanium grading tilts it into a drift field that pushes electrons across; with out-diffused boron a step appears at the collector side.": "HBT 的性能取決於一個只有幾十奈米深的輪廓。硼在 SiGe 層裡長成一個窄尖峰，鍺從射極端的少量漸增到集極端的峰值，集極摻雜則在基極-集極接面與硼相遇。成長之後的每一道高溫步驟都會讓硼以擴散長度 √(D·t) 擴散開，而 D 隨溫度指數上升：# °C 退火 # s 約擴散 # nm，# °C 時幾乎加倍。更糟的是，射極佈植與多晶矽會產生矽間隙原子，在短時間內讓硼擴散快好幾倍（暫態增強擴散）。在 SiGe 中加入約 #²⁰ cm⁻³ 的碳可以捕捉這些間隙原子，這就是為什麼現代 HBT 的基極都是 SiGe:C。如果硼仍然跑出鍺的範圍，基極-集極接面就會移到純矽裡：那裡能隙較大，導帶就在電子應該離開基極的位置形成寄生能障。電子堆積在它前面，儲存電荷增加，基極等效變寬，f_T 與電流增益隨之崩落。觀察導帶：輪廓乾淨時，鍺的漸變把導帶傾斜成把電子推過去的漂移電場；硼外擴時，集極端就會出現一個台階。", "Arsenic, collector doping, E_c": "砷、集極摻雜、E_c", "Boron": "硼", "Base width": "基極寬度", "Metallurgical base width between the E–B and B–C junctions.": "E–B 與 B–C 接面之間的冶金基極寬度。", "Base width W_B": "基極寬度 W_B", "√(D·t) of the anneal.": "退火的 √(D·t)。", "Boron diffusion length": "硼擴散長度", "Conduction-band step from boron outside the SiGe.": "硼跑出 SiGe 所造成的導帶台階。", "Transit-time limit of the vertical profile.": "垂直輪廓的渡越時間極限。", "f_T from the base profile": "由基極輪廓決定的 f_T", "none": "無", "Arrhenius diffusion, faster without carbon.": "Arrhenius 型擴散，沒有碳時更快。", "Boron diffusion": "硼擴散", "About 7.4 meV per % Ge, strained.": "應變下每 % Ge 約 # meV。", "Ge band-gap shrink": "Ge 造成的能隙縮減", "1 meV at the peak, 1 meV graded across the base": "峰值處 # meV，跨基極漸變 # meV", "Kroemer formula for a graded base.": "漸變基極的 Kroemer 公式。", "Base transit time": "基極渡越時間", "Boron beyond the germanium.": "硼超出鍺的範圍。", "Barrier": "能障", "Φ = 0.74 · (x_peak − x at the B–C junction)": "Φ = # · (x_peak − B–C 接面處的 x)", "junction inside the SiGe: no barrier": "接面在 SiGe 內：沒有能障", "1 meV, collector current × 1e-1": "# meV，集極電流 × #e-#", "anneal temperature (°C)": "退火溫度 (°C)", "anneal (°C)": "退火 (°C)", "- - edge of the SiGe": "- - SiGe 邊緣", "Doping and germanium under the emitter, after the anneal": "退火後射極下方的摻雜與鍺", "Si cap": "Si 覆蓋層", "SiGe:C layer": "SiGe:C 層", "SiGe layer": "SiGe 層", "n collector (Si)": "n 集極（Si）", "B: grown box (dashed), after 1 °C 1 s (solid)": "B：成長時的方塊（虛線），# °C # s 退火後（實線）", "boron outside the SiGe": "硼跑出 SiGe", "emitter reaches the base: punch-through": "射極碰到基極：穿通", "Conduction band through the base (forward bias): graded Ge builds a drift field": "穿過基極的導帶（順偏）：漸變 Ge 形成漂移電場", "drift field ≈ 1 kV/cm from the Ge grading": "Ge 漸變造成的漂移電場 ≈ # kV/cm", "parasitic barrier 1 meV: electrons pile up": "寄生能障 # meV：電子堆積", "SiGe has a 4 % larger lattice: grown on silicon it is compressed, and it stays perfect only below a critical thickness": "SiGe 的晶格大了 # %：長在矽上會受壓縮，只有在臨界厚度以下才能保持完美", "Germanium atoms are larger than silicon atoms: pure germanium has a 4.2 % larger lattice constant, and SiGe lies in between, in proportion to its germanium content. Grown thin on a silicon wafer, the SiGe layer takes the silicon spacing in the plane (it is compressed) and stretches vertically instead: it is pseudomorphic and free of defects. The stored elastic energy grows with the layer thickness and with the square of the mismatch. Above the Matthews–Blakeslee critical thickness it becomes favourable to relieve it by misfit dislocations at the interface, whose threading arms run up through the device and create leakage paths and recombination centres that destroy the transistor. Layers grown at low temperature can stay strained well above that limit, up to the People–Bean curve, because forming the dislocations needs thermal activation: they are metastable, and a later hot step can make them relax. This is the second reason the thermal budget after the base growth is so tight, and why HBT designers grade the germanium and keep the average content and thickness modest. The compressive strain is also useful: it lowers the band gap of SiGe further than in relaxed material, about 75 meV per 10 % germanium, which gives the base its drift field and the transistor its high current gain.": "鍺原子比矽原子大：純鍺的晶格常數大了 {0} %，SiGe 則依鍺含量介於兩者之間。薄薄地長在矽晶圓上時，SiGe 層在平面方向採用矽的原子間距（受到壓縮），改為在垂直方向拉長：這就是擬晶成長，沒有缺陷。儲存的彈性能隨層厚以及晶格失配的平方增加。超過 Matthews–Blakeslee 臨界厚度後，在界面形成錯配差排來釋放應變就變得有利，差排的穿透臂會往上貫穿元件，形成漏電路徑與復合中心，毀掉電晶體。低溫成長的層可以遠超過這個極限仍保持應變，一直到 People–Bean 曲線，因為形成差排需要熱活化：這些層是亞穩態的，之後的高溫步驟可能讓它們鬆弛。這是基極成長後熱預算如此緊的第二個原因，也是 HBT 設計者讓鍺漸變、並控制平均含量與厚度的原因。壓縮應變也有好處：它讓 SiGe 的能隙比鬆弛材料縮得更多，每 {2} % 鍺約 {1} meV，這給了基極漂移電場，也給了電晶體高電流增益。", "Stable (Matthews–Blakeslee)": "穩定（Matthews–Blakeslee）", "Metastable": "亞穩態", "Relaxed, misfit dislocations": "鬆弛、錯配差排", "Si atoms": "Si 原子", "Strain of the SiGe layer on silicon.": "SiGe 層在矽上的應變。", "Lattice mismatch": "晶格失配", "Layer-average germanium that sets the strain energy.": "整層的平均鍺含量，決定應變能。", "Average Ge content": "平均 Ge 含量", "Matthews–Blakeslee equilibrium limit.": "Matthews–Blakeslee 平衡極限。", "Critical thickness (MB)": "臨界厚度（MB）", "Stable, metastable or relaxed.": "穩定、亞穩態或鬆弛。", "SiGe layer state": "SiGe 層狀態", "meta­stable": "亞穩態", "stable": "穩定", "metastable": "亞穩態", "relaxed": "鬆弛", "Proportional to the Ge fraction.": "與 Ge 比例成正比。", "Lattice mismatch f": "晶格失配 f", "Force balance on a threading dislocation.": "穿透差排上的力平衡。", "Energy balance, metastable limit.": "能量平衡，亞穩態極限。", "Grows with f² times thickness.": "隨 f² 乘以厚度增加。", "Strain energy": "應變能", "E ∝ Y·f²·h per area": "單位面積 E ∝ Y·f²·h", "your layer 1 nm: metastable": "你的層 # nm：亞穩態", "your layer 1 nm: stable": "你的層 # nm：穩定", "your layer 1 nm: relaxed": "你的層 # nm：鬆弛", "Ge fraction x": "Ge 比例 x", "— strained": "— 應變", "- - relaxed": "- - 鬆弛", "SiGe on Si, atom by atom (mismatch ×15)": "長在 Si 上的 SiGe，原子示意（失配放大 ×#）", "Si substrate: a = 0.5431 nm": "Si 基板：a = # nm", "in-plane: same spacing as Si (compressed)": "平面方向：與 Si 間距相同（受壓縮）", "vertical: stretched (tetragonal)": "垂直方向：拉長（四方晶）", "misfit dislocation + threading arm": "錯配差排 + 穿透臂", "relaxed SiGe: own lattice constant": "鬆弛的 SiGe：恢復自己的晶格常數", "Critical thickness: stable, metastable or relaxed": "臨界厚度：穩定、亞穩態或鬆弛", "average Ge content": "平均 Ge 含量", "relaxes": "鬆弛", "typical HBT bases": "典型 HBT 基極", "your layer: 1 %, 1 nm": "你的層：# %，# nm", "f_T is set by the vertical profile, f_max by the lateral geometry: the base resistance and the collector-base capacitance": "f_T 由垂直輪廓決定，f_max 則由橫向結構決定：基極電阻與集極-基極電容", "f_T, the frequency where the current gain drops to one, is set by how quickly charge moves vertically: through the emitter, the base and the collector depletion region, plus the time to charge the junction capacitances through the transconductance. f_max, where the power gain drops to one, also depends on two parasitic elements set by the lateral layout: f_max = √(f_T/(8π R_B C_CB)). The base current has to travel sideways from the base contact, through the p+ polysilicon, the link region under the spacer and the thin intrinsic base under the emitter. The intrinsic part scales with the emitter width, which is why emitters are made as narrow as lithography and spacers allow; the self-aligned double-polysilicon structure brings the low-resistance p+ polysilicon within a spacer width of the emitter without alignment margin. C_CB is the depletion capacitance of the collector window under the base. A selectively implanted collector (SIC) adds doping only under the emitter: it shortens the collector transit and pushes the Kirk effect to higher current, at the price of a larger C_CB. Raise the current density and f_T first rises as the junction capacitances are charged faster, then collapses when the electron density in the collector cancels its doping and the base pushes into the collector, the Kirk effect.": "f_T 是電流增益降到 1 的頻率，取決於電荷垂直移動有多快：穿過射極、基極與集極空乏區，再加上經由轉導對接面電容充電的時間。f_max 是功率增益降到 1 的頻率，還取決於橫向佈局決定的兩個寄生元素：f_max = √(f_T/(#π R_B C_CB))。基極電流必須從基極接點橫向流過 p+ 多晶矽、間隙壁下方的連接區，以及射極下方薄薄的本質基極。本質部分與射極寬度成正比，所以射極要做到微影與間隙壁允許的最窄；自對準雙多晶矽結構把低電阻的 p+ 多晶矽帶到距射極一個間隙壁寬度的地方，不需要對準餘量。C_CB 是基極下方集極窗口的空乏電容。選擇性佈植集極（SIC）只在射極下方增加摻雜：縮短集極渡越，並把 Kirk 效應推到更大電流，代價是 C_CB 變大。提高電流密度時，f_T 先因接面電容充電變快而上升，接著當集極中的電子密度抵銷其摻雜、基極被推進集極時崩落，這就是 Kirk 效應。", "Electrons, f_T": "電子、f_T", "Base resistance, Kirk": "基極電阻、Kirk", "f_max, W_E": "f_max、W_E", "Depletion (C_CB)": "空乏區（C_CB）", "Intrinsic, link, extrinsic and contact parts.": "本質、連接、外質與接點各部分。", "Base resistance R_B": "基極電阻 R_B", "Depletion capacitance of the collector window.": "集極窗口的空乏電容。", "Collector–base capacitance": "集極-基極電容", "Current-gain cut-off at J_C.": "J_C 下的電流增益截止頻率。", "f_T at this current": "此電流下的 f_T", "Power-gain cut-off at J_C.": "J_C 下的功率增益截止頻率。", "f_max at this current": "此電流下的 f_max", "Sum along the base current path.": "沿基極電流路徑的總和。", "Base resistance": "基極電阻", "ε·area/depletion width.": "ε·面積/空乏寬度。", "Collector–base capacitance C_CB": "集極-基極電容 C_CB", "Onset of base push-out.": "基極外推開始的電流。", "Kirk current density": "Kirk 電流密度", "From f_T, R_B and C_CB.": "由 f_T、R_B 與 C_CB 求得。", "- - J_K (Kirk)": "- - J_K（Kirk）", "peak f_max (GHz)": "峰值 f_max (GHz)", "— peak f_max": "— 峰值 f_max", "- - peak f_T": "- - 峰值 f_T", "Double-poly self-aligned emitter–base: where R_B and C_CB come from": "雙多晶矽自對準射極-基極：R_B 與 C_CB 從哪裡來", "n+ poly emitter": "n+ 多晶矽射極", "nitride spacer": "氮化矽間隙壁", "oxide": "氧化層", "SiGe:C intrinsic base": "SiGe:C 本質基極", "STI": "STI", "SIC collector": "SIC 集極", "C_CB 1 fF: depletion 1 nm × collector window": "C_CB # fF：空乏 # nm × 集極窗口", "Budget at this current": "此電流下的預算", "contact": "接點", "base τ_B": "基極 τ_B", "collector τ_BC": "集極 τ_BC", "emitter + RC": "射極 + RC", "Kirk: base pushed into the collector": "Kirk：基極被推進集極"});
 window.I18N_ZH_PREFIX = {"÷ sequence": "÷ 序列", "prototype g:": "原型 g："};
@@ -13883,6 +14027,7 @@ input[type=range]{width:100%;accent-color:var(--accent);height:24px}
         <button data-v="sc" aria-pressed="false">Screening (GDBN, PAT)</button>
         <button data-v="lat" aria-pressed="false">Latent defects from the fab</button>
         <button data-v="fb" aria-pressed="false">Front end vs back end</button>
+        <button data-v="wat" aria-pressed="false">WAT / PCM parameters</button>
       </div>
     </div>
 
@@ -13952,6 +14097,20 @@ input[type=range]{width:100%;accent-color:var(--accent);height:24px}
             <button class="chipbtn" data-i="sr">SRAM repair</button>
           </div>
         </div>
+        <div id="yd-c-wat" style="display:grid;gap:10px">
+          <span class="term" tabindex="0" data-tip="Parameters measured on the PCM test structures that sit on the transistor level: threshold voltage, drive and leakage current, oxide, sheet resistance, diodes, isolation, ring oscillators.">Front-end parameters</span>
+          <div class="chips" id="yd-wfe"></div>
+          <span class="term" tabindex="0" data-tip="Parameters measured on the wiring test structures: contact and via chains, sheet resistance and line width, combs, serpentines, capacitance and dielectric breakdown.">Back-end parameters</span>
+          <div class="chips" id="yd-wbe"></div>
+          <div class="slider">
+            <div class="lab"><span class="term" tabindex="0" data-tip="A process step drifts from wafer 13 on, by this many natural standard deviations of the parameter. Watch the SPC chart flag it.">Process shift (wafers 13–25)</span><span id="yd-wsh-v"></span></div>
+            <input id="yd-wsh" type="range" min="-5" max="5" step="0.25" value="0">
+          </div>
+          <div class="slider">
+            <div class="lab"><span class="term" tabindex="0" data-tip="Spread of the process relative to its normal variation: 1 is a healthy process, 2 a process that has become noisy.">Process spread</span><span id="yd-wsg-v"></span></div>
+            <input id="yd-wsg" type="range" min="0.5" max="3" step="0.1" value="1">
+          </div>
+        </div>
         <div class="chips" id="yd-c-seed"><button class="chipbtn" id="yd-seed">New wafer (new random data)</button></div>
         <div class="slider" id="yd-c-die">
           <div class="lab"><span class="term" tabindex="0" data-tip="Edge length of a square die. Bigger dies: fewer per wafer and each one is more likely to catch a defect.">Die size</span><span id="yd-die-v"></span></div>
@@ -14010,6 +14169,10 @@ input[type=range]{width:100%;accent-color:var(--accent);height:24px}
         <div class="sub-card explain" id="yd-diag-card">
           <p class="eyebrow" id="yd-diag-h">What this signature suggests</p>
           <div id="yd-diag"></div>
+        </div>
+        <div class="sub-card" id="yd-wat-tab">
+          <p class="eyebrow">All WAT / PCM parameters in this view</p>
+          <div id="yd-wat-list" style="overflow-x:auto"></div>
         </div>
         <div class="sub-card explain">
           <p class="eyebrow">How it works</p>
@@ -24787,7 +24950,7 @@ $("pk-step").addEventListener("input", e => { PK.s = +e.target.value; PK.p = 0.9
    TAB — yield & WAT: sparse WAT sites vs the CP wafer map, yield models, GDBN / PAT screening
    ========================================================= */
 const YDC = setupCanvas($("cvyd"), 1000, 520);
-const YD = {view:"map", fe:0.04, be:0.06, sv:11, imp:[], sig:"edge", layer:"true", die:10, sites:1, amp:50, d0:0.1, al:2, gn:3, pk:4, seed:1, rev:0, dp:0, data:null, key:"", lat:"fm", sev:0.6, bih:48, vs:1.2, ppm:500};
+const YD = {view:"map", wp:"vtn", wsh:0, wsg:1, wd:null, fe:0.04, be:0.06, sv:11, imp:[], sig:"edge", layer:"true", die:10, sites:1, amp:50, d0:0.1, al:2, gn:3, pk:4, seed:1, rev:0, dp:0, data:null, key:"", lat:"fm", sev:0.6, bih:48, vs:1.2, ppm:500};
 const YD_R = 150, YD_EE = 3, YD_RU = YD_R - YD_EE, YD_SPEC = 30, YD_K = 2;   // mm, mm, mm, mV, MHz per mV of ring-oscillator shift
 function ydSitePts(k){
   const pts = [[0, 0]], ring = (r, a0) => { for (let i=0;i<4;i++){ const a = a0 + i*Math.PI/2; pts.push([r*Math.cos(a), r*Math.sin(a)]); } };
@@ -25325,15 +25488,195 @@ function drawYDfb(T){
   txt(`No improvements: ${base.good.toFixed(0)} good dies (${(100*base.Y).toFixed(1)} %)`, 632, 484, {px:10, col:C.fg});
   txt(`Now: ${F.good.toFixed(0)} good dies (${(100*F.Y).toFixed(1)} %), +${(F.good - base.good).toFixed(0)}`, 632, 500, {px:10, col:C.accent, w:700});
 }
+/* ---------------- WAT / PCM parameters: test structures, spec, Cpk, SPC ---------------- */
+// typical values and limits are illustrative for an advanced logic process; lg = stored as log10
+const YD_WAT = [
+  {k:"vtn", p:"fe", name:"Vth,lin NMOS", unit:"V", typ:0.40, lsl:0.36, usl:0.44, sig:0.010, st:"mos", mod:"par",
+    f:"Vth = Vg at Id = 100 nA·W/L, Vd = 50 mV", how:"constant-current method on a single transistor: gate, drain, source and body each on a pad", catch:"gate CD, work-function metal, fin or sheet thickness, channel doping"},
+  {k:"vtp", p:"fe", name:"Vth,lin PMOS", unit:"V", typ:-0.40, lsl:-0.44, usl:-0.36, sig:0.011, st:"mos", mod:"par",
+    f:"Vth = Vg at |Id| = 100 nA·W/L, Vd = −50 mV", how:"same as NMOS with all voltages negative", catch:"PMOS work-function metal, SiGe channel or source/drain stress"},
+  {k:"idn", p:"fe", name:"Idsat NMOS", unit:"µA/µm", typ:900, lsl:810, usl:990, sig:22, st:"mos", mod:"gate",
+    f:"Idsat = Id(Vg = Vd = VDD) / W", how:"drain current at full gate and drain voltage, per µm of width", catch:"gate length, mobility and strain, source/drain resistance"},
+  {k:"ioff", p:"fe", name:"Ioff NMOS", unit:"nA/µm", lg:1, typ:0, lsl:null, usl:1, sig:0.22, st:"mos", mod:"imp",
+    f:"Ioff = Id(Vg = 0, Vd = VDD) / W", how:"drain current with the gate off: needs a pA-level meter", catch:"short gates, halo and well implants, punch-through"},
+  {k:"tinv", p:"fe", name:"Tinv (electrical oxide)", unit:"nm", typ:1.20, lsl:1.15, usl:1.25, sig:0.012, st:"plate", mod:"gate",
+    f:"Tinv = ε_SiO₂ · A / C_inv", how:"capacitance-voltage on a large gate capacitor in inversion", catch:"high-k and interface-layer thickness"},
+  {k:"vbd", p:"fe", name:"Gate-oxide breakdown Vbd", unit:"V", typ:3.0, lsl:2.5, usl:null, sig:0.12, st:"plate", mod:"gate",
+    f:"Vbd: ramp Vg until Ig jumps (hard breakdown)", how:"voltage ramp on a large gate capacitor; destructive", catch:"pinholes, contamination and plasma damage in the gate dielectric"},
+  {k:"rsn", p:"fe", name:"N+ silicided sheet resistance", unit:"Ω/□", typ:12, lsl:9, usl:15, sig:0.6, st:"cross", mod:"imp",
+    f:"Rs = (π / ln 2) · V / I  (van der Pauw)", how:"force current through two arms of a cross, sense the voltage on the other two", catch:"silicide formation, anneal, source/drain doping"},
+  {k:"jl", p:"fe", name:"Junction leakage (large diode)", unit:"pA", lg:1, typ:1, lsl:null, usl:2, sig:0.2, st:"diode", mod:"epi",
+    f:"I_R at reverse bias VDD on a large-area diode", how:"a big n+/p-well diode makes rare leakage paths measurable", catch:"source/drain epitaxy defects, metal contamination, implant damage"},
+  {k:"iso", p:"fe", name:"STI isolation leakage", unit:"pA", lg:1, typ:0, lsl:null, usl:1, sig:0.2, st:"comb", mod:"iso",
+    f:"I between two actives across the trench at VDD", how:"two interleaved active combs separated by trench oxide", catch:"voids or seams in the trench fill, too shallow isolation"},
+  {k:"ro", p:"fe", name:"Ring oscillator stage delay", unit:"ps", typ:10, lsl:9, usl:11, sig:0.25, st:"ro", mod:"par",
+    f:"t_stage = 1 / (2 · N · f_osc)", how:"an odd ring of inverters with a divided-down output on one pad", catch:"overall speed: drive current, capacitance and wire load together"},
+  {k:"rc", p:"be", name:"Contact chain (per contact)", unit:"Ω", typ:40, lsl:null, usl:60, sig:3, st:"chain", mod:"ct",
+    f:"R_c = (V/I − R_links) / N", how:"four-point measurement through thousands of contacts in series", catch:"contact etch, liner and fill, silicide under the contact, opens"},
+  {k:"rv1", p:"be", name:"Via-1 chain (per via)", unit:"Ω", typ:15, lsl:null, usl:25, sig:1.2, st:"chain", mod:"lv",
+    f:"R_via = (V/I − R_links) / N", how:"M1 and M2 links joined by thousands of vias in series", catch:"via etch and misalignment, barrier thickness, copper voids, opens"},
+  {k:"rsm1", p:"be", name:"M1 sheet resistance", unit:"Ω/□", typ:1.0, lsl:0.85, usl:1.15, sig:0.03, st:"cross", mod:"lw",
+    f:"Rs = (π / ln 2) · V / I  (van der Pauw)", how:"a wide copper cross with Kelvin pads", catch:"copper thickness after CMP (dishing, erosion), barrier, grain size"},
+  {k:"ecd", p:"be", name:"M1 electrical line width", unit:"nm", typ:20, lsl:18, usl:22, sig:0.5, st:"bridge", mod:"lw",
+    f:"W = Rs · L / R_line", how:"a long minimum-width line with Kelvin taps next to the sheet-resistance cross", catch:"litho and etch CD of the tightest wires"},
+  {k:"comb", p:"be", name:"M1 comb leakage (min space)", unit:"pA", lg:1, typ:0, lsl:null, usl:3, sig:0.3, st:"comb", mod:"lw",
+    f:"I_leak between two combs at VDD: short if above the limit", how:"two interleaved minimum-space combs", catch:"bridging, etch residue, EUV stochastic defects, low-k damage"},
+  {k:"serp", p:"be", name:"M1 serpentine resistance", unit:"kΩ", typ:50, lsl:45, usl:55, sig:1.2, st:"serp", mod:"lw",
+    f:"R = Rs · L / W: open if R → ∞", how:"one long minimum-width line folded many times, often with combs beside it to test for shorts too", catch:"opens from particles, voids and CMP scratches"},
+  {k:"cap", p:"be", name:"M1 line-to-line capacitance", unit:"fF/µm", typ:0.17, lsl:0.15, usl:0.19, sig:0.004, st:"comb", mod:"gw",
+    f:"C / L of a comb pair at 100 kHz", how:"capacitance meter on a large comb pair", catch:"dielectric constant k (low-k damage), line spacing and height"},
+  {k:"vbdm", p:"be", name:"Intermetal dielectric breakdown", unit:"MV/cm", typ:6, lsl:4.5, usl:null, sig:0.3, st:"comb", mod:"gw",
+    f:"E_bd = V_bd / spacing", how:"voltage ramp between two combs until the current jumps; destructive", catch:"low-k quality, copper residue between lines, future TDDB failures"},
+  {k:"rtop", p:"be", name:"Top metal sheet resistance", unit:"mΩ/□", typ:7, lsl:6, usl:8, sig:0.2, st:"cross", mod:"top",
+    f:"Rs = (π / ln 2) · V / I  (van der Pauw)", how:"a cross in the thick top copper", catch:"thick-copper plating and CMP"}
+];
+const YD_WN = 25, YD_WS = ydSitePts(1);
+const ydW = () => YD_WAT.find(q => q.k === YD.wp);
+function ydWatData(){
+  const P = ydW(), idx = YD_WAT.indexOf(P);
+  let a = (YD.seed*7919 + idx*104729) >>> 0;
+  const r = () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61); return ((t ^ t >>> 14) >>> 0)/4294967296; };
+  const g = () => { let u = 0; for (let i=0;i<6;i++) u += r(); return (u - 3)*Math.SQRT2; };
+  const s = P.sig*YD.wsg, W = [];
+  for (let w=0;w<YD_WN;w++){
+    const ww = 0.35*s*g(), sh = w >= 12 ? YD.wsh*P.sig : 0;
+    W.push(YD_WS.map(([x, y]) => P.typ + sh + ww + 0.25*s*((x*x + y*y)/(115*115) - 0.5) + 0.85*s*g()));
+  }
+  const all = W.flat(), n = all.length, mu = all.reduce((q, v) => q + v, 0)/n, sd = Math.sqrt(all.reduce((q, v) => q + (v - mu)**2, 0)/(n - 1));
+  const out = v => (P.lsl != null && v < P.lsl) || (P.usl != null && v > P.usl), nout = all.filter(out).length;
+  const cpk = Math.min(P.usl != null ? (P.usl - mu)/(3*sd) : Infinity, P.lsl != null ? (mu - P.lsl)/(3*sd) : Infinity);
+  const ucl = P.typ + 3*P.sig*Math.sqrt(0.35**2 + 0.85**2/9), lcl = P.typ - 3*P.sig*Math.sqrt(0.35**2 + 0.85**2/9);
+  const means = W.map(q => q.reduce((a, b) => a + b, 0)/q.length), first = means.findIndex(m => m > ucl || m < lcl);
+  return {P, W, all, mu, sd, nout, n, cpk, out, ucl, lcl, means, first};
+}
+const ydWv = (P, v) => P.lg ? 10**v : v;
+const ydWf = (P, v) => { const x = ydWv(P, v), a = Math.abs(x); return a >= 100 ? x.toFixed(0) : a >= 10 ? x.toFixed(1) : a >= 1 ? x.toFixed(2) : a >= 0.1 ? x.toFixed(3) : x.toPrecision(2); };
+const ydWspec = P => P.lsl != null && P.usl != null ? `${ydWf(P, P.lsl)} – ${ydWf(P, P.usl)} ${P.unit}` : P.usl != null ? `≤ ${ydWf(P, P.usl)} ${P.unit}` : `≥ ${ydWf(P, P.lsl)} ${P.unit}`;
+function ydPad(x, y, lab, col){ ctx.fillStyle = C.metal; ctx.fillRect(x - 24, y - 24, 48, 48); ctx.strokeStyle = C.fg; ctx.lineWidth = 1; ctx.strokeRect(x - 24.5, y - 24.5, 49, 49); txt(lab, x, y, {al:"center", px:11, col:"#10151c", w:700}); }
+function ydFlow(pts, T, col, n = 10){
+  const L = pts.slice(1).map((q, i) => Math.hypot(q[0] - pts[i][0], q[1] - pts[i][1])), tot = L.reduce((a, b) => a + b, 0);
+  for (let k=0;k<n;k++){ let u = ((T*0.18 + k/n) % 1)*tot, i = 0; while (i < L.length - 1 && u > L[i]){ u -= L[i]; i++; } const f = Math.min(1, u/L[i]); dot(pts[i][0] + (pts[i + 1][0] - pts[i][0])*f, pts[i][1] + (pts[i + 1][1] - pts[i][1])*f, col, false, 1, 2.6); }
+}
+function drawYDwat(T){
+  const D = YD.wd, P = D.P, fe = P.p === "fe", mat = fe ? C.channel : C.accent;
+  panel(8, 8, 600, 504, P.name);
+  // scribe line between two dies
+  ctx.fillStyle = C.line; ctx.fillRect(16, 36, 584, 40); ctx.fillRect(16, 440, 584, 40);
+  txt("die", 308, 56, {al:"center", px:10}); txt("die", 308, 460, {al:"center", px:10});
+  ctx.fillStyle = C.si; ctx.globalAlpha = 0.35; ctx.fillRect(16, 80, 584, 356); ctx.globalAlpha = 1;
+  txt("scribe line, ≈ 60–100 µm wide (drawing not to scale)", 24, 92, {px:10, col:C.fg});
+  const cx = 308, cy = 262;
+  const wire = (pts, c = C.metal, w = 4) => { ctx.strokeStyle = c; ctx.lineWidth = w; pl(pts); };
+  if (P.st === "mos"){
+    ctx.fillStyle = mat; ctx.globalAlpha = .6; ctx.fillRect(cx - 120, cy - 50, 240, 100); ctx.globalAlpha = 1;
+    ctx.fillStyle = C.metal; ctx.fillRect(cx - 10, cy - 80, 20, 160);
+    txt("S", cx - 70, cy, {al:"center", px:14, col:C.fg, w:700}); txt("D", cx + 70, cy, {al:"center", px:14, col:C.fg, w:700});
+    wire([[cx - 120, cy], [96, cy]]); wire([[cx + 120, cy], [520, cy]]); wire([[cx, cy - 80], [cx, 150]]); wire([[cx, cy + 80], [cx, 356]], C.muted);
+    ydPad(70, cy, "S"); ydPad(546, cy, "D"); ydPad(cx, 128, "G"); ydPad(cx, 378, "B");
+    ydFlow([[cx - 110, cy], [cx + 110, cy]], T, P.k === "vtp" ? C.hole : C.electron, 8);
+    txt(P.k === "vtp" ? "PMOS, W/L = 1 µm / Lmin" : "NMOS, W/L = 1 µm / Lmin", cx + 130, cy + 64, {al:"right", px:10, col:C.fg});
+  } else if (P.st === "plate"){
+    ctx.fillStyle = mat; ctx.globalAlpha = .5; ctx.fillRect(cx - 150, cy - 110, 300, 220); ctx.globalAlpha = 1;
+    ctx.fillStyle = C.metal; ctx.fillRect(cx - 130, cy - 95, 260, 190);
+    txt("gate plate over the channel, area ≈ 10⁴ µm²", cx, cy, {al:"center", px:11, col:"#10151c", w:700});
+    wire([[cx - 130, cy], [96, cy]]); wire([[cx + 150, cy], [520, cy]], C.muted);
+    ydPad(70, cy, "G"); ydPad(546, cy, "Sub");
+    if (P.k === "vbd" && (T % 4) > 3){ ctx.fillStyle = C.hole; ctx.beginPath(); ctx.arc(cx + 40, cy - 30, 9, 0, 6.283); ctx.fill(); txt("breakdown spot", cx + 54, cy - 30, {px:10, col:C.hole, w:700}); }
+  } else if (P.st === "cross" || P.st === "bridge"){
+    ctx.fillStyle = fe ? mat : C.accent; ctx.globalAlpha = .8;
+    ctx.fillRect(cx - 28, cy - 120, 56, 240); ctx.fillRect(cx - 120, cy - 28, 240, 56); ctx.globalAlpha = 1;
+    wire([[cx, cy - 120], [cx, 150]]); wire([[cx, cy + 120], [cx, 378]]); wire([[cx - 120, cy], [96, cy]]); wire([[cx + 120, cy], [520, cy]]);
+    ydPad(cx, 128, "F+"); ydPad(cx, 402, "S+"); ydPad(70, cy, "F−"); ydPad(546, cy, "S−");
+    ydFlow([[cx, cy - 110], [cx, cy], [cx - 110, cy]], T, C.fg, 8);
+    txt("force I: F+ → F−, sense V: S+ / S−", cx + 40, cy - 70, {px:10, col:C.fg});
+    if (P.st === "bridge"){ ctx.fillStyle = C.accent; ctx.fillRect(cx + 150, cy + 70, 140, 4); txt("min-width line, L known", cx + 220, cy + 86, {al:"center", px:10, col:C.fg}); }
+  } else if (P.st === "chain"){
+    const n = 9, x0 = 110, dx = 44, y0 = cy;
+    for (let i=0;i<n;i++){
+      const x = x0 + i*dx;
+      ctx.fillStyle = P.k === "rc" ? C.channel : C.accent; ctx.globalAlpha = .55; ctx.fillRect(x, y0 + 6, dx*0.95, 16); ctx.globalAlpha = 1;      // lower link
+      if (i < n - 1){ ctx.fillStyle = C.accent; ctx.fillRect(x + dx/2, y0 - 22, dx*0.95, 16); }                                           // upper link
+      ctx.fillStyle = C.fg; ctx.fillRect(x + dx/2 - 4, y0 - 8, 8, 16);
+    }
+    wire([[x0, y0 + 14], [96, y0 + 14]]); wire([[x0 + n*dx, y0 + 14], [520, y0 + 14]]);
+    ydPad(70, y0 + 14, "F+"); ydPad(546, y0 + 14, "F−"); ydPad(70, y0 + 120, "S+"); ydPad(546, y0 + 120, "S−");
+    wire([[70, y0 + 96], [70, y0 + 40]], C.muted, 2); wire([[546, y0 + 96], [546, y0 + 40]], C.muted, 2);
+    const pts = []; for (let i=0;i<n;i++){ const x = x0 + i*dx; pts.push([x + 4, y0 + 14], [x + dx/2, y0 + 14], [x + dx/2, y0 - 14], [x + dx, y0 - 14], [x + dx, y0 + 14]); }
+    ydFlow(pts.slice(0, -2), T, C.electron, 14);
+    txt(P.k === "rc" ? "black: contacts between active (teal) and M1 (orange)" : "black: vias between M1 and M2", cx, y0 - 52, {al:"center", px:10, col:C.fg});
+    txt("× thousands in series: one open makes the whole chain open", cx, y0 + 60, {al:"center", px:10, col:C.fg, w:600});
+  } else if (P.st === "comb" || P.st === "serp"){
+    const fx0 = 130, fx1 = 486, top = 150, bot = 374, nf = 7, sp = (fx1 - fx0)/(nf*2);
+    const cA = fe ? mat : C.accent;
+    if (P.st === "comb"){
+      ctx.fillStyle = cA; ctx.fillRect(fx0 - 14, top, 10, bot - top); ctx.fillRect(fx1 + 4, top, 10, bot - top);
+      for (let i=0;i<nf;i++){ ctx.fillRect(fx0 - 4, top + 8 + i*2*(bot - top - 16)/(2*nf), fx1 - fx0 - 26, 8); ctx.fillRect(fx0 + 26, top + 8 + (i*2 + 1)*(bot - top - 16)/(2*nf), fx1 - fx0 - 22, 8); }
+    }
+    if (P.st === "serp"){
+      const ny = 2*nf, yy = i => top + 10 + i*(bot - top - 20)/(ny - 1), pts = [[fx0 - 10, yy(0)]];
+      for (let i=0;i<ny;i++){ const xa = i % 2 ? fx1 - 10 : fx0 + 10, xb = i % 2 ? fx0 + 10 : fx1 - 10; pts.push([xa, yy(i)], [xb, yy(i)]); }
+      pts.push([fx1 + 10, yy(ny - 1)]);
+      ctx.strokeStyle = C.accent; ctx.lineWidth = 4; pl(pts);
+      ydFlow(pts, T, C.electron, 16);
+      wire([[fx0 - 10, yy(0)], [fx0 - 10, cy]]); wire([[fx1 + 10, yy(ny - 1)], [fx1 + 10, cy]]);
+    }
+    wire([[fx0 - 10, cy], [96, cy]]); wire([[fx1 + 10, cy], [520, cy]]);
+    ydPad(70, cy, P.st === "serp" ? "S1" : "A"); ydPad(546, cy, P.st === "serp" ? "S2" : "B");
+    if (P.st === "serp") txt("one line with many folds: a single break opens it", cx, bot + 22, {al:"center", px:10, col:C.fg});
+    if (P.st === "comb" && P.k !== "cap"){ const k = Math.floor(T*1.2) % 5; if (k === 4){ ctx.fillStyle = C.hole; ctx.beginPath(); ctx.arc(cx, top + 8 + 3*(bot - top - 16)/(2*nf) + 8, 7, 0, 6.283); ctx.fill(); txt("a bridge here = short", cx + 12, top + 8 + 3*(bot - top - 16)/(2*nf) - 4, {px:10, col:C.hole, w:700}); } }
+  } else if (P.st === "diode"){
+    ctx.fillStyle = C.hole; ctx.globalAlpha = .25; ctx.fillRect(cx - 170, cy - 120, 340, 240); ctx.globalAlpha = 1;
+    ctx.fillStyle = C.electron; ctx.globalAlpha = .55; ctx.fillRect(cx - 140, cy - 95, 280, 190); ctx.globalAlpha = 1;
+    txt("n+ (cathode) in p-well (anode)", cx, cy, {al:"center", px:11, col:C.fg, w:700});
+    wire([[cx - 140, cy], [96, cy]]); wire([[cx + 170, cy - 110], [520, cy - 110], [520, cy]], C.muted);
+    ydPad(70, cy, "K"); ydPad(546, cy, "A");
+  } else if (P.st === "ro"){
+    const R = 110, n = 11;
+    for (let i=0;i<n;i++){ const a = -Math.PI/2 + i*2*Math.PI/n, x = cx + R*Math.cos(a), y = cy + R*Math.sin(a), on = Math.floor(T*6) % n === i;
+      ctx.save(); ctx.translate(x, y); ctx.rotate(a + Math.PI/2); ctx.fillStyle = on ? C.accent : C.channel; ctx.beginPath(); ctx.moveTo(-10, -9); ctx.lineTo(10, 0); ctx.lineTo(-10, 9); ctx.closePath(); ctx.fill(); ctx.restore(); }
+    ctx.strokeStyle = C.muted; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(cx, cy, R, 0, 6.283); ctx.stroke();
+    txt("11 inverters in a ring", cx, cy - 8, {al:"center", px:11, col:C.fg, w:700}); txt("÷ 64 to the pad", cx, cy + 10, {al:"center", px:10, col:C.fg});
+    wire([[cx + R, cy], [520, cy]]); ydPad(546, cy, "OUT"); ydPad(70, cy, "VDD"); wire([[96, cy], [cx - R, cy]], C.muted);
+  }
+  txt(P.how, cx, 424, {al:"center", px:10, col:C.fg});
+
+  // right: what the fab sees
+  panel(616, 8, 376, 504, `WAT result · ${fe ? "front end" : "back end"}`);
+  txt("spec", 632, 42, {px:11, col:C.fg, w:700}); txt(ydWspec(P), 700, 42, {px:11, col:C.fg, w:700});
+  txt("mean", 632, 64, {px:13, col: fe ? C.electron : C.hole, w:700}); txt(`${ydWf(P, D.mu)} ${P.unit}`, 700, 64, {px:13, col: fe ? C.electron : C.hole, w:700});
+  txt(`Cpk ${isFinite(D.cpk) ? D.cpk.toFixed(2) : "—"} · ${D.nout} of ${D.n} sites out of spec`, 632, 86, {px:11, col: D.cpk < 1.33 ? C.hole : C.channel, w:700});
+  // last wafer: 9-site map
+  const mx = 724, my = 196, mr = 82, last = D.W[YD_WN - 1];
+  ctx.fillStyle = C.line; ctx.beginPath(); ctx.arc(mx, my, mr, 0, 6.283); ctx.fill();
+  YD_WS.forEach(([x, y], j) => { const u = mx + x/150*mr, v = my - y/150*mr; ctx.fillStyle = D.out(last[j]) ? C.hole : C.channel; ctx.beginPath(); ctx.arc(u, v, 7, 0, 6.283); ctx.fill(); });
+  txt(`wafer ${YD_WN}: 9 sites`, mx, my + mr + 14, {al:"center", px:10, col:C.fg});
+  txt("red = out of spec", 820, 150, {px:10, col:C.hole}); txt("green = in spec", 820, 166, {px:10, col:C.channel});
+  txt("Watches the yield module:", 632, 314, {px:11, col:C.fg, w:700});
+  const mn = P.mod === "par" ? "Parametric (Vth spread)" : YD_MOD.find(m => m.k === P.mod).name;
+  txt(mn, 632, 334, {px:12, col: fe ? C.electron : C.hole, w:700});
+  txt("It catches:", 632, 362, {px:11, col:C.fg, w:700});
+  const ct = (I18N_LANG() === "zh" && window.I18N.tr(P.catch)) || P.catch, zh = ct !== P.catch, lim = zh ? 26 : 44;
+  const words = zh ? [...ct] : ct.split(", "), sep = zh ? "" : ", "; let line = "", ly = 382;
+  words.forEach(w => { const t = line ? line + sep + w : w; if (t.length > lim){ txt(line + (zh ? "" : ","), 632, ly, {px:10, col:C.fg}); ly += 16; line = w; } else line = t; });
+  if (line) txt(line, 632, ly, {px:10, col:C.fg});
+  if (["chain", "comb", "serp"].includes(P.st) && P.k !== "cap"){
+    const Dm = P.mod === "iso" ? YD.fe*YD_MOD[0].sh : YD.be*YD_MOD.find(m => m.k === P.mod).sh, hits = 1000*9*Dm*0.002;
+    txt(`Random-defect hits: ≈ ${hits.toFixed(1)} per 1000 wafers`, 632, 452, {px:10, col:C.accent, w:700});
+    txt("(9 sites × 0.2 mm²): PCM sees shifts, not D0;", 632, 468, {px:10}); txt("large defect monitors and SRAM test chips do that", 632, 484, {px:10});
+  } else txt("PCM data checks the process is on target; it says", 632, 468, {px:10}), txt("little about random killer defects", 632, 484, {px:10});
+}
 function drawYD(dt, T){
   begin(YDC); ydEnsure(); ctx.fillStyle = C.panel2; ctx.fillRect(0, 0, 1000, 520);
   if (YD.view === "fb"){ drawYDfb(T); return; }
+  if (YD.view === "wat"){ YD.wd = YD.wd || ydWatData(); drawYDwat(T); return; }
   if (YD.view === "lat") drawYDlat(T); else if (YD.view === "ym") drawYDym(T); else if (YD.view === "sc"){ YD.scr = YD.scr || ydScreen(); drawYDsc(T); } else drawYDmap(T);
 }
 function ydTick(dt){ if (!(dt >= 0)) return; YD.rev = Math.min(1, YD.rev + (reduce ? 1 : dt/3)); YD.dp = Math.min(1, YD.dp + (reduce ? 1 : dt/2.5)); }
 
 /* ---------------- DOM ---------------- */
 const YDINFO = {
+  wat:{pill:"WAT", name:"WAT / PCM parameters", sub:"What the fab measures in the scribe line, how it is measured, and which yield module each parameter watches",
+    text:"Before a wafer leaves the fab it goes through wafer acceptance test (WAT, also called PCM test or e-test). The probes land on pads in the scribe line between the dies, where the fab has placed process control monitors (PCM): single transistors, large capacitors and diodes, Kelvin crosses for sheet resistance, long chains of contacts and vias, interleaved combs and serpentines. Each one isolates one process module, so a shift in a WAT parameter points straight at a step: Vth and Idsat at the gate stack and implants, Tinv at the high-k layer, sheet resistance at silicide or copper thickness, chain resistance at the contact and via etch, comb leakage at shorts between lines. The front-end parameters watch the transistors and their parametric yield; the back-end parameters watch the wiring. Each parameter has a spec, and the wafer is only shipped if its sites are inside it: the capability index Cpk = min(USL − μ, μ − LSL)/3σ should be at least 1.33. The SPC chart plots the mean of the 9 sites of each wafer against control limits set from the normal variation of the process, so a drift is flagged long before the parameter leaves its spec. Move the process shift slider and watch which wafer the chart flags; raise the spread and watch Cpk fall even with the mean on target. PCM structures are small, so they almost never catch random killer defects: that is what large defect monitors and SRAM test chips are for. Typical values and limits here are illustrative for an advanced logic process."},
   fb:{pill:"FE/BE", name:"Front end vs back end yield", sub:"Every layer adds its own defects: the die yield is the product of the front-end and back-end yields",
     text:"A die only works if every layer works, so the die yield is the product of the yields of all layers: Y = Y_param · Π Y_FE · Π Y_BE. Each layer's killer defects follow the negative-binomial model with its share of the defect density. The front end builds the transistors: its defects (voids in the isolation, gate-oxide pinholes, merged or faulted source/drain epitaxy, silicide spikes) are buried under the wiring and are mostly found only at the final electrical test, and it adds a parametric loss: dies whose threshold voltage spread pushes them outside the test limit even though nothing is broken. The back end adds a dozen or more wiring levels across the whole die, so at advanced nodes it usually carries the larger share of random shorts and opens; the single biggest back-end detractor is the via, because a die has billions of them and one open is enough. The fixes differ. Back-end losses respond strongly to design: redundant vias (two vias fail together with probability p² instead of p), wire spreading and dummy fill (less critical area, flatter CMP) and self-aligned contacts and vias (misalignment no longer shorts). Front-end losses respond to process control: cleans and particle reduction for defects, APC and SPC on gate CD and work-function metal for the Vth spread. SRAM row and column repair helps both, because a defect inside a memory array can be replaced by a spare. The right panel shows what each improvement is worth in good dies per wafer from the current setting; the waterfall on the left shows which layer loses the most, and the box below suggests where to look. The split of the defect density between modules is illustrative, not data from a particular fab."},
   map:{pill:"MAP", name:"Wafer map and WAT sampling", sub:"The fab measures a few test sites, the tester measures every die: what to do where WAT has no data",
@@ -25390,6 +25733,7 @@ Object.assign(TIP, {
   "Field fallout":"Latent dies of this type that would fail in the customer's first year."
 });
 const YDLEG = {
+  wat:[["metal","Probe pad"],["channel","Active / in spec"],["accent","Copper"],["electron","Current"],["hole","Out of spec / defect"]],
   fb:[["electron","Front-end loss"],["hole","Back-end loss"],["accent","Die yield"],["channel","Improvement on"]],
   map:[["channel","Pass (bin 1)"],["hole","Parametric fail (bin 2)"],["accent","Functional / defect fail (bin 3)"],["metal","Contact fail (bin 5)"],["fg","WAT site (PCM in the scribe line)"]],
   ym:[["channel","Good die"],["hole","Killed by a defect"],["fg","Killer defect"]],
@@ -25404,7 +25748,7 @@ function updateYD(){
   document.querySelectorAll("#yd-view button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === v));
   ydChip("#yd-sig button", "s", YD.sig); ydChip("#yd-layer button", "l", YD.layer);
   const LV = v === "lat";
-  const vis = {"yd-c-sig":v === "map" || v === "sc", "yd-c-layer":v === "map", "yd-c-sites":v === "map", "yd-c-amp":v === "map" || v === "sc", "yd-c-d0":!LV && v !== "fb", "yd-c-die":!LV, "yd-c-seed":!LV && v !== "fb", "yd-c-fb":v === "fb",
+  const vis = {"yd-c-sig":v === "map" || v === "sc", "yd-c-layer":v === "map", "yd-c-sites":v === "map", "yd-c-amp":v === "map" || v === "sc", "yd-c-d0":!LV && v !== "fb" && v !== "wat", "yd-c-die":!LV && v !== "wat", "yd-c-wat":v === "wat", "yd-wat-tab":v === "wat", "yd-c-seed":!LV && v !== "fb", "yd-c-fb":v === "fb",
     "yd-c-lat":LV, "yd-c-sev":LV, "yd-c-bih":LV, "yd-c-vs":LV, "yd-c-ppm":LV, "yd-c-al":v === "ym" || v === "fb", "yd-c-gn":v === "sc", "yd-c-pk":v === "sc", "yd-diag-card":v !== "ym"};
   Object.entries(vis).forEach(([id, on]) => $(id).hidden = !on);
   $("yd-die-v").textContent = `${YD.die} mm`; $("yd-sites-v").textContent = `${D.sites.length} sites`; $("yd-amp-v").textContent = `${YD.amp} mV`;
@@ -25413,6 +25757,7 @@ function updateYD(){
   setHTML("yd-legend", YDLEG[v].map(([c, l]) => rfSw(c) + l + "</span>").join(""));
   if (LV){ ydLatUpdate(); return; }
   if (v === "fb"){ ydFBUpdate(); return; }
+  if (v === "wat"){ ydWatUpdate(); return; }
   $("yd-diag-h").textContent = "What this signature suggests";
   const st = ydStats(), A = (YD.die/10)**2;
   YD.scr = ydScreen(); const sc = YD.scr;
@@ -25474,6 +25819,56 @@ Object.assign(TIP, {
   "Redundant via":"Two vias in parallel fail only if both fail.",
   "SRAM repair":"Defects inside the memory arrays are replaced by spare rows and columns."
 });
+Object.assign(TIP, {
+  "Site mean":"Mean of all 225 measurements (25 wafers × 9 sites).",
+  "Site sigma":"Standard deviation of all measurements.",
+  "Cpk":"Process capability: distance from the mean to the nearer spec limit, in units of 3σ. 1.33 or more is the usual target.",
+  "Out of spec":"Share of the measurements outside the spec.",
+  "Measurement":"How the parameter is extracted from the test structure.",
+  "Spec and Cpk":"Spec limits of the parameter and the capability of the process.",
+  "SPC chart":"Each wafer's 9-site mean against control limits from the normal process variation.",
+  "Yield link":"The yield module of the Front end vs back end view this parameter watches."
+});
+function ydWatUpdate(){
+  const mk = (el, p) => { if ($(el).children.length) return; $(el).innerHTML = YD_WAT.filter(q => q.p === p).map(q => `<button class="chipbtn" data-w="${q.k}">${q.name}</button>`).join("");
+    $(el).querySelectorAll("button").forEach(b => b.addEventListener("click", () => { YD.wp = b.dataset.w; updateYD(); })); };
+  mk("yd-wfe", "fe"); mk("yd-wbe", "be");
+  ydChip("#yd-wfe button, #yd-wbe button", "w", YD.wp);
+  $("yd-wsh-v").textContent = `${YD.wsh > 0 ? "+" : ""}${YD.wsh} σ`; $("yd-wsg-v").textContent = `× ${YD.wsg.toFixed(1)}`;
+  const D = YD.wd = ydWatData(), P = D.P, sdv = P.lg ? `×${(10**D.sd).toFixed(2)}` : `${ydWf(P, D.sd)} ${P.unit}`;
+  renderRo($("yd-ro"), [["Site mean", `${ydWf(P, D.mu)} ${P.unit}`], ["Site sigma", sdv], ["Cpk", isFinite(D.cpk) ? D.cpk.toFixed(2) : "—"], ["Out of spec", `${(100*D.nout/D.n).toFixed(1)} %`]]);
+  const mn = P.mod === "par" ? "Parametric (Vth spread)" : YD_MOD.find(m => m.k === P.mod).name;
+  renderEq($("yd-eq"), [
+    {name:"Measurement", f:P.f, sub:P.how},
+    {name:"Spec and Cpk", f:"Cpk = min(USL − μ, μ − LSL) / 3σ", sub:`${ydWspec(P)}${P.lg ? " (log10)" : ""} → Cpk ${isFinite(D.cpk) ? D.cpk.toFixed(2) : "—"}`},
+    {name:"SPC chart", f:"x̄ of 9 sites, control limits μ0 ± 3σ_x̄", sub: D.first < 0 ? "no wafer outside the control limits" : `first wafer outside the control limits: ${D.first + 1}`},
+    {name:"Yield link", f:mn, sub:P.catch}
+  ]);
+  $("yd-diag-h").textContent = "When this parameter moves";
+  const act = D.first < 0 ? "No action: the process is in control." : D.first >= 12 ? `Wafer ${D.first + 1} is the first outside the control limits: hold the lot, check the tools and recipes of the module this parameter watches, and compare with the wafers before the shift.` : `Wafer ${D.first + 1} is already outside the control limits: the spread is too large for these limits. Find the source of the variation before chasing the mean.`;
+  setHTML("yd-diag", `<p style="margin:0">${act}</p><p style="margin:8px 0 0;font-weight:700">${D.nout ? `${D.nout} of ${D.n} site measurements out of spec` : "All site measurements in spec"}</p><p style="margin:0">${D.cpk < 1 ? "Cpk below 1: a visible share of the dies will fail this parameter." : D.cpk < 1.33 ? "Cpk between 1 and 1.33: capable, but with little margin." : "Cpk of 1.33 or more: capable."}</p>`);
+  if (!$("yd-wat-list").children.length)
+    $("yd-wat-list").innerHTML = `<table><tr><th>Stage</th><th>Parameter</th><th>Test structure</th><th>Spec</th><th>Watches</th></tr>` + YD_WAT.map(q => `<tr><td>${q.p === "fe" ? "front end" : "back end"}</td><td>${q.name}</td><td>${({mos:"single transistor", plate:"large gate capacitor", cross:"Kelvin cross", bridge:"Kelvin line + cross", chain:"contact / via chain", comb:"interleaved combs", serp:"serpentine + combs", diode:"large-area diode", ro:"ring oscillator"})[q.st]}</td><td>${ydWspec(q)}</td><td>${q.mod === "par" ? "Parametric (Vth spread)" : YD_MOD.find(m => m.k === q.mod).name}</td></tr>`).join("") + `</table>`;
+  // plots: histogram vs spec, and the x-bar chart by wafer
+  const lo = Math.min(...D.all, P.lsl ?? Infinity, D.lcl), hi = Math.max(...D.all, P.usl ?? -Infinity, D.ucl), pad = (hi - lo)*0.08, x0 = lo - pad, x1 = hi + pad, nb = 24, bw = (x1 - x0)/nb, cnt = new Array(nb).fill(0);
+  D.all.forEach(v => cnt[Math.min(nb - 1, Math.floor((v - x0)/bw))]++);
+  const ym = Math.max(...cnt), ys = niceStep(ym/4), xs = niceStep((x1 - x0)/4);
+  const A = axesR(300, 230, {l:38,r:10,t:28,b:30}, x0, x1, 0, Math.ceil(1.1*ym/ys)*ys, xs, ys, `${P.lg ? "log10 " : ""}${P.unit}`, "sites");
+  let a = A.s.replace(/(<text[^>]*text-anchor="middle">)(-?[\d.]+)(<\/text>)/g, (m, o, v, c) => o + (+(+v).toPrecision(3)) + c);
+  a += cnt.map((c, k) => c ? `<rect x="${A.X(x0 + k*bw).toFixed(1)}" y="${A.Y(c).toFixed(1)}" width="${(A.X(x0 + bw) - A.X(x0) - 0.5).toFixed(1)}" height="${(A.Y(0) - A.Y(c)).toFixed(1)}" fill="var(--${(P.lsl != null && x0 + (k + 0.5)*bw < P.lsl) || (P.usl != null && x0 + (k + 0.5)*bw > P.usl) ? "hole" : P.p === "fe" ? "electron" : "accent"})"/>` : "").join("");
+  [P.lsl, P.usl].forEach(v => { if (v != null) a += `<line x1="${A.X(v)}" x2="${A.X(v)}" y1="28" y2="200" stroke="var(--hole)" stroke-width="2" stroke-dasharray="4 3"/>`; });
+  a += `<line x1="${A.X(P.typ)}" x2="${A.X(P.typ)}" y1="28" y2="200" stroke="var(--fg)" stroke-dasharray="2 3"/>`;
+  a += A.frame + `<text x="44" y="12" style="fill:var(--hole)">-- spec</text><text x="96" y="12" style="fill:var(--fg)">: target</text><text x="150" y="12" style="fill:var(--fg)">225 sites</text>`;
+  const mlo = Math.min(...D.means, D.lcl), mhi = Math.max(...D.means, D.ucl), mp = (mhi - mlo)*0.15, my0 = mlo - mp, my1 = mhi + mp, mst = niceStep((my1 - my0)/4);
+  const B = axesR(220, 230, {l:40,r:8,t:28,b:30}, 1, YD_WN, my0, my1, 6, mst, "wafer", "");
+  let b = B.s.replace(/(<text[^>]*text-anchor="end">)(-?[\d.]+)(<\/text>)/g, (m, o, v, c) => o + (+(+v).toPrecision(3)) + c);
+  b += [D.ucl, D.lcl].map(v => `<line x1="40" x2="212" y1="${B.Y(v)}" y2="${B.Y(v)}" stroke="var(--hole)" stroke-dasharray="4 3"/>`).join("") + `<line x1="40" x2="212" y1="${B.Y(P.typ)}" y2="${B.Y(P.typ)}" stroke="var(--muted)"/>`;
+  b += `<line x1="${B.X(12.5)}" x2="${B.X(12.5)}" y1="28" y2="200" stroke="var(--muted)" stroke-dasharray="2 3"/>`;
+  b += `<path d="${pathOf(D.means.map((m, w) => [w + 1, m]), B.X, B.Y)}" fill="none" stroke="var(--${P.p === "fe" ? "electron" : "accent"})" stroke-width="1.6"/>`;
+  b += D.means.map((m, w) => `<circle cx="${B.X(w + 1).toFixed(1)}" cy="${B.Y(m).toFixed(1)}" r="${m > D.ucl || m < D.lcl ? 4 : 2.4}" fill="var(--${m > D.ucl || m < D.lcl ? "hole" : P.p === "fe" ? "electron" : "accent"})"/>`).join("");
+  b += B.frame + `<text x="44" y="12" style="fill:var(--fg)">x̄ per wafer</text><text x="122" y="12" style="fill:var(--hole)">-- UCL / LCL</text>`;
+  $("yd-p1").innerHTML = a; $("yd-p2").innerHTML = b;
+}
 function ydFBUpdate(){
   const F = ydFB();
   $("yd-fe-v").textContent = `${YD.fe.toFixed(3)} /cm²`; $("yd-be-v").textContent = `${YD.be.toFixed(3)} /cm²`; $("yd-sv-v").textContent = `${YD.sv.toFixed(1)} mV`;
@@ -25551,6 +25946,7 @@ document.querySelectorAll("#yd-sig button").forEach(b => b.addEventListener("cli
 document.querySelectorAll("#yd-layer button").forEach(b => b.addEventListener("click", () => { YD.layer = b.dataset.l; updateYD(); }));
 $("yd-seed").addEventListener("click", () => { YD.seed++; updateYD(); });
 document.querySelectorAll("#yd-imp button").forEach(b => b.addEventListener("click", () => { const k = b.dataset.i; YD.imp = YD.imp.includes(k) ? YD.imp.filter(q => q !== k) : YD.imp.concat(k); updateYD(); }));
+[["yd-wsh","wsh"],["yd-wsg","wsg"]].forEach(([id, k]) => $(id).addEventListener("input", e => { YD[k] = +e.target.value; updateYD(); }));
 [["yd-fe","fe"],["yd-be","be"],["yd-sv","sv"]].forEach(([id, k]) => $(id).addEventListener("input", e => { YD[k] = +e.target.value; updateYD(); }));
 document.querySelectorAll("#yd-lat button").forEach(b => b.addEventListener("click", () => { YD.lat = b.dataset.d; updateYD(); }));
 [["yd-sev","sev"],["yd-bih","bih"],["yd-vs","vs"],["yd-ppm","ppm"]].forEach(([id, k]) => $(id).addEventListener("input", e => { YD[k] = +e.target.value; updateYD(); }));
