@@ -126,6 +126,7 @@ Each shows the schematic, cross-sections of the affected transistor vs a referen
 ## Process nodes tab (`#process-nodes`)
 - **Compare nodes** – TSMC N7 / N5 / N3 (N3B) / N3E / N2, Samsung 5LPE / SF3E / SF3, Intel 18A: gate pitch (CPP) and metal pitch (MMP) drawn to the same scale with a real 5 nm bar, FinFET or GAA cross-section, density, SRAM cell, density vs year and CPP vs MMP, and the foundry's published PPA claim for the pair
 - **5 nm → 3 nm: FinFlex vs GAA** – N3E 2-1 / 2-2 / 3-2 fin cells against N5 2-2 cells at TSMC's published area / speed / energy range, whole-fin FinFET drive width against a nanosheet drawn to fit, published claims side by side
+- **Physical structure (IRDS)** – 5 nm and 3 nm FinFET and 2 nm nanosheet cut across the gate and along the channel, all six at one scale: fin pitch / width / height, sheet thickness / pitch / width (HP 30 or HD 15 nm), gate length, spacer and contact, the pitch budget CPP = Lg + 2·spacer + contact, and channel width per device. Dimensions from IEEE IRDS 2021 More Moore Table MM-7 (roadmap reference values, not foundry measurements)
 - Figures as listed in Wikipedia's 7 / 5 / 3 / 2 nm process articles (densities mostly WikiChip / TechInsights estimates); fin and sheet geometry in the width comparison is illustrative
 
 ## Reliability tab (`#reliability`)
