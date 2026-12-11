@@ -253,7 +253,7 @@ Each shows the schematic, cross-sections of the affected transistor vs a referen
 ## Quiz and glossary
 - **Quiz** (? button in the header) – multiple-choice questions generated from the "Explain the terms" list of the open tab, or of all tabs; score, feedback and a link to the term in its tab
 - **Learning path** (route button) – suggested order of all tabs in seven stages, from semiconductor basics to communications and radar; click a tab to open it, a tab is ticked after a few seconds in it (stored in the browser), with progress, a "continue with" shortcut and a reset
-- **Glossary** (book button) – every term explained on the site (about 520) in one filterable alphabetical list, each linked to its tab; works in English and Chinese
+- **Glossary** (book button) – every term explained on the site (about 565, including IRDS, subthreshold swing and mV/dec, the 60 mV/dec limit, DIBL, short-channel effect, GAA process steps, gm/Id, intrinsic gain, Vth flavours, PIP and MOS capacitors, Kelvin, TCR, 1/f noise) in one filterable alphabetical list, each linked to its tab; works in English and Chinese
 
 Tabs are grouped into five topics (Devices · Circuits · Power & RF · Fab & yield · Package & reliability); the topic selector in the header shows that topic's tabs.
 
