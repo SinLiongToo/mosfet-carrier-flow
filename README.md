@@ -69,7 +69,7 @@ Each shows the schematic, cross-sections of the affected transistor vs a referen
 ## PN junction & MOS cap tab (`#pn-junction`)
 - **PN junction** – cross-section with fixed ions, majority carriers and injected minority carriers, aligned energy-band diagram (Ec, Ev, split Fermi levels), diode I–V with avalanche/Zener breakdown, junction capacitance
 - **MOS capacitor** – accumulation / depletion / inversion, band bending ψs, low- and high-frequency C–V (the curve the radar VCO varactor uses), threshold voltage
-- **MOS capacitor 3D** – the same device as a see-through block: gate, oxide and p-type silicon with fixed acceptor ions (cubes) and holes, the depletion layer growing with V_G, the accumulation or inversion sheet at the surface and the gate charge; step bar (accumulation → depletion → inversion) with a gate-voltage gauge marking V_FB and V_th, callouts for each layer
+- **MOS capacitor 3D** – the same device as a see-through block: gate, oxide and p-type silicon with fixed acceptor ions (cubes) and holes, the depletion layer growing with V_G (to scale: the silicon block is 1 µm deep), the accumulation or inversion sheet at the surface and the gate charge; step bar (accumulation → flat band → depletion → inversion) with a gate-voltage gauge marking V_FB and V_th, callouts for each layer
 - **Sweep** – ▶ buttons sweep bias, NA or ND (PN) and VG, tox or substrate NA (MOS) back and forth; sweeping a doping or tox also draws faint curves at fixed values so the trend is visible
 
 ## Leakage & FinFET tab (`#leakage-finfet`)
